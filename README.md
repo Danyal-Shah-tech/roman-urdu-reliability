@@ -11,7 +11,7 @@ I want to measure two things:
 1. **Prediction stability:** does a model's prediction stay the same when only the spelling or language mix changes and the meaning doesn't?
 2. **Explanation stability:** when the prediction holds, do word-level explanations (LIME) still point at equivalent words?
 
-This grew out of earlier research assistance on LLM-based spam classification, where paraphrasing a message often kept the label but changed the words LIME highlighted. My related [Greeklish vs English classifier](https://github.com/Danyal-Shah-tech/CodeX_AI_Technical_Assesment) works on the same kind of romanised text.
+This grew out of earlier research assistance on LLM-based spam classification, where paraphrasing a message often kept the label but changed the words LIME highlighted. My related [Greeklish vs English classifier](https://github.com/Danyal-Shah-tech/greeklish-english-classifier) works on the same kind of romanised text.
 
 ## What's here
 
