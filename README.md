@@ -2,6 +2,8 @@
 
 **Paste a product's reviews in Roman Urdu or English. Teesra reads every one and tells you what buyers complain about.**
 
+**[Open the live app](https://teesra-reviews.vercel.app)**
+
 ![Teesra: five cricket stumps painted Quality, Price, Size, Colour and Delivery, with Size knocked out](web/app/opengraph-image.png)
 
 Star ratings hide things. In a real pack of five t-shirts with 173 reviews and 3.8 stars, one buyer gave 4 stars and wrote *"may ny xil mangwaya tha aur mujhy l mila hai"* (I ordered XL and got L). Teesra finds what each review says about size, quality, colour, price, delivery and performance, counts it up, and makes a call like a cricket umpire:
@@ -43,7 +45,7 @@ The model is a sum of word weights, so the underlined words are exactly the ones
 | Whole review, happy or unhappy | 112 | of 113 | 5 more |
 | One topic in a review | 121 | of 128 | 23 more |
 
-I fixed mistakes it made there, so today's scores on those reviews are no longer a fair test. `python -m train.score` prints them. The judged reviews are in [`engine/train/judged.csv`](engine/train/judged.csv); if you think one is wrong, please open an issue.
+I fixed mistakes it made there, so today's scores on those reviews are no longer a fair test. `python -m train.score` prints them. Every judged review and its answer is in [`engine/train/judged.csv`](engine/train/judged.csv); if you think one is wrong, please open an issue.
 
 Two more things came out of the work:
 

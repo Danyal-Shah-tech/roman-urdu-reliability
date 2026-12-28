@@ -69,6 +69,22 @@ def test_the_right_size_came(text):
     assert size is None or size.says != "unhappy"
 
 
+@pytest.mark.parametrize("text", ["colour same as picture", "bilkul same as described", "color exactly same as shown in the picture"])
+def test_the_same_as_shown_is_praise(text):
+    assert read(text).says == "happy" and says(text) == {"colour": "happy"}
+
+
+@pytest.mark.parametrize("text", ["not same as picture", "colour is not the same as shown", "same as picture nahi hai"])
+def test_not_the_same_as_shown_is_a_complaint(text):
+    assert says(text) == {"colour": "unhappy"}
+
+
+def test_sending_it_back_is_not_about_delivery_unless_that_went_wrong():
+    assert says("size small aya wapis kar diya") == {"size": "unhappy"}
+    assert says("size chota tha return nahi kar rahe") == {"size": "unhappy", "delivery": "unhappy"}
+    assert says("wapis kar diya") == {"delivery": "unhappy"}
+
+
 def test_no_problem_is_praise():
     assert read("koi masla nahi").chance > read("masla hai").chance
 

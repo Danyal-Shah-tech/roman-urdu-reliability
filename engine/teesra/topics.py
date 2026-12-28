@@ -198,6 +198,7 @@ _NOT_POST = {
     "yaqeen",
     "koi",
 }  # "maza nahi aya" is about fun, not post
+_SHOP = r"(?:tasweer|image|images|shown|displayed|display|described|description|advertised|advertisement|listed)"  # how the shop showed it
 _PHRASES: tuple[tuple[str, bool, re.Pattern[str], float], ...] = tuple(
     (topic, sure, re.compile(rf"(?<!\S)(?:{phrase})(?!\S)"), push)
     for topic, sure, phrase, push in (
@@ -225,6 +226,12 @@ _PHRASES: tuple[tuple[str, bool, re.Pattern[str], float], ...] = tuple(
             True,
             r"(?:jaisa|waisa|same)(?: \S+){0,3} (?:dekha|dekhaya|dikhaya|tasweer|kahtay)(?: \S+){0,2} (?:waisa|wohi|same)|tasweer (?:ke |ki |k )?(?:jaisa|jaisay|jaisi|mutabiq|tarah|terhan)(?! nahi)|(?:waisa|same) hi (?:hai|tha|thi|mila|mili|nikla|nikli)",
             1.2,
+        ),
+        (
+            "colour",
+            True,
+            rf"(?<!nahi )(?<!not )(?<!not the )(?:(?:exact|exactly|bilkul) )?same (?:as|like|to) (?:(?:it |is |was |in |on |the |given |shown |seen ){{0,3}}{_SHOP}|shown)(?! nahi)",
+            2.0,
         ),
     )
 )
@@ -270,6 +277,11 @@ def wrong_size(words: list[Token]) -> tuple[int, int] | None:
     return min(ordered, came), max(ordered, came)
 
 
+# "Size small aya, wapis kar diya" is about size. Sending it back is only about the post when nothing else is named, or when it goes wrong.
+_RETURNED = _finder(r"wapis wapsi return\w* refund\w* exchange\w* replace\w*")
+_REFUSED = {"nahi", "not", "never", "policy", "seller", "daraz", "paisa", "paison", "raqam", "money", "din", "days", "late", "der"}
+
+
 def topics_in(words: list[Token]) -> dict[str, list[int]]:
     """The topics a piece is about, each with the places of the words that say so."""
     sure: dict[str, list[int]] = {}
@@ -289,6 +301,9 @@ def topics_in(words: list[Token]) -> dict[str, list[int]]:
                 sure.setdefault(topic, []).append(i)
             elif _MAYBE[topic].fullmatch(w.name) or _MAYBE[topic].fullmatch(w.text):
                 maybe.setdefault(topic, []).append(i)
+    others = any(topic != "delivery" for topic in sure) or "size" in maybe
+    if others and all(_RETURNED.fullmatch(words[i].name) for i in sure.get("delivery", [])) and not any(w.name in _REFUSED for w in words):
+        sure.pop("delivery", None)
     return sure or maybe
 
 

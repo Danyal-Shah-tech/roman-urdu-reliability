@@ -1,631 +1,631 @@
-part,file,row,whole,topics
-building,daraz,223,unhappy,quality:mixed size:unhappy
-building,daraz,224,mixed,quality:mixed size:unhappy price:happy
-building,daraz,225,mixed,price:happy quality:mixed
-building,daraz,230,unhappy,size:unhappy
-building,daraz,231,happy,quality:happy size:happy colour:happy price:happy
-building,daraz,262,happy,size:unhappy colour:happy quality:happy
-building,daraz,263,happy,price:happy colour:happy size:happy quality:happy
-building,daraz,264,unhappy,quality:unhappy size:unhappy price:happy colour:happy
-building,daraz,265,happy,size:unhappy quality:happy colour:happy
-building,daraz,302,happy,quality:happy size:mixed
-building,daraz,303,happy,colour:happy quality:happy price:happy size:unhappy
-building,daraz,304,happy,quality:happy size:happy
-building,daraz,306,happy,price:happy
-building,daraz,336,unhappy,quality:unhappy
-building,daraz,338,happy,colour:happy size:happy quality:happy price:happy
-building,daraz,342,mixed,quality:mixed colour:unhappy size:happy
-building,daraz,364,happy,quality:happy colour:happy
-building,daraz,368,mixed,size:unhappy
-building,daraz,386,none,
-building,daraz,388,happy,price:happy quality:happy colour:happy
-building,daraz,389,happy,quality:happy
-building,daraz,391,happy,price:happy quality:happy colour:happy
-building,daraz,432,happy,quality:happy colour:happy size:happy
-building,daraz,433,happy,size:unhappy price:happy quality:happy
-building,daraz,435,happy,quality:mixed size:happy
-building,daraz,443,happy,quality:happy price:happy
-building,daraz,471,unhappy,colour:unhappy
-building,daraz,474,happy,quality:happy size:happy colour:happy
-building,daraz,475,happy,quality:happy colour:happy size:happy
-building,daraz,526,happy,price:happy quality:happy colour:happy
-building,daraz,528,happy,price:happy quality:happy colour:happy
-building,daraz,534,happy,price:happy quality:happy size:happy colour:happy
-building,daraz,590,unhappy,quality:unhappy colour:unhappy
-building,daraz,593,happy,quality:happy colour:happy size:happy price:happy
-building,daraz,652,unhappy,size:unhappy
-building,daraz,653,unhappy,colour:unhappy quality:unhappy price:unhappy
-building,daraz,655,mixed,size:unhappy
-building,daraz,656,happy,quality:happy
-building,daraz,657,happy,price:happy colour:unhappy delivery:happy
-building,daraz,698,happy,quality:happy colour:happy
-building,daraz,700,happy,quality:happy colour:happy size:happy price:happy
-building,daraz,701,happy,quality:happy colour:happy price:happy
-building,daraz,702,happy,quality:happy colour:happy size:happy
-building,daraz,729,unhappy,colour:unhappy
-building,daraz,730,happy,price:happy quality:happy size:happy colour:happy
-building,daraz,731,happy,quality:happy colour:happy size:happy
-building,daraz,732,happy,quality:happy size:happy
-building,daraz,733,unhappy,size:unhappy
-building,daraz,740,happy,price:happy quality:happy size:happy colour:happy
-building,daraz,775,happy,quality:happy size:happy colour:happy
-building,daraz,777,happy,size:happy quality:happy
-building,daraz,809,happy,quality:mixed size:happy
-building,daraz,813,happy,quality:happy size:happy colour:happy
-building,daraz,839,happy,
-building,daraz,840,mixed,quality:unhappy size:happy
-building,daraz,842,mixed,quality:happy colour:happy delivery:unhappy size:unhappy
-building,daraz,844,mixed,colour:unhappy
-building,daraz,845,unhappy,quality:happy size:unhappy
-building,daraz,876,happy,quality:happy colour:happy
-building,daraz,878,happy,
-building,daraz,879,happy,quality:happy colour:happy
-building,daraz,880,unhappy,quality:unhappy colour:happy
-building,daraz,881,happy,quality:happy colour:mixed size:mixed
-building,daraz,882,happy,size:happy quality:happy
-building,daraz,883,happy,quality:happy size:happy
-building,daraz,884,happy,quality:happy size:happy
-building,daraz,885,happy,price:happy quality:happy colour:happy
-building,daraz,919,happy,colour:happy quality:happy size:happy delivery:happy price:happy
-building,daraz,923,unhappy,quality:unhappy
-building,daraz,924,unhappy,quality:unhappy
-building,daraz,1035,unhappy,quality:unhappy size:unhappy
-building,daraz,1036,happy,quality:happy
-building,daraz,1040,happy,price:happy size:unhappy quality:happy
-building,daraz,1055,happy,price:happy quality:happy colour:happy size:happy
-building,daraz,1058,happy,quality:happy size:mixed
-building,daraz,1065,happy,price:happy quality:happy size:mixed
-building,daraz,1095,happy,quality:happy
-building,daraz,3589,unhappy,colour:unhappy quality:unhappy
-building,daraz,3609,happy,quality:happy size:mixed
-building,daraz,3610,happy,
-building,daraz,242,unhappy,works:unhappy
-building,daraz,243,mixed,works:unhappy
-building,daraz,247,happy,
-building,daraz,294,happy,
-building,daraz,300,happy,price:happy
-building,daraz,324,unhappy,works:unhappy
-building,daraz,329,unhappy,works:unhappy
-building,daraz,359,happy,price:happy
-building,daraz,360,happy,delivery:happy quality:happy
-building,daraz,362,happy,delivery:happy works:happy price:happy
-building,daraz,384,unhappy,works:unhappy
-building,daraz,415,happy,
-building,daraz,418,unhappy,
-building,daraz,421,mixed,works:unhappy
-building,daraz,447,happy,colour:happy works:happy
-building,daraz,557,happy,price:happy
-building,daraz,561,mixed,quality:unhappy price:happy
-building,daraz,562,mixed,delivery:unhappy
-building,daraz,614,none,
-building,daraz,658,happy,delivery:unhappy
-building,daraz,659,happy,price:happy
-building,daraz,660,unhappy,works:unhappy
-building,daraz,661,happy,works:happy size:happy quality:happy
-building,daraz,662,happy,price:happy
-building,daraz,697,happy,quality:happy
-building,daraz,704,unhappy,size:unhappy
-building,daraz,736,happy,quality:happy works:happy price:happy
-building,daraz,741,unhappy,quality:unhappy works:unhappy size:unhappy
-building,daraz,742,happy,price:happy works:happy
-building,daraz,766,unhappy,delivery:unhappy
-building,daraz,769,happy,price:happy works:happy
-building,daraz,770,happy,price:happy quality:happy
-building,daraz,771,none,
-building,daraz,794,happy,price:happy colour:happy works:happy
-building,daraz,796,happy,price:happy
-building,daraz,798,none,
-building,daraz,800,happy,price:happy
-building,daraz,835,happy,
-building,daraz,838,happy,quality:happy
-building,daraz,871,unhappy,delivery:unhappy
-building,daraz,874,happy,price:happy
-building,daraz,914,happy,price:happy works:happy
-building,daraz,915,happy,price:happy
-building,daraz,1851,unhappy,size:unhappy
-building,daraz,1854,happy,price:happy
-building,daraz,271,unhappy,works:unhappy
-building,daraz,272,happy,price:happy
-building,daraz,273,unhappy,works:unhappy price:unhappy
-building,daraz,276,happy,price:happy works:happy quality:happy
-building,daraz,278,mixed,works:mixed
-building,daraz,280,mixed,price:unhappy
-building,daraz,309,happy,works:happy
-building,daraz,347,happy,works:mixed quality:happy
-building,daraz,348,unhappy,works:unhappy quality:unhappy
-building,daraz,350,mixed,works:mixed
-building,daraz,351,happy,quality:happy works:happy
-building,daraz,371,none,
-building,daraz,375,happy,works:happy
-building,daraz,403,happy,works:happy
-building,daraz,405,none,
-building,daraz,410,happy,works:happy quality:happy
-building,daraz,411,happy,
-building,daraz,425,happy,
-building,daraz,426,happy,works:happy
-building,daraz,428,happy,works:happy
-building,daraz,453,happy,works:happy
-building,daraz,454,unhappy,works:unhappy
-building,daraz,455,unhappy,delivery:happy works:unhappy
-building,daraz,459,happy,works:mixed
-building,daraz,505,happy,price:unhappy
-building,daraz,507,happy,works:happy
-building,daraz,512,happy,works:happy
-building,daraz,550,happy,works:happy
-building,daraz,551,happy,works:happy
-building,daraz,1041,none,
-building,daraz,1043,unhappy,works:unhappy
-building,daraz,1048,happy,works:happy
-building,daraz,1051,happy,works:happy
-building,daraz,1052,happy,works:happy
-building,daraz,1600,unhappy,works:unhappy
-building,daraz,1370,mixed,
-building,daraz,1373,happy,quality:happy works:happy
-building,daraz,1374,unhappy,works:unhappy
-building,daraz,1378,happy,price:happy works:mixed
-building,daraz,1379,happy,works:happy quality:happy
-building,daraz,1380,unhappy,works:unhappy
-building,daraz,1384,happy,works:happy quality:happy
-building,daraz,1388,happy,quality:happy price:happy works:happy
-building,daraz,1392,happy,works:happy
-building,daraz,1393,unhappy,works:unhappy
-building,daraz,1396,happy,works:happy
-building,daraz,1397,happy,works:happy quality:mixed price:happy
-building,daraz,1399,mixed,works:happy quality:unhappy
-building,daraz,1401,happy,works:happy
-building,daraz,1408,happy,works:happy
-building,daraz,1409,happy,quality:happy works:happy
-building,daraz,1411,unhappy,works:unhappy quality:unhappy
-building,daraz,1412,happy,works:happy quality:happy
-building,daraz,1413,mixed,quality:unhappy works:unhappy
-building,daraz,1414,happy,works:happy
-building,daraz,1415,unhappy,works:unhappy
-building,daraz,1417,unhappy,works:unhappy
-building,daraz,1419,unhappy,works:unhappy
-building,daraz,1420,happy,works:happy quality:happy
-building,daraz,1421,happy,works:happy
-building,daraz,1424,happy,works:happy quality:happy
-building,daraz,1430,happy,works:happy
-building,daraz,1437,unhappy,works:unhappy
-building,daraz,1891,happy,quality:happy works:happy
-building,daraz,1892,happy,works:happy quality:happy
-building,daraz,519,happy,quality:happy
-building,daraz,520,happy,quality:happy price:happy
-building,daraz,522,happy,quality:happy
-building,daraz,523,happy,quality:happy price:happy
-building,daraz,524,happy,quality:happy delivery:happy
-building,daraz,575,unhappy,quality:unhappy
-building,daraz,577,unhappy,quality:unhappy
-building,daraz,579,mixed,quality:happy size:unhappy
-building,daraz,580,unhappy,size:unhappy quality:unhappy
-building,daraz,582,unhappy,quality:unhappy
-building,daraz,621,unhappy,
-building,daraz,622,happy,quality:happy price:happy
-building,daraz,624,happy,quality:happy size:happy colour:happy
-building,daraz,625,unhappy,quality:unhappy colour:unhappy
-building,daraz,626,unhappy,quality:unhappy colour:unhappy
-building,daraz,627,happy,quality:happy
-building,daraz,667,unhappy,quality:unhappy
-building,daraz,668,none,
-building,daraz,669,unhappy,size:unhappy
-building,daraz,670,happy,size:happy quality:happy
-building,daraz,671,happy,quality:happy size:happy price:happy
-building,daraz,710,happy,quality:happy
-building,daraz,712,unhappy,quality:unhappy
-building,daraz,714,unhappy,quality:unhappy
-building,daraz,715,happy,quality:mixed
-building,daraz,716,unhappy,quality:unhappy
-building,daraz,717,unhappy,quality:unhappy
-building,daraz,743,unhappy,size:unhappy
-building,daraz,1063,unhappy,quality:unhappy
-building,daraz,1066,unhappy,quality:unhappy colour:unhappy
-building,daraz,48,happy,quality:happy works:happy
-building,daraz,60,mixed,colour:unhappy
-building,daraz,99,happy,works:happy
-building,daraz,105,mixed,works:unhappy
-building,daraz,181,mixed,quality:happy
-building,daraz,221,happy,delivery:happy
-building,daraz,285,unhappy,size:unhappy quality:unhappy
-building,daraz,488,none,
-building,daraz,500,happy,price:happy
-building,daraz,514,happy,price:happy quality:happy
-building,daraz,604,happy,delivery:happy quality:happy
-building,daraz,635,unhappy,delivery:unhappy quality:unhappy
-building,daraz,690,happy,
-building,daraz,760,happy,size:happy quality:happy
-building,daraz,781,mixed,size:unhappy quality:happy
-building,daraz,791,mixed,colour:unhappy quality:happy
-building,daraz,814,happy,
-building,daraz,822,happy,quality:happy
-building,daraz,936,unhappy,quality:unhappy colour:unhappy
-building,daraz,953,mixed,quality:unhappy price:happy
-building,daraz,989,happy,works:happy
-building,daraz,1022,happy,
-building,daraz,1026,happy,price:happy
-building,daraz,1096,mixed,colour:unhappy
-building,daraz,1111,happy,
-building,daraz,1126,mixed,quality:unhappy
-building,daraz,1161,happy,quality:happy
-building,daraz,1165,happy,colour:happy price:happy
-building,daraz,1187,mixed,price:happy
-building,daraz,1235,happy,works:happy
-building,daraz,1278,unhappy,price:unhappy
-building,daraz,1281,happy,
-building,daraz,1303,happy,price:happy
-building,daraz,1311,happy,quality:happy works:happy
-building,daraz,1365,happy,
-building,daraz,1462,happy,
-building,daraz,1472,happy,quality:happy price:happy works:happy
-building,daraz,1507,happy,works:happy quality:mixed
-building,daraz,1508,happy,quality:happy works:happy
-building,daraz,1535,unhappy,quality:unhappy size:unhappy
-building,daraz,1553,happy,
-building,daraz,1623,happy,works:happy
-building,daraz,1625,mixed,size:unhappy colour:unhappy
-building,daraz,1669,happy,price:happy
-building,daraz,1677,happy,colour:happy
-building,daraz,1692,happy,price:happy quality:happy
-building,daraz,1745,happy,
-building,daraz,1760,unhappy,delivery:unhappy colour:unhappy quality:unhappy
-building,daraz,1776,unhappy,quality:unhappy
-building,daraz,1834,mixed,
-building,daraz,1873,happy,size:mixed
-building,daraz,1898,happy,price:happy
-building,daraz,1906,happy,works:happy
-building,daraz,2009,happy,
-building,daraz,2038,happy,quality:happy colour:happy price:happy works:happy
-building,daraz,2084,happy,
-building,daraz,2102,unhappy,quality:unhappy
-building,daraz,2118,happy,price:happy delivery:happy
-building,daraz,2139,happy,quality:happy
-building,daraz,2191,happy,works:happy
-building,daraz,2193,mixed,works:mixed
-building,daraz,2206,happy,price:happy
-building,daraz,2216,mixed,
-building,daraz,2349,unhappy,delivery:unhappy
-building,daraz,2361,happy,quality:happy works:happy
-building,daraz,2398,unhappy,price:unhappy
-building,daraz,2478,happy,delivery:happy
-building,daraz,2509,happy,
-building,daraz,2545,happy,delivery:happy quality:happy
-building,daraz,2559,happy,
-building,daraz,2635,happy,works:happy
-building,daraz,2643,none,
-building,daraz,2648,unhappy,delivery:unhappy
-building,daraz,2684,happy,delivery:happy
-building,daraz,2685,mixed,delivery:unhappy
-building,daraz,2734,happy,
-building,daraz,2759,unhappy,delivery:unhappy quality:unhappy
-building,daraz,2803,happy,delivery:unhappy
-building,daraz,2805,mixed,works:unhappy
-building,daraz,2863,happy,price:happy delivery:happy works:happy
-building,daraz,2945,happy,works:mixed
-building,daraz,3068,happy,quality:happy colour:unhappy
-building,daraz,3184,happy,price:happy quality:happy delivery:unhappy
-building,daraz,3302,happy,works:happy
-building,daraz,3329,happy,price:happy
-building,daraz,3345,happy,
-building,daraz,3491,happy,colour:happy
-building,daraz,3522,happy,
-building,daraz,3545,none,
-building,daraz,3620,happy,quality:happy
-building,daraz,3645,none,
-building,daraz,3660,happy,colour:happy price:happy
-building,daraz,3703,mixed,
-building,daraz,3756,happy,quality:happy
-building,daraz,3808,happy,quality:happy
-building,daraz,3823,unhappy,works:unhappy delivery:unhappy
-building,daraz,3849,unhappy,delivery:unhappy
-building,daraz,3873,mixed,quality:happy size:unhappy
-building,daraz,3884,mixed,quality:unhappy
-building,daraz,3900,happy,quality:happy price:happy delivery:happy
-building,daraz,18,unhappy,colour:unhappy
-building,daraz,93,mixed,price:happy
-building,daraz,121,happy,size:happy quality:happy
-building,daraz,172,happy,works:happy
-building,daraz,205,none,
-building,daraz,227,unhappy,quality:unhappy price:unhappy
-building,daraz,274,happy,works:happy
-building,daraz,311,happy,quality:happy size:happy
-building,daraz,320,happy,quality:happy size:happy delivery:happy
-building,daraz,395,unhappy,size:unhappy
-building,daraz,408,happy,price:happy
-building,daraz,450,happy,price:happy colour:happy
-building,daraz,502,unhappy,quality:unhappy
-building,daraz,543,unhappy,quality:unhappy
-building,daraz,547,mixed,quality:unhappy
-building,daraz,560,unhappy,colour:unhappy
-building,daraz,568,unhappy,delivery:unhappy
-building,daraz,615,mixed,works:unhappy
-building,daraz,638,unhappy,quality:unhappy
-building,daraz,685,unhappy,quality:unhappy
-building,daraz,705,unhappy,colour:unhappy size:unhappy
-building,daraz,713,unhappy,price:unhappy quality:unhappy
-building,daraz,764,happy,delivery:happy colour:happy quality:happy
-building,daraz,872,happy,price:happy
-building,daraz,902,happy,
-building,daraz,910,mixed,quality:unhappy price:happy
-building,daraz,913,unhappy,colour:unhappy quality:unhappy
-building,daraz,967,happy,quality:happy
-building,daraz,970,happy,works:happy
-building,daraz,998,happy,price:happy works:happy
-building,daraz,1030,happy,price:happy
-building,daraz,1038,happy,
-building,daraz,1039,happy,price:happy
-building,daraz,1046,unhappy,colour:unhappy
-building,daraz,1057,mixed,quality:happy colour:unhappy size:unhappy
-building,daraz,1098,mixed,quality:unhappy
-building,daraz,1113,happy,colour:happy price:happy
-building,daraz,1139,unhappy,delivery:unhappy
-building,daraz,1146,happy,price:happy
-building,daraz,1244,unhappy,delivery:unhappy
-building,daraz,1283,happy,
-building,daraz,1334,happy,quality:happy works:happy
-building,daraz,1350,happy,works:happy
-building,daraz,1367,happy,price:happy
-building,daraz,1390,happy,works:happy quality:happy
-building,daraz,1425,happy,quality:happy works:happy
-building,daraz,1482,happy,works:happy quality:happy
-building,daraz,1620,happy,
-building,daraz,1721,happy,delivery:unhappy
-building,daraz,1724,none,
-building,daraz,1761,unhappy,quality:unhappy
-building,daraz,1844,happy,quality:happy
-building,daraz,1879,happy,price:happy
-building,daraz,1897,happy,quality:happy
-building,daraz,1930,happy,works:happy
-building,daraz,1941,unhappy,size:unhappy
-building,daraz,1946,unhappy,quality:unhappy colour:unhappy
-building,daraz,2049,unhappy,
-building,daraz,2072,mixed,colour:unhappy
-building,daraz,2075,unhappy,colour:unhappy quality:unhappy
-building,daraz,2099,happy,size:happy
-building,daraz,2117,mixed,quality:unhappy
-building,daraz,2145,happy,quality:happy
-building,daraz,2162,happy,
-building,daraz,2173,happy,price:happy
-building,daraz,2185,happy,
-building,daraz,2235,happy,price:happy
-building,daraz,2236,happy,delivery:happy
-building,daraz,2256,happy,
-building,daraz,2269,happy,
-building,daraz,2291,happy,
-building,daraz,2300,unhappy,quality:unhappy
-building,daraz,2302,unhappy,quality:unhappy
-building,daraz,2313,happy,
-building,daraz,2326,happy,quality:mixed
-building,daraz,2362,unhappy,quality:unhappy
-building,daraz,2467,mixed,quality:unhappy
-building,daraz,2480,happy,quality:happy
-building,daraz,2498,happy,works:happy
-building,daraz,2502,happy,works:mixed delivery:happy
-building,daraz,2527,happy,
-building,daraz,2596,happy,works:happy
-building,daraz,2632,happy,
-building,daraz,2642,none,
-building,daraz,2666,happy,delivery:happy
-building,daraz,2669,mixed,delivery:unhappy
-building,daraz,2680,happy,works:happy
-building,daraz,2706,happy,works:happy delivery:unhappy
-building,daraz,2800,happy,quality:happy
-building,daraz,2852,happy,
-building,daraz,2883,happy,price:happy
-building,daraz,2918,happy,colour:happy size:happy
-building,daraz,2939,unhappy,delivery:unhappy
-building,daraz,2984,mixed,
-building,daraz,2999,happy,delivery:happy
-building,daraz,3072,happy,price:happy
-building,daraz,3170,unhappy,size:unhappy price:unhappy
-building,daraz,3183,happy,quality:happy
-building,daraz,3211,unhappy,works:unhappy
-building,daraz,3217,unhappy,colour:unhappy quality:unhappy
-building,daraz,3231,unhappy,quality:unhappy
-building,daraz,3304,unhappy,
-building,daraz,3305,unhappy,works:unhappy
-building,daraz,3309,happy,works:happy
-building,daraz,3361,happy,works:happy quality:happy price:happy
-building,daraz,3377,happy,
-building,daraz,3395,happy,works:happy
-building,daraz,3408,happy,price:happy
-building,daraz,3442,unhappy,colour:unhappy delivery:unhappy
-building,daraz,3465,unhappy,quality:unhappy colour:unhappy
-building,daraz,3484,happy,size:happy
-building,daraz,3534,mixed,price:unhappy
-building,daraz,3557,unhappy,size:unhappy quality:unhappy
-building,daraz,3633,happy,colour:happy
-building,daraz,3635,happy,colour:happy
-building,daraz,3670,unhappy,delivery:unhappy
-building,daraz,3690,happy,
-building,daraz,3699,happy,works:happy
-building,daraz,3713,happy,works:happy
-building,daraz,3723,happy,
-building,daraz,3746,happy,delivery:happy
-building,daraz,3754,happy,works:happy
-building,daraz,3764,happy,quality:happy works:happy
-building,daraz,3780,happy,price:happy
-building,daraz,3789,happy,
-building,daraz,3809,happy,
-building,daraz,3828,unhappy,colour:unhappy
-building,daraz,3843,unhappy,quality:unhappy
-building,daraz,3844,unhappy,quality:unhappy
-building,daraz,3899,happy,
-building,english_clothes,52,happy,quality:happy
-building,english_clothes,172,unhappy,size:unhappy
-building,english_clothes,448,happy,quality:happy colour:mixed
-building,english_clothes,565,unhappy,quality:unhappy
-building,english_clothes,763,unhappy,
-building,english_clothes,778,unhappy,size:unhappy
-building,english_clothes,795,unhappy,quality:unhappy
-building,english_clothes,806,happy,colour:happy quality:happy size:mixed
-building,english_clothes,1183,unhappy,size:unhappy
-building,english_clothes,1293,unhappy,size:unhappy
-building,english_clothes,1339,mixed,
-building,english_clothes,1433,unhappy,
-building,english_clothes,1462,unhappy,size:unhappy
-building,english_clothes,1500,happy,
-building,english_clothes,1502,happy,quality:happy size:mixed
-building,english_clothes,1587,happy,size:happy
-building,english_clothes,1593,unhappy,size:unhappy quality:unhappy
-building,english_clothes,1602,happy,
-building,english_clothes,1732,unhappy,quality:unhappy
-building,english_clothes,1776,happy,quality:happy
-building,english_clothes,1802,happy,
-building,english_clothes,1934,mixed,size:unhappy
-building,english_clothes,2276,unhappy,size:unhappy quality:unhappy
-building,english_clothes,2278,unhappy,quality:unhappy
-building,english_clothes,2522,happy,quality:happy size:happy
-building,english_clothes,2524,happy,quality:happy size:mixed
-building,english_clothes,2544,happy,quality:happy
-building,english_clothes,2574,happy,
-building,english_clothes,2657,happy,
-building,english_clothes,2723,happy,
-building,english_clothes,2770,happy,size:mixed
-building,english_clothes,2991,mixed,quality:happy size:unhappy
-building,english_clothes,3078,unhappy,size:unhappy
-building,english_clothes,3234,unhappy,size:unhappy
-building,english_clothes,3252,happy,size:happy
-building,english_clothes,3329,happy,quality:happy
-building,english_clothes,3387,mixed,colour:happy
-building,english_clothes,3441,unhappy,quality:unhappy size:unhappy colour:unhappy
-building,english_clothes,3538,unhappy,size:unhappy colour:unhappy
-building,english_clothes,3724,mixed,size:unhappy
-building,english_clothes,3799,happy,price:happy
-building,english_clothes,3896,unhappy,quality:unhappy
-building,english_clothes,3901,unhappy,size:unhappy quality:unhappy price:unhappy
-building,english_clothes,4130,happy,size:happy
-building,english_clothes,4164,happy,size:happy quality:happy
-building,english_clothes,4414,unhappy,colour:unhappy
-building,english_clothes,4513,unhappy,size:unhappy quality:unhappy
-building,english_clothes,4519,happy,size:happy quality:happy
-building,english_clothes,4547,happy,quality:happy size:happy
-building,english_clothes,4704,unhappy,size:unhappy
-last,daraz,59,none,
-last,daraz,83,happy,
-last,daraz,96,happy,quality:happy
-last,daraz,119,happy,works:happy
-last,daraz,165,mixed,price:unhappy
-last,daraz,190,unhappy,price:unhappy
-last,daraz,204,none,
-last,daraz,291,happy,quality:happy size:happy colour:happy delivery:happy
-last,daraz,331,happy,
-last,daraz,344,happy,price:happy quality:happy
-last,daraz,446,unhappy,works:unhappy
-last,daraz,610,happy,quality:happy
-last,daraz,639,unhappy,quality:unhappy
-last,daraz,726,happy,quality:mixed size:happy price:happy
-last,daraz,747,unhappy,size:unhappy quality:unhappy
-last,daraz,824,mixed,size:unhappy colour:happy
-last,daraz,857,happy,quality:happy
-last,daraz,892,happy,price:happy
-last,daraz,912,happy,quality:mixed
-last,daraz,976,happy,works:happy
-last,daraz,985,happy,works:happy quality:happy
-last,daraz,1023,happy,size:happy quality:happy
-last,daraz,1024,happy,size:happy
-last,daraz,1070,happy,delivery:happy quality:happy
-last,daraz,1248,happy,colour:happy quality:happy size:mixed
-last,daraz,1273,mixed,quality:unhappy price:happy
-last,daraz,1404,happy,quality:happy works:happy
-last,daraz,1452,happy,quality:happy colour:happy
-last,daraz,1532,unhappy,price:unhappy
-last,daraz,1538,happy,works:happy
-last,daraz,1560,happy,quality:happy price:happy
-last,daraz,1578,mixed,quality:happy price:unhappy
-last,daraz,1698,happy,
-last,daraz,1735,happy,quality:happy
-last,daraz,1759,unhappy,delivery:unhappy
-last,daraz,1768,unhappy,delivery:unhappy
-last,daraz,1850,happy,
-last,daraz,1918,mixed,colour:unhappy
-last,daraz,2002,mixed,price:unhappy
-last,daraz,2005,happy,price:happy
-last,daraz,2032,happy,quality:happy
-last,daraz,2035,happy,price:happy
-last,daraz,2042,happy,quality:happy price:happy works:mixed
-last,daraz,2043,happy,
-last,daraz,2080,happy,quality:happy colour:happy
-last,daraz,2086,happy,delivery:happy
-last,daraz,2114,happy,
-last,daraz,2115,happy,quality:happy
-last,daraz,2121,happy,delivery:happy
-last,daraz,2138,happy,quality:happy
-last,daraz,2161,happy,
-last,daraz,2168,happy,
-last,daraz,2199,happy,quality:happy price:happy
-last,daraz,2240,happy,delivery:happy quality:happy
-last,daraz,2303,happy,quality:happy
-last,daraz,2310,happy,works:happy
-last,daraz,2331,none,
-last,daraz,2343,happy,colour:happy
-last,daraz,2344,happy,price:happy quality:happy colour:happy delivery:happy
-last,daraz,2378,happy,quality:happy
-last,daraz,2428,happy,works:happy
-last,daraz,2457,happy,
-last,daraz,2476,happy,works:happy
-last,daraz,2505,happy,works:happy
-last,daraz,2531,happy,works:happy
-last,daraz,2562,unhappy,quality:unhappy
-last,daraz,2589,happy,delivery:happy colour:happy
-last,daraz,2636,happy,works:happy
-last,daraz,2647,happy,quality:happy
-last,daraz,2695,happy,
-last,daraz,2701,happy,
-last,daraz,2728,happy,
-last,daraz,2813,happy,price:happy
-last,daraz,2881,happy,works:happy
-last,daraz,2900,happy,
-last,daraz,2950,unhappy,quality:unhappy size:unhappy
-last,daraz,3011,happy,delivery:happy price:happy
-last,daraz,3019,unhappy,works:unhappy
-last,daraz,3028,happy,quality:happy price:happy
-last,daraz,3031,unhappy,works:unhappy quality:unhappy
-last,daraz,3063,happy,delivery:happy
-last,daraz,3134,happy,quality:happy
-last,daraz,3167,happy,delivery:happy
-last,daraz,3226,happy,quality:happy delivery:happy
-last,daraz,3265,unhappy,colour:unhappy
-last,daraz,3269,unhappy,delivery:unhappy quality:mixed
-last,daraz,3300,unhappy,works:unhappy
-last,daraz,3324,happy,works:happy quality:happy delivery:happy
-last,daraz,3348,happy,
-last,daraz,3489,happy,colour:happy quality:happy
-last,daraz,3499,none,
-last,daraz,3561,happy,
-last,daraz,3632,happy,quality:happy colour:happy price:happy
-last,daraz,3653,mixed,
-last,daraz,3696,none,
-last,daraz,3747,happy,
-last,daraz,3866,happy,delivery:happy
-last,daraz,3882,happy,size:happy works:happy
-last,daraz,3887,happy,works:happy delivery:unhappy
-last,daraz,3916,unhappy,colour:unhappy
-last,english_clothes,47,happy,quality:happy colour:happy size:mixed
-last,english_clothes,85,happy,quality:happy
-last,english_clothes,86,unhappy,colour:unhappy
-last,english_clothes,151,unhappy,quality:unhappy price:unhappy
-last,english_clothes,198,happy,
-last,english_clothes,304,unhappy,
-last,english_clothes,388,happy,quality:happy colour:unhappy
-last,english_clothes,604,happy,size:happy
-last,english_clothes,664,unhappy,size:unhappy
-last,english_clothes,711,unhappy,size:unhappy colour:unhappy
-last,english_clothes,923,happy,quality:happy
-last,english_clothes,1017,happy,
-last,english_clothes,1213,unhappy,size:unhappy quality:happy
-last,english_clothes,1333,unhappy,quality:unhappy size:unhappy
-last,english_clothes,1419,unhappy,colour:unhappy
-last,english_clothes,1480,happy,colour:happy quality:happy
-last,english_clothes,1486,unhappy,
-last,english_clothes,1889,happy,
-last,english_clothes,1905,unhappy,quality:unhappy
-last,english_clothes,2106,happy,quality:happy size:mixed
-last,english_clothes,2117,happy,size:happy quality:happy colour:happy
-last,english_clothes,2121,unhappy,size:unhappy colour:unhappy
-last,english_clothes,2148,unhappy,size:unhappy colour:happy
-last,english_clothes,2160,unhappy,size:unhappy
-last,english_clothes,2608,unhappy,quality:unhappy
-last,english_clothes,2734,happy,
-last,english_clothes,2841,unhappy,quality:unhappy colour:unhappy
-last,english_clothes,2897,happy,quality:happy price:happy size:happy
-last,english_clothes,3262,unhappy,size:unhappy
-last,english_clothes,3346,unhappy,size:unhappy
+part,file,row,whole,topics,stars,review
+building,daraz,223,unhappy,quality:mixed size:unhappy,3,pack kyunkay un tea shirts mein se sirf qabil qader thay jabkay un mein se dhoney ke baad skrh gaye thay aur un ka size bilkul mukhtalif tha jo bohat mayoos kin tha aur meri asal tawaquaat ko thais pouncha tha
+building,daraz,224,mixed,quality:mixed size:unhappy price:happy,2,achi terhan se iss ke sath mera tajurbah mukammal tor par zabardast nahi tha fibrk ka miyaar asal mein achchca tha lekin silai koi achi cheez nahi thi aur gardan ka size waqai bara tha jo aik tha chore do aur inhen dhoney ke baad woh dheelay par gaye aur phir thora sa ghata bhi gaya lekin agar aap un ka mawazna iss qeemat se karte hain jis ki peshkash ki jarahi hai
+building,daraz,225,mixed,price:happy quality:mixed,3,mujhe yeh apne dost ke liye mile hain qmizin iss qeemat mein roz marrah pahannay ke l all bilkul bhi bura nahi hai lekin iss ka mawaad pute cotton nahi hai iss ka aur aam darja hararat mein pahannay ke qabil hai nah sirf garam mausam ke bahar iss ke ilawa rang siyah qmizin neelay aur siyah rangon ki terhan jurey ke dhoney ke baad khatam ho jaien gi iss ke ilawa yeh theek hai kaam karen ge
+building,daraz,230,unhappy,size:unhappy,1,mein nay x ail shirts order ki lekin un ke size aur foot mein wazeh farq tha aur shayad hi shirts asal mein xl theen
+building,daraz,231,happy,quality:happy size:happy colour:happy price:happy,4,tea shirts ka packet bohat acha tha mein yeh kehna chahta hon ke yeh rang roshan aur herat angaiz thay bilkul isi terhan tasweer mein size aur fitting bohat zabardast thi aur mujhe tane banay ka miyaar bhi pasand tha isi terhan yeh aik qabil kharidari thi kyunkay yeh mere liye munasib qeemat par dastyab thay
+building,daraz,262,happy,size:unhappy colour:happy quality:happy,3,s pack se meri sirf tashweesh yeh hai ke un tea shirts mein se aik mere liye kisi kaam ke nahi aya kyunkay iss tea shirt ki gardan bohat barri hai jis ki wajah se iss ko mushkil se pahannay ke qabil banaya jata hai iss pehlu ke ilawa deegar achay thay aur rang bhi achay thay tane banay ka miyaar theek tha aur yeh tea shirts pahannay mein bhi aram mehsoos karti theen
+building,daraz,263,happy,price:happy colour:happy size:happy quality:happy,5,aik zabardast pack aur iss se ziyada tasalii bakhash kharidari se ziyada qeemat jis ki wajah se yeh tea shirts dastyab theen rang herat angaiz thay aur yeh tea shirts mujhe bohat achi terhan se foot karti hain aur khaas tor par jeans ke sath bohat sajeela lagtay hain kapray ki quality bhi bohat hai achchca hai aur yeh mere liye bohat faida mand hain mutmaen
+building,daraz,264,unhappy,quality:unhappy size:unhappy price:happy colour:happy,3,theek hai mein nai yeh shirts haal hi mein khareedi hain aur yeh mukammal tor par achha tajurbah nahi raha hai un shirts ka miyaar bilkul itna achha nahi hai halaank mein rang v gardan design aur yahan taq ke iss ke miyaar ko bhi pasand karta tha tane banay lekin un ke sath masla yeh hai ke mein nai un ko dhoney ke baad un ki terhan dheeli ho gayi jis ke baray mein mein vaqata khush nahi tha dosray lafzon mein mera tajurbah mukammal tor par achha nahi raha tha lekin yeh shirts waqai susti theen lehaza mujhe koi masla nahi hai
+building,daraz,265,happy,size:unhappy quality:happy colour:happy,5,herat angaiz numeral iss ki herat angazi se haath neechay kar rahay hain aur qamizoon ka packet bohat achchhaa hai yeh paanchon hi rastay thay jis terhan se mein chahta tha lekin jis ka mein ne hukum diya tha iss se sirf aik zara kaam tha agarchay yeh aik hi design aur nazar aata tha waghera mein ne medium size ka order diya tha lekin un mein se aik barri thi aur fitting ka maamla bhi thora sa bura tha mein bhi mawaad ke miyaar se mutmaen hon yeh kaafi achchhaa aur pahannay mein aram da hai aur bohat mouti ya ziyada patli nahi hai waqai iss ki tareef karen aur yahan taq ke kapray ka rang ka miyaar bhi bohat achchhaa hai usay aik du baar dhoney ke baad bhi rang theek raha
+building,daraz,302,happy,quality:happy size:mixed,4,mein ne haal hi mein un ka order diya tha aur mein un ke miyaar se vaqata satisfied mutmaen tha maadi ka miyaar iss naram nahi tha lekin un ko dhoney ke baad bhi yeh azad raha un par silai achh was tha lekin mein yeh tajweez kere ga ke woh iss mein aik double xl size mota arif karwaen woh sirf khadshaat thay jo mujhe iss numeral ke sath hain lekin mein vaqata these iss terhan karta tha
+building,daraz,303,happy,colour:happy quality:happy price:happy size:unhappy,4,yeh shirts bohat achi hain bohat saada lekin rang bohat achay hain qeemat ke mutabiq rang ka miyaar bhi kaamil hai kapray dhoney ke baad nahi skrhte hain aur garmiyon mein idhar idhar pehnana ziyada tarjeeh hai tamam shirts ka samaan aik dosray se mukhtalif tha iss mein size mein bhi thora sa farq tha
+building,daraz,304,happy,quality:happy size:happy,5,mein ne haal hi mein yeh order diya tha aur waqai mein waqai khush tha kyunkay wahan pouncha sab kuch kaamil tha mein ne jo hukum diya tha woh mil gaya woh bilkul isi terhan ki wazahat mein thay un shirts ka miyaar vaqata achchca tha mawaad naram tha aur fitting bohat umdah thi silai bhi achi thi mein ne yeh bohat ziyada dhoya hai aur mujhe miyaar ke sath kisi maslay ka saamna nahi karna para
+building,daraz,306,happy,price:happy,5,ya asan h istemaal may keemat b kaam hai aur saaf b hai
+building,daraz,336,unhappy,quality:unhappy,1,aik shirt khrb hai aur blue wali may whole hai
+building,daraz,338,happy,colour:happy size:happy quality:happy price:happy,5,pack waqai mein bohat aaccha hai aur rang bohat mutharrak aur purkashish hain fitting waqai mein achi thi isi terhan size bhi durust tha tane banay ka miyaar bhi aaccha aur naram tha aur garmiyon mein pahannay mein arram da mehsoos hota tha yeh bohat achi baat hai aik achi qeemat par shirts jo pesey ki qader ki paish kash karti hain aur arram da aur pursukoon libaas ke tor par bohat umdah hon gi
+building,daraz,342,mixed,quality:mixed colour:unhappy size:happy,2,mein ne un tea shirts ka order diya tha aur mein un se vaqata satisfied mutmaen hon mujhe waqai mein v gardan pehnana pasand hai aur un shirts ki waqai mein achi darjah bandi thi lehaza mein ne un ka hukum diya achi terhan se mujhe ziyada napaid nahi hona para un shirts ka miyaar bohat mohazab tha lekin du un shirts mein se aik ke sath masail they aik shirt ka rang dhoney ke baad khatam ho gaya tha aur doosri kameez mein dhoney ke baad woh minute mein roi ke raishay nazar aa rahay they lehaza shirts mein se bohat achay they dosray nahi thay fitting aur size aspat thay aur mujhe bhi fitting se koi masla nahi tha
+building,daraz,364,happy,quality:happy colour:happy,4,mein hamesha shirts ko online order karta hon kyunkay mujhe hamesha daraz se cheeze millti hain aur un shirts ka miyaar vaqata good achh shirt hai un shirt ke baray mein sab se achi baat un ki mukhtalif qisam ki hoti hai woh mukhtalif rangon mein atay hain aur woh bhi gardan ban jatay hain yeh shirts aram da aur pursukoon hain aur silai achh aa hai mein nay unhein aik du baar dhoya hai aur unhein koi tabdeeli nahi hui hai
+building,daraz,368,mixed,size:unhappy,5,mujhe tamam tea shirts pasand hain lekin mein aap ko yeh batana chahta tha ke tamam tea shirts ke size mukhtalif hain jis se kuch mujh par foot nahi hain
+building,daraz,386,none,,3,kya aap ke paas paiy _ account hai agar aap apne account mein har din sirf ghantay izafi tor par ghar mein kaam karte ho tu izafi raqam jama kar saktay hain iss site par jayen
+building,daraz,388,happy,price:happy quality:happy colour:happy,4,munasib qeemat mein bohat ziyada qisam ki chezay aur raahat milna mere liye bohat herat angaiz hai yeh saari qmizin saaf saly hui hain aur vaqata soft naram mawaad hai jo mujhe din bhar aram da aur pursukoon rakhta hai yeh rang bhi itnay roshan aur achay miyaar ke hain koi bhi nahi iss mein se khoon bahtay hue
+building,daraz,389,happy,quality:happy,4,mujhe un shirts ke baarey mein jo cheez pasand aa rahi hai woh hai kapray ka miyaar woh motay nahi hain aur yaqeenan tu bohat patli bhi nahi hain aur woh halkay aur hawadaar bhi mehsoos karte hain ab iss se raahat mehsoos hota hai miyaar ki tareef ki hai
+building,daraz,391,happy,price:happy quality:happy colour:happy,5,jab mein un ki qeemat par ghhor karta hon tu yeh tea shirts qabil zikar hain mein ab yeh keh sakta hon ke mein neh yeh qmizin saudey mein utarain kyunkay yeh shirt bohat hi umdah tankay hue hain aur un ke rang vaqata ref tar u tazah hain jab se mein neh un ko haasil kya hai mein neh apne aap ko dhoond liya un mein se har aik mein taqreeban almost har din pehnana woh mere liye uthnay ki terhan sab se munasib hain jaisa ke larka nahi jo zindagi mein har lamhay ke liye libaas p_hnta hai mein sirf saada tea shirt chahta hon aur mein apni zindagi ko baghair soochey samjhay sukoon se guzaar sakta hon dosaron neh mera kya banaye ga
+building,daraz,432,happy,quality:happy colour:happy size:happy,5,yeh tea shirts season ke l quite pakarney wali hain woh aram da aur pursukoon maday se bani tea sharts letay hain iss terhan halkay aur saans lainay mein aasani hoti hai silai kaafi saaf hai jis ki wajah se mein ny un shirts mein tawaqqa nahi ki thi tamam mere pasandeeda rang hain aur shirts ka koi bhi rang aur size dhoney ke baad tabdeel nahi sun hwa
+building,daraz,433,happy,size:unhappy price:happy quality:happy,4,darasal kameez mein se sirf aik ka masla tha baqi qmizin qeemat ke mutabiq aur maday ke miyaar ke mutabiq waqai uch and aur qabil amal hain aik chhota honay ki wajah se mehsoos sun hwa baqi kaamil thay mere liye
+building,daraz,435,happy,quality:mixed size:happy,4,thandhi shirts woh theek hain miyaar agarchay behtar ho sakta tha silai ost hai lekin size aur fitting bilkul kaamil hai iss par khush hon
+building,daraz,443,happy,quality:happy price:happy,5,bhot achi quality hai aur pasy poori hoya hai
+building,daraz,471,unhappy,colour:unhappy,1,mein ne un se paanch shirts ki jori talabb ki lekin unhon ne mujhe ghalat rang diya na umeed
+building,daraz,474,happy,quality:happy size:happy colour:happy,4,yeh tea shirts theek hain mujhe un shirts ke miyaar size aur fitting se koi masla nahi hai mera order tasweer ke mutabiq tha tamam rang itnay kaamil thay aur nah hi kapray dhoney mein khoon beh raha hai
+building,daraz,475,happy,quality:happy colour:happy size:happy,4,un ko mausam ke l have rakhna achha hai kyunkay mad soft naram aur raahat bakhash hai site ke jaisay hi rang masool hue hain yeh sab khobsorat mohazab hain aur un chay te ke baray mein aik behtareen hissa hai jo woh skrh nahi paye thay ya dhoney ke baad dhundlaa ho gaya un sab ko kaamil size mein mila
+building,daraz,526,happy,price:happy quality:happy colour:happy,4,wah ki terhan mein tawaqqa nahi kar raha tha ke qeemat ke paish e nazar yeh qmizin iss ke achh be hon gi ab mein yeh keh sakta hon ke mein nai yeh qmizin saudey mein utaar di hain kyunkay yeh shirt bohat hi umdah tankay hue hain aur un ke rang waqai tar u tazah hain jab se mere paas hai un ko mil gaya mein khud ko un mein se har aik mein se har din pehnay hue paaya woh mere liye uthnay ki terhan sab se munasib hain jaisay woh larka nahi jo zindagi ke har lamhay ke liye libaas pehenta hai mein sirf saada tea shirt chahta hon aur mein dosaron nai mujh se kya bana bana soochey samjhay apni zindagi ko sukoon se guzaar satke hain
+building,daraz,528,happy,price:happy quality:happy colour:happy,5,iss terhan ki susti qeemat mein saaf silai aur aram da aur pursukoon mawaad woh cheez hai jis nai mujhe sab se ziyada mutwajjah kya yeh qmizin season ke l perfect behtareen hain aur mujhe lag raha hai ke un ko laga raha hon tamam rang bohat achay hain aur mujhe khushii hai ke un ko meri almaari mein shaamil karliya gaya
+building,daraz,534,happy,price:happy quality:happy size:happy colour:happy,4,bohat achh stuff cheeze kaamil size saaf silai aap ko itni susti qeemat mein aur kya chahiye mausam ke liye mozoon tane banay patli aur halka phulka aur mujhe waqai mein tamam rang pasand hain woh har roz pahannay ke liye behtareen hain size mere jism ko bilkul foot baithta hai aur cheeze itni snag hoti hain mein usay pehnana pasand karta hon yeh meri almaari mein aik acha izafah hai mein aam tor par inhen androoni libaas ke tor par istemaal karta hon kyunkay yeh paseenay jazb hojata hai aur yeh aap ki kameez par zahir nahi hota hai aur aap ko ghair munazzam nazar aata hai
+building,daraz,590,unhappy,quality:unhappy colour:unhappy,1,pehlay shirts ka miyaar appeal nahi karta tha kyunkay woh website par dukhaay gaye miyaar se mutabqat nahi rakhtay thay mein ne iss baat ki manzoori nahi di neez tane banay aisa lagta hai jaisay mein usay pahannay ki koshish karke hi iss ko phaar sakta hon barah karam miyaar bhejnay se pehlay jaanch karen
+building,daraz,593,happy,quality:happy colour:happy size:happy price:happy,5,tane banay bohat arram da aur pursukoon mehsoos karte hain mujhe un par laganay mein aasani hoti hai inhen aik hi rangon mein mil gaya jo yahan dukhaay ge hain woh paanchon bilkul isi size mein aeye thay jis ki mein chahta tha qeemat ke liye yeh aik aaccha soda hai
+building,daraz,652,unhappy,size:unhappy,3,pichlle saal mein ny isi tea shirts pack size ke xl ya xxl ke liye book kya tha aur jab mein ny rik wusool kya tu wahan tea shirts chhootey size ke thay lekin tea shirt tig par xl dikha raha tha size mein darkhwast karta hon ke tea shirts marsal plz bhejen size mein tea shirt ko pack mein shukriya
+building,daraz,653,unhappy,colour:unhappy quality:unhappy price:unhappy,2,yeh bilkul saddar mein riks market mein dastyab ost sastay tarrrrr shirts ki terhan hain lekin sab se ahem baat yeh hai ke rang bilkul bilkul aisay nahi thay jaisay woh daraz ke samnay walay hissay par dukhaay jatay hain tane banay bhi bohat hi kaam miyaar ke hain aur yeh kar satke hain kaha jaye ke yahan taq ke iss ki qeemat ke mutabiq yeh sirf aik ost numeral hai silai mein bhi kayi naqais hain
+building,daraz,655,mixed,size:unhappy,3,heeze bilkul theek hain lekin xl shirt barray ke bajaye splayr ke zareya bheja gaya
+building,daraz,656,happy,quality:happy,5,garmiyon ke mausam garam mausam ke liye iss ki umdah shakal aur bohat behtar hai saaf aur umdah kapray ki qmizin
+building,daraz,657,happy,price:happy colour:unhappy delivery:happy,5,mein iss qeemat ki hadd mein iss se behtar kisi ka tasawwur bhi nahi karsaktha karachi mein mousmi haalat ke liye yeh aik behtareen match hai mein ne aap ko setaaray diye hon ge lekin aap ne mujhe giray rang ki kameez nahi bhaije iss jagah par aap ne mujhe aik peela rang bheja jo achchca hai lekin yeh mera pasandeeda rang nahi hai order ki tasdeeq ke teesray din pouncha di gayi lehaza majmoi tor par mein iss kharidari se mutmaen hon
+building,daraz,698,happy,quality:happy colour:happy,5,yeh qmizin intahi naram aur saans lainay walay tane banay ke sath bani hain iss garmi mein pahannay mein itna aram da aur pursukoon hai iss ka tehra saaf hai aur ziyada se ziyada sukoon milta hai website mein wohi rangeen order mousool sun hwa aur yeh sab uch are hai
+building,daraz,700,happy,quality:happy colour:happy size:happy price:happy,5,iss qeemat mein itna achh quality miyaar nahi dekha hai tamam rang tasweer ke ain mutabiq thay aur isi tarteeb mein samaan naram aur qabil aetmaad lagta hai mein ne usay kayi baar dhula hai aur iss ki shakal abhi bhi hai iss ke sath kuch nahi sun hwa hai size ya hatta ke rangon mujhe khushii hai ke un ko mausam ke l for haasil karoon
+building,daraz,701,happy,quality:happy colour:happy price:happy,5,mein un chkyon mein istemaal honay walay mawaad se mutasir hon yeh itna saans lainay wala hai aur aram da aur pursukoon tor par sardi laganay ke l perfect behtareen hai rang tasweer ki terhan achay hain qeemat ke miyaar aur season ke hawale se yeh aik misali pack hai
+building,daraz,702,happy,quality:happy colour:happy size:happy,4,yeh kuch achi qmisin hain aur tane banay bhi waqai aram da aur pursukoon hain mujhe un ke rang mushtahir honay ke mutabiq bohat durust maloom hotay hain aur un ki fitting itni achi hai mein inhen sara din sirf pehan sakta tha
+building,daraz,729,unhappy,colour:unhappy,2,mein ne safaid aur gehra surkh rang ke liye ka order diya hai lekin woh mujhe gehray surkh rang ke bajaye safaid aur halkay surkh ke bajaye peelay rang bhaijtay hain yeh rang gehra surkh safaid mein vaqata chahta hon lekin woh bilkul mukhtalif bhaijtay hain
+building,daraz,730,happy,price:happy quality:happy size:happy colour:happy,5,zabardast chizen kaamil size saaf silai aap ko itni susti qeemat mein aur kya chahiye mausam ke liye mozoon tane banay patli aur halka phulka aur mujhe waqai mein tamam rang pasand hain woh har roz pahannay ke liye behtareen hain size mere jism ko bilkul foot baithta hai aur chizen itni snag hain mujhe yeh pehnana pasand hai yeh meri almaari mein aik aaccha izafah hai
+building,daraz,731,happy,quality:happy colour:happy size:happy,5,un tea shirts ke miyaar ko srahne ki zaroorat hai yeh nihayat hi aram da aur pursukoon mawaad hai jo munasib tareeqay se tanka sun hwa hai aur rangon ki aik achi range mein aata hai woh mutasir kin tor par naram aur achh fit fitting tea hain aur mein pehnana pasand karta hon yeh aaj kal
+building,daraz,732,happy,quality:happy size:happy,5,yeh qmisin behtareen hain mein un se har cheez ko silai se le kar taq har cheez ko pasand karta hon qabil tareef hai aur isi wajah se mein nai ziyada se ziyada froze daraz ka order diya silai itni umdah aur saaf hai aur samaan khalis roi hai pahannay mein bohat aram da hai iss se mujhe pursukoon rehta hai aur iss garam mausam mein pareshan nahi hota jis size aur fitting se koi masla nahi tha yeh itna hi kaamil tha jitna mein chahta tha
+building,daraz,733,unhappy,size:unhappy,1,daraz dot pi ke ka medium size pakistani jismani dhanchay ke liye aik chhota size hai mein qamizoon se khush nahi hon kyunkay un ki tawaqqa nahi ki jati thi mein ne un ko kisi aisay shakhs ko dainay ka kaam khatam kardiya jo sahih size ka tha lekin mera maqsad pura nahi sun hwa barah karam up date karen masnoaat ke size chart
+building,daraz,740,happy,price:happy quality:happy size:happy colour:happy,5,kya aik mukammal package qeemat se samaan taq jasamat aur rangon taq yeh behtareen baat hai mausam ke sath naram aur raahat bakhash mawaad asan aur lambai se aik kaamil size silai laganay ke liye mozoon koi shikayat nahi hain tasweer ke bilkul itnay hi rang mil ge hain mujhe mausam mein apni almaari mein iss terhan ke rang milnay par khushi hai
+building,daraz,775,happy,quality:happy size:happy colour:happy,5,yeh pack herat angaiz hai aur qabil qader mawaad ke sath samaan ka intikhab mutasir kin hai iss ki raahat bakhash aur naram roi thori si jarsi ke sath mera andaza hai jis se yeh phialta hai size mere jism mein bilkul foot baithta hai aur yahan taq ke dhoney ke baad bhi yeh skrh nahi paaya kkhuda ka shukar hai yeh meri almaari kaamil fitting saaf silai naram tane banay aur rang ki iss misali tagayur mein waqai aik achchca izafah hai yeh sab mere pasandeeda rang hain yeh pack aram da aur pursukoon tor par thandak ke l aa aik behtareen intikhab hai yahan taq ke mujhe un mein sonay mein koi aitraaz nahi hai un dinon yeh mera pasandeeda intikhab hai
+building,daraz,777,happy,size:happy quality:happy,4,yeh qmizin waqai achi hain aur kaamil size bhi mere nazdeek yeh sab kuch fitting ke baray mein hai aur mujhe yeh shirts kaamil foot ke sath mil gayeen shareek kashish dilkash aur tane banay bhi bohat achay hain aur jab mein usay pehanti hon tu achcha mehsoos hota hai
+building,daraz,809,happy,quality:mixed size:happy,4,yeh mausam garma ke l aas aik umdah darja bandi hai cheezian waqai naram aur aram da hain mujhe mehsoos hota hai ke mein un tea shirts mein ghoom raha hon size itna durust hai aur mere jism ko bilkul foot baithta hai jahan tak silai hai yeh hona chahiye thora sa saaf suthra samnay arhay hain unhein aik ghair sanjeeda shakal day rahay hain
+building,daraz,813,happy,quality:happy size:happy colour:happy,5,mein nai un se yeh aram da aur pursukoon honay ki tawaqqa nahi ki zabardast chezay maadi aur naqaab saazi woh mujhe achi terhan se foot karte hain aur agar mein un ke paas aur hota tu mein unhein du angothon se ziyada day sakta hon p rangeen miyaar itna hi durust hai jitna ke website aur online khorda ke baarey mein mera aetmaad das gina barh gaya hai
+building,daraz,839,happy,,5,bht zbrdst t shirts hyn bht aawaw
+building,daraz,840,mixed,quality:unhappy size:happy,3,yeh qmizin achi lag rahi hain aur sab kuch lekin tane banay bohat naram aur halkay hain aur thora sa paidaar nahi hain mujhe khushi hai ke aap logon ko sahih size mil gaya lekin tane banay ka miyaar mujhe kabhi bhi iss se ziyada baar pahannay par majaboor karta hai
+building,daraz,842,mixed,quality:happy colour:happy delivery:unhappy size:unhappy,4,pakistan mein meri pehli online shopping mein herat se un umdah samaan se heran tha jis ki mujhe umeed nahi thi rang bohat achay thay lekin sirf mein qabil zikar quality tea shirts ka hona herat zada hai lekin daraz dspich aur shipping service bohat kharab hai mein chhootey size mein aur darmiyanay size mein order kya gaya tha lekin mujhe barray size mein sirf aik pack mila tha
+building,daraz,844,mixed,colour:unhappy,5,samaan acha hai lekin masla hai ke woh mujhe safaid ki jagah peelay rang bhaijtay hain
+building,daraz,845,unhappy,quality:happy size:unhappy,1,mein ne jaali saazi ki numayesh karte hue wazeh tor par tasaveer paish ki tea shirts behtareen miyaar ke thay lekin iss ka label phataa sun hwa tha aur iss ke oopar x ail astikr chaspan kya gaya tha
+building,daraz,876,happy,quality:happy colour:happy,4,yeh qmizin lajawab hain aur cheeze bohat achi hain yeh mujh par waqai naram mehsoos karti hain mujhe tamam rang waqai achh and aur roshan bhi maloom hotay hain mein iss mausam ke l single kuch aik tund shirt ki talaash kar raha tha aur daraz dot pi ke nai iss baat ko yakeeni banaya mein nai aur kahin nahi dekha bohat bohat shukriya larkoon
+building,daraz,878,happy,,4,bht achi hyn thnx daraz
+building,daraz,879,happy,quality:happy colour:happy,4,mein tawaqqa nahi kar raha tha ke un shirts ko yeh achh st lagaye jayen ge sach mein shirts ka miyaar bohat aaccha hai woh bohat aram da aur pursukoon aur halkay hain waqai mein sun hwa mehsoos karte hain mein tamam rangon se mutmaen hon agarchay safaid rang ka hai aik moti safaid se ziyada safaid
+building,daraz,880,unhappy,quality:unhappy colour:happy,3,yeh qmizin sirf achh are hain itni saari nahi mein mujhe paish kiye jaany walay tane banay ke miyaar se mayoos tha kyun ke mein kisi se ziyada ghany ki tawaqqa kar raha tha aur yeh mehez kaghaz ki patli hai mujhe rang pasand hai lekin mujhe aisi shirts chahiye theen jo nazar ayen gi mujh par ahcha hai ziyada shirts ke neechay nahi kyunkay mein un ko sirf androoni ke tor par hi istemaal karsaktha hon
+building,daraz,881,happy,quality:happy colour:mixed size:mixed,4,shirts ka miyaar heran kin hai aur mein iss ka madah ban gaya hon aisa naram mawaad jo khenchnay aur sahih foot nahi hota hai rang ke miyaar ka faisla sirf dhoney ke baad hoga
+building,daraz,882,happy,size:happy quality:happy,4,yeh shirts ka packet waqai uch i hai mujhe tawaqqa nahi thi ke woh un ke yeh achay foot honay ki umeed kar rahay hain lekin mujhe lagta hai ke aap logon ne mera size isharay par laga liya mujhe waqai tane banay pasand hain waqai naram aur kabhi kabhi mein un ko androoni tor par p_hnta hon tu mein apni doosri qmizin barbaad nahi karta hon
+building,daraz,883,happy,quality:happy size:happy,5,bohat achay miyaar ki tea shirts iss ka foot aram da aur pursukoon size aur tane banay acha hai
+building,daraz,884,happy,quality:happy size:happy,4,bohat achay miyaar ki tea shirts iss ka foot aram da aur pursukoon size aur tane banay acha ha
+building,daraz,885,happy,price:happy quality:happy colour:happy,4,wah oh wah mein tawaqqa nahi kar raha tha ke qeemat ke paish e nazar yeh qmizin iss ke achh be hon gi ab mein yeh keh sakta hon ke mein nay yeh qmizin saudey mein utaar di hain kyunkay yeh shirt bohat hi umdah tankay hue hain aur un ke rang waqai tar u tazah hain jab se mein hon un ko mil gaya mein nay apne aap ko taqreeban them har roz un mein se aik pehnay hue paaya woh mere liye sab se munasib uthnay ki terhan hain
+building,daraz,919,happy,colour:happy quality:happy size:happy delivery:happy price:happy,4,yeh tea herat angaiz hain aur mein nay website par dekhty hue tamam rang bar waqat mujhe pouncha diye thay un shirts ke baray mein sab se achi baat yeh hai ke un sab ki yaksaa mozoon aur naram naram aram da tane banay hain jo iss mein nahi hain stret t mukammal aur mukammal tor par ihata karta hai daraz pk par bohat saaray pack mojood thay lekin mujhe yeh waqai muashi tor par mila hai
+building,daraz,923,unhappy,quality:unhappy,2,aap logon ke zareya shirts ki iss terhan ki naaqis kefiyat jo mujhe mili hai jab se mein nai usay nahi pehna hai mein iss se mutmaen nahi hon ke aap log jo paish kar rahay hain woh aaccha nahi hai
+building,daraz,924,unhappy,quality:unhappy,3,mein nai yeh packet apni mein bohat baar dekha hai lehaza mein nai agay barh kar garmiyon ke liye order diya lekin miyaar itna achchca nahi hai jitna mein nai iss ki tawaqqa ki thi yeh iss se behtar hota agar mawaad iss patli nah hota yeh halka pan achchca hai lekin istehkaam ka ansar kho deta hai
+building,daraz,1035,unhappy,quality:unhappy size:unhappy,2,jab t shirts shuru may aein tu lafi achi lag rahi thi lekin kuch alag kapra tha ur kuch alag size bhi sab ka faraq th lekin koi nhi theek tha lekin jab mene pehni ur uske baad wash ki tu kapray ki maa bhen ek ho gai ur kapra pehnay k kabi bhi nhi raha sab tshirts ka yehi haal tha bilkul achi nahi thi dhulne k baad
+building,daraz,1036,happy,quality:happy,4,maine ye apne ur apne dost ke liye mangwai thi ur mujhe yeh bohot pasand ai kyun ke sab se achi baat uski yeh lagi thi ke yeh bohot comfortable hai pehnnay mein ur raat ko pehnnay mein buri bhi nahi lagti jab mein inhe trousers pe pehnta hon
+building,daraz,1040,happy,price:happy size:unhappy quality:happy,4,yeh pack of iss price ke hisaab se acha hai bus iss mein ek masla yeh hai ke saari tshirts same nahi hain thori thori alag hain jese ke inke galay kuch tshirts ke neck fit hain ur kuch ke thoray dheelay laken overall in paison mein mein kehna chahunga ke ye achi cheez hai ur comfortable bhi hain mein inhe aas aan inner pehnta hon ur bhbot achi hain
+building,daraz,1055,happy,price:happy quality:happy colour:happy size:happy,4,price k lehaz se bohat achi hain kapra bohat hi halka aur naram hai ghar mein roz marra istemaal k liye tw behtreeen hai shirts ki variety b ziada quality b achi aur dhulne k baad na color kharab hua na hi yeh shrink huui
+building,daraz,1058,happy,quality:happy size:mixed,4,yeh shirts bohat hi achi lagin mjhe kyun k inka kapra bilkul garmiun k lehaz se munasib hai naram b hain aur pehenne mein aramday bhi size mjhe sbka sahi aya bs blue wali thori si choti thi baqi charon sahi aayi mein inko pehen k bohat sukoon mehsoos karta hon
+building,daraz,1065,happy,price:happy quality:happy size:mixed,5,achi shirts hain har lehaz se price mein kaam hain lekin quality k sath koi compromise nahi stuff bohat hi light hai aur pehen k bohat hi sukoon feel hota hai fitting b mjhe theek ai bs size ka thora issue tha grey wali small size thi lekin uske elawa sb bilkul sahi tha
+building,daraz,1095,happy,quality:happy,4,sahi hain yeh shirts aur inki quality bhi pasand aayi mujhe variety bari hain in shirtoun mein aur inners ke liay bohat acha alternative hai yeh
+building,daraz,3589,unhappy,colour:unhappy quality:unhappy,3,ye sahi ke may isse agli baar kisi local dealer se khareedon mujhe yellow tshirt mili red ke bijae ur material bhi acha nhi
+building,daraz,3609,happy,quality:happy size:mixed,5,yeh aik behtareen masnoaat hai bohat naram aur achay miyaar ke mawaad size ka guide shaamil kya jana chahiye taakay sahih size aasani se muntakhib kya ja sakay
+building,daraz,3610,happy,,5,herat angaiz shirt mujhe yeh pasand hai
+building,daraz,242,unhappy,works:unhappy,1,aaj mila aur battery kaam nai kar rhi
+building,daraz,243,mixed,works:unhappy,4,cha hai lakin adjust ny ho rha wsy ach hai
+building,daraz,247,happy,,4,iss paisa ke l anything kisi khaas cheez ki tawaqqa nahi kar raha tha aur iss mein sab se ziyada chhuut bhi shaamil thi lekin pata chala ke iss ki tashheer kis terhan ki jati hai button ko chone par waqt dekhata hai aur injeer barray aur numaya hotay hain bache usay pasand karen ge
+building,daraz,294,happy,,5,awsome item hi yar usay ki mane achi watch
+building,daraz,300,happy,price:happy,5,ya acha hai kaam keemat may h product
+building,daraz,324,unhappy,works:unhappy,2,time ksy set karna hai jb time set karo hi show krwata hai ab may kya karo
+building,daraz,329,unhappy,works:unhappy,3,time set nai ho rha
+building,daraz,359,happy,price:happy,5,achi hi bhot ziyda iss keemat may
+building,daraz,360,happy,delivery:happy quality:happy,5,bhot jaldi pounch jta hai quality avhi h aur ya sports k wakt usay karni k lya hai
+building,daraz,362,happy,delivery:happy works:happy price:happy,5,umdah packing aur haalat mein gharri mousool hui hai jo sahih tareeqay se kaam kar rahi hai aur bohat achi lag rahi hai iss qeemat mein itni umdah gharri aur din mein mousool hui bohat khush
+building,daraz,384,unhappy,works:unhappy,3,may month date aur sec nai set kar pa rha
+building,daraz,415,happy,,3,may ya wtch lena chata ho kyu k ya dekhny may achiii hai
+building,daraz,418,unhappy,,2,acha nai hai
+building,daraz,421,mixed,works:unhappy,4,watch achi hai lkin waterproof nai hai
+building,daraz,447,happy,colour:happy works:happy,5,jsy pic thi wsa hi mila hai aur kaam b acha kar rha hai
+building,daraz,557,happy,price:happy,5,achi ghari yeh qabil aetmaad hai aur qeemat mein bhi kaam hai mujhe yeh bohat pasand hai
+building,daraz,561,mixed,quality:unhappy price:happy,4,mitril kaam miyaar ka hai jaisay plastic ka lock jaldi jalta hai waisay yeh iss qeemat par aik achi numeral hai
+building,daraz,562,mixed,delivery:unhappy,5,mein sirf pi si are mein kharidata hon lekin delivery charge toss munasib nahi hai lekin baichnay wala acha hai
+building,daraz,614,none,,5,khelon ki nigah se dekhte hi dekhte yeh zindah hai
+building,daraz,658,happy,delivery:unhappy,4,bohat achi ghari nay mujhe intzaar mein rakha lekin mujhe tafyan bhaij kar aap ki bohat achi lag rahi hai
+building,daraz,659,happy,price:happy,4,ya acha h iss keemat may aur mujhy psnd b hai
+building,daraz,660,unhappy,works:unhappy,3,yeh aahista tha mere khayal mein woh sale puranay hain munasib waqt show nai ke are aarah ya munasib se daur du nai ho raha
+building,daraz,661,happy,works:happy size:happy quality:happy,4,yeh theek hai mein ne apne bachon ko iss ki naqal tayyar karne ka hukum diya tha mujhe iss se ziyada tawaqqa nahi thi kyunkay yeh aik copy hai yeh ab bhi theek kaam kar raha hai aur fa aal hai lekin intehai ghair mutawaqqa hai tamam af aal aur khususiyaat working order mein hain display roshan aur wazeh hai hindsay wazeh aur mryi hain iss ail dd gharri ka bind kalayi ko bilkul foot baithta hai mein ne apne bachon ke liye iss ka hukum diya tha aur usay pasand kya bator copy iss gharri ka miyaar behtar hai mein iss se mutmaen hon
+building,daraz,662,happy,price:happy,5,mein waqai iss gharri ko adjust aur waqai susti aur susti mohabbat karta hon ke iss ki qeemat aur raahat ke l its mein iss ke kaam aur zabardast sakht ko kis terhan pasand karta hon
+building,daraz,697,happy,quality:happy,5,waqai achi terhan se banaya gaya hai aik acha fashion lawazmaat tea bi each
+building,daraz,704,unhappy,size:unhappy,1,yeh adjust nahi tha yeh mere biton ki kalayi mein foot baith gaya tha aur iss l eay mein nai adjust karne ki koshish ki lekin baad qismati se mein aisa nahi krska mein iss numeral se bilkul khush nahi hon kash mein hi kuch sahoolat ho
+building,daraz,736,happy,quality:happy works:happy price:happy,5,yeh mukammal tor par nishaan taq tha aur bohat hi halka wazan wala tha hathon mein bohat hooshiyar lagta hai aur aaj kal yeh bohat bhi hai yeh itna achchhaa hai ke yeh water proof hai aur yeh aik terhan se sadme ka saboot hai aur wahan mojood maday ki wajah se jald par jalan ya jaldi pan nahi hai iss ki numayesh bohat achi aur khobsorat hai aur yeh aasani se bright day light mein dikhayi deti hai achi qeemat achi numeral hai mein iss numeral ko mein se ki darja bandi karoon ga aur usay rujhan aur fashion pasandana andaaz mein samajte ho
+building,daraz,741,unhappy,quality:unhappy works:unhappy size:unhappy,2,mein nai iss numeral ke aik se ziyada tukron ka order diya miyaar bohat acha nahi hai acha aur sajeela lagta hai lekin paidaar nahi hai iss nai aik mahinay ke baad kaam karna chore diya size meri kalayi mein foot nahi tha lehaza meri kalayi par baind ke mawaad ki raahat ki satah ke baray mein ziyada kuch nahi keh sakta
+building,daraz,742,happy,price:happy works:happy,5,mera chhota bhai iss sports gharri ka istemaal kar raha hai aur usay yeh pasand hai qeemat ke muqablay mein yeh gharri meri tawaqqa se kahin ziyada achi hai iss ki roshni mein roshni roshan aur saaf hai majmoi tor par tajurbah itna achchca raha hai
+building,daraz,766,unhappy,delivery:unhappy,3,mein ne usay namukammal ke sath wusool kya kyunkay pita holdr gayab hai
+building,daraz,769,happy,price:happy works:happy,4,yeh mera pehla online kharidari ka tajurbah car tha iss terhan ke qabil qeemat qeemat ke liye yeh hai waqt aur tareekh aasani se te ki ja sakti hai
+building,daraz,770,happy,price:happy quality:happy,5,mujhe waqai yeh pasand hai ghari qeemat ke liye waqai achi hai ghari ka miyaar bhi bohat aaccha hai aur design bhi bohat aaccha hai kyunkay aap ke paas ghari par yeh barray hindsay hain jo waqt ko zahir karte hain aur iss ki numaya alamat hain
+building,daraz,771,none,,4,theek kaam karna waqt wazeer e azam ke liye dot aur baghair dekhata hai
+building,daraz,794,happy,price:happy colour:happy works:happy,4,theek hai jab aap ko itni achi qeemat par iss terhan ki umdah sports gharri mil rahi hai tu yeh vaqata aik chori hai yeh bilkul aisa hi tha jaisay usay yahan numeral ke display par dekhaya gaya tha aur yeh pehnana bhi asan tha aur lead display bhi aasani se dikhayi deta hai aur pahannay par bhi bohat ahcha lagta hai
+building,daraz,796,happy,price:happy,4,iss qeemat ki hadd mein achi masnoaat
+building,daraz,798,none,,4,jis terhan se hum ghari ka size adjust karte hain
+building,daraz,800,happy,price:happy,5,umdah qeemat aur aik bohat madadgaar numeral
+building,daraz,835,happy,,5,yeh bohat achi numeral hai star numeral
+building,daraz,838,happy,quality:happy,5,bohat achay miyaar ke apne doston ke liye mazeed khareeda
+building,daraz,871,unhappy,delivery:unhappy,1,mein nay du ghrhyon ka order diya aur un mein se aik ko nuqsaan pouncha sanjeedgi se yeh baad tareen tajurbah tha
+building,daraz,874,happy,price:happy,5,munasib qeemat par behtareen ail dd watch
+building,daraz,914,happy,price:happy works:happy,5,yeh sirf aik umdah kharidari hai kyunkay qeemat ke liye iss sajeela kara gharri ke sath sulooq karna waqai herat angaiz tha kyunkay iss ka ail dd display iss terhan kaam karta hai aur siyah paas manzar ke sath herat angaiz lagta hai yeh bhi halka phulka aur pahannay mein kaafi aram da tha
+building,daraz,915,happy,price:happy,5,bhot achi chez hai sirf rup may
+building,daraz,1851,unhappy,size:unhappy,1,boht buri hai baykaar hai na haath mein poori aati hai ur fazool c hai
+building,daraz,1854,happy,price:happy,4,iss price may yeh cheez best hay
+building,daraz,271,unhappy,works:unhappy,1,mein iss ki sifarish nahi karta hon ke mein ne hukum diya ke yeh sirf aik ghanta pehlay mil gaya hai aur abhi wapas agaya hai iss ke paas app nahi hai touc panel aur kuch nahi karen ge mujhe umeed hai ke mujhe apna paisa wapas aajay g
+building,daraz,272,happy,price:happy,3,bura nai h iss keemat may
+building,daraz,273,unhappy,works:unhappy price:unhappy,2,bohat kharab numeral pehlay pallay store par koi app dastyab nahi thi baar baar cal noon mails ke baad mujhe app ke liye vindr ko hadayat di gayi app ab install hogayi hai lekin gharri ka khud band hojata hai aur dobarah nahi khoola jata hai yeh aap ke pesey lout raha hai mein apni raqam ki masnoaat par zaya honay par bohat pareshan hon mein ne usay sirf aik din ke liye istemaal kya aur iss ka mere liye koi faida nahi sun hwa
+building,daraz,276,happy,price:happy works:happy quality:happy,4,yeh fitness band nah sirf aik intahi susti kharidari hai balkay yeh faalit mein waqai uch good hai yeh mujhe baghair kisi muawza ke pohanchaya gaya tha lehaza mein nahi jaanta tha ke yeh muawza khatam sun hwa hai ya kharab yahan taq ke mein nai iss par charge kya aur ab iss ki ziyada se ziyada salahiyat par kaam karna gharri halkay wazan ki hai kaafi paidaar hai aur iss mein har woh cheez hai jis ka ishtihar mein wada kya gaya tha band ka band iss ko mehfooz rakhta hai aur phone se munsalik honay ki wajah se yeh aur bhi mustahkam hojata hai behtar hai kyunkay mein iss par apne calls aur paighamaat ki apni tamam it tila aat ko aat kar sakta hon
+building,daraz,278,mixed,works:mixed,1,battery achi hai taqreeban teen din ka back up lekin jab aap iss gharri mein ularam ko adjust karte hain ya jab bhi cal msg aata hai tu iss se kampan hojata hai aur jab mein chal nahi raha hon iss waqt bhi un iqdamaat ki tadaad mein izafah hota hai jab mein jaagta hon tu ziyada tar yeh ularam ki wajah se kampan ke qadmon bcz ka kehna hai iss numeral ka maqsad mere liye chalanay ke liye hai iss ki koi nahi
+building,daraz,280,mixed,price:unhappy,3,yahan ki qeemat hai lekin woh hazaar aur kuch aur bhaij dete hain
+building,daraz,309,happy,works:happy,5,zabardast numeral behtareen cheez mein se aik battery hai iss mein hafta aur bhi ziyada waqt hai
+building,daraz,347,happy,works:mixed quality:happy,5,mein ny iss ka hukum diya tha kyunkay mein ny daraz ke baray mein bohat saaray jaizay dekhe hain jo misbet hain aur mein hamesha un jaisay jadeed alaat ki talaash mein rehta hon mein thora sa mayoos hon kyunkay mere phone s par ularam kaam nahi kar raha hai mein ny har mumkin koshish ki hai majmoi tor par masnoaat ki tamam khususiyaat bohat achi terhan se kaam kar rahi hain aur taamer shuda miyaar deegar cheeni version se behtar hai mazeed bar aan jab aap usay pehantay ho tu yeh achi lagti hai kyunkay iss ka patla aur patla design hai lehaza mein iss ki sifarish sab ko karoon ga
+building,daraz,348,unhappy,works:unhappy quality:unhappy,1,yeh gandagi nah khareedain iss ke qabil nahi hai mere aala kehkashan s kinare ke sath mutabqat nahi rakhtay unhon neh usay wapas nahi kya aur usay wapas nahi bheja khud baichnay walay ke jaizay mein jaali tabsaray dil ki sharah meter nahi hai ghalat sensor nahi hain sirf aik ghatiya
+building,daraz,350,mixed,works:mixed,2,watch theek kaam kar rahi hai lekin yeh mere phone se marboot nahi hai jahan himayat haasil ki jaye
+building,daraz,351,happy,quality:happy works:happy,4,mein ne usay mustaqil tor par pehan rakha hai aur iss mein bunyadi tor par woh tamam cheeze hain jin ka zikar ki wazahat mein kya gaya hai iss ki quality ke hawale se mere taraf se koi masla nahi hai miyaar achha mehsoos hota hai aur band khud bhi achha lagta hai yeh waqai pani hai muzahim mein ne yeh pehna sun hwa hai jabkay mein ne iss ke sath hi shower kya tha aur ab bhi kaam kar raha hai meri raye mein calorie meter durust hai battery ka waqt kaafi hai mera tajurbah imandaar hona achha hai
+building,daraz,371,none,,3,kya ya kaam karta hai ios p
+building,daraz,375,happy,works:happy,5,yeh taakay ka aisa herat angaiz tukraa hai waqt zahir karne ke ilawa zahir hai ke iss mein mutadid deegar fitness khususiyaat bhi hain jaisay jalti hui calorie ginti hai aur alarm aur caller ki ittila ke liye bhi istemaal ki ja sakti hai
+building,daraz,403,happy,works:happy,4,yeh bend mehez na qabil maffi hai aur iss ka har aik hissa tawaqqa ke mutabiq tha mein iss ki tamam khususiyaat aur iss se kitna achchca kaam karta hon iss se bohat mutmaen hon battery ka waqt iss sab se behtar hai aik hafta aasani se mujhe hai aur iss terhan ke tareeqon ke sath notification alert heart monitor marhala calculator waghera rozana ki bunyaad par mere adad u shumaar ko seekhnay ke l its behtareen hai
+building,daraz,405,none,,4,mein ne kal hi yeh khareeda hai mein janna chahta hon ke kya mein iss ke kampan waza ko band karsaktha hon aur usay bajne ki hesiyat se rakh sakta hon
+building,daraz,410,happy,works:happy quality:happy,4,fitness band mere liye bohat acha kaam karta hai mein nai iss ke baray mein online parha aur phir iss ke order karne ka iradah kya ularam aur notification up date se le kar iss mein bohat si achi khususiyaat hain yeh bhi hai ke mein istemaal shuda electronic ke muqablay mein iss ki battery ziyada lambi rehti hai mein nahi tha miyaar ke achh ie honay ki tawaqqa kar raha hon aur mujhe khushi hai ke mujhe yeh behtareen miyaar mein mil
+building,daraz,411,happy,,5,may ny ie chez bhot enjoy kya ha may zaroor kaho ga leny ko
+building,daraz,425,happy,,5,ya acha product hau eay may ny phely bar kuch online khareeda hai
+building,daraz,426,happy,works:happy,5,yeh bilkul isi terhan kaam karta hai jaisay mein nai iss ki tawaqqa ki thi mein chobees ghantay khud par nigah rakh sakta hon aur apni dawaiyon ke liye bhi alarm laga sakta hon yeh sunehry saloon mein logon ke liye bohat mufeed hai aur yeh seekhnay mein yeh waqai asan hai bhi istemaal karen
+building,daraz,428,happy,works:happy,5,yeh bohat jadeed aur vaqata helpful madadgaar bhi hai mein abhi kuch arsa se iss ka istemaal kar raha hon aur iss se munsalik honay ka kya matlab hai iss ki nai wazahat hogayi hai iss baind ke liye super likes
+building,daraz,453,happy,works:happy,5,battery iss ki sab se barri khasusiyat hai kyunkay yeh mere liye din se ziyada waqt se kaam kar rahi hai aur ab bhi iss mein ras hai mein iss ke muqablay mein bhi foot baithak ka malik hon yeh itna mashhoor nahi hai lekin yeh isi terhan kaam karta hai asan hai aur bhi qaim
+building,daraz,454,unhappy,works:unhappy,5,batter bhot waek h iss ki aur waterproof b nai h ya
+building,daraz,455,unhappy,delivery:happy works:unhappy,3,jaisa ke mein nay kal iss bind ko order kya tha aur aaj ki taiz raftaar tarseel ko kehte hain aur mujhe iss numeral se koi warranty nahi mili kyun nahi maloom ke mein nay pehlay hi daraz team se kyun shikayat ki hai lehaza iss cheez ko khareedne ke baad aap ko warranty milni hai ya nahi iss ki jaanch partaal karni hogi haqeeqat yeh hai ke yeh bind koi foot butt bind nahi hai iss product ka asal naam x s hai bind touch screen nahi hai lekin sirf itni hi jagah hai jahan aap apni ungli se touch kar saktay hain aur battery ka waqt shayad iss se kahin ziyada nahi hai aam aayi bind jaisay bind aur haan alarm ghari ko aayi u s aayi phone device ke sath koi masla darpaish hai kyun nahi jantay kyun
+building,daraz,459,happy,works:mixed,4,lambi lambi lambi battery ki zindagi lekin notification set up itna acha nahi hai lekin theek alarm bhi theek hai mein aap ko mahswara dun ga ke agar aap ko apne mobile se bohat ziyada mulawis hai tu aap ko fa aal rehne ke l must usay zaroor istemaal karen
+building,daraz,505,happy,price:unhappy,4,aa thora mehghan ga costly h overall acha hai
+building,daraz,507,happy,works:happy,5,yeh mujhe apne bhai ke liye mila hai aur woh vaqata really usay pasand karta hai mujhe usay kabhi istemaal nahi karna para lekin iss ke paas har waqt yeh baat hoti hai battery ki zindagi aur yeh iss ke phone se kaisay hai iss ke baarey mein bohat baat karta hai lehaza yeh achchca hona chahiye
+building,daraz,512,happy,works:happy,4,iss fitness bend ke baarey mein sab se achi baat iss ny apni sahet aur nigrani ke baarey mein mujhe zahanat se dochar kardiya hai nah sirf yeh mujhe iss par apne phone ki ittila deta hai balkay iss ki apply kishn ke zareya iss ka muwafiqat pazeer mujhe apne dil ki nigrani karne deta hai aur iss ki lambi lambi battery bhi hai jis par mein apne tamam ko tarteeb dainay mein bohat mufeed paaya
+building,daraz,550,happy,works:happy,4,yeh iss ke kaam karne ki terhan kaam karta hai tamam tareeqon se bilkul kaam hota hai aur yeh bhi dekhnay ke liye kaafi sajeela hai
+building,daraz,551,happy,works:happy,5,mein usay pasand karta hon itna aram da sajeela aur intahi durust honay ke douran istemaal karna itna asan hai mein ne usay neend aur chalne ke tareeqon ke liye khareeda lekin haqeeqat mein meri herat ke liye tamam tareeqon ka istemaal kar raha hon battery ki taweel muddat taq charge hota hai waqt aur aasani se charge ho jatay hain bohat achchca aik aur kharidari zaroor karen ge kuch bhi mil sakta hai iss ka sirf nichala hissa yeh hai ke chhootey dasti taqreeban manual asan hai
+building,daraz,1041,none,,5,silent alarm ya vibrate alarm hi iss may subha uthny k liye
+building,daraz,1043,unhappy,works:unhappy,1,yar ye meine ye soch ke mangwayi thi ke mein jo running karta hon mujhe uska track record rahay roz ka laken iss mein ye masla hai ke jis cheez ke liye ye banai gai hai us kaam mein hi achi nahi hai iska display bilkul bright nahi hai dhoop mein kuch nazar nahi aata apko haath se shade dena parhta hai secondly yeh mobile se connect nai hora kyunkay iski app playstore pe hai hi nahi pata nai kahan se download karne ka bol raha tha tou mujhe yeh bilkul samajh nahi aya
+building,daraz,1048,happy,works:happy,5,iss ke baray faiday hain yeh band jab se meine lia hai mein bohat khush hon iss mein who sab kuch hai jo meine umeed ki thi aur battery life bari achi rahi hai jab bhi mein subah ya shaam jog ke liay nikalta hon tou ismein jo step counter aur heart rate monitor hai uski madad lekar apne aap ko jaanchta hon aur iss se yehi maloom hua ke aisay products ki bohat zaroorat hai logon mein
+building,daraz,1051,happy,works:happy,4,yeh getiit fitness band bari eham cheez hai iss se mein hamesha update rehta hon ismine mukhtalif setting sbhee hains sleep mode alarm mode notifications deta hai yeh bhi aur iski battery tou aik charge mein hi hafta chala leti hai
+building,daraz,1052,happy,works:happy,4,yeh band tou bohat madadgaar hai iss se mein apne sehat ka bhi andaza laga sakta hon calorie tracker bhi hai aur steps bhi record karta hai mein bohat khush hon iski kareedari se aur dosaron ko bhi recommend karunga
+building,daraz,1600,unhappy,works:unhappy,1,heartbeat monitor nh iss mai nd batry timing bhi achi nh dont buy it
+building,daraz,1370,mixed,,3,normal hai
+building,daraz,1373,happy,quality:happy works:happy,4,kaafi sahi laga mijhay ye cheezquality iss ki theek haiistamaal karne may b hi kaafi sahi laga mijhay aur jis kaam k liay maine lea tha wo bhi sahi hojata hai mutmain hon bilkul iss se mai
+building,daraz,1374,unhappy,works:unhappy,1,mein pehlay bhi daraz se chizen mangwata raha hon laken aaj tak itni fuzool cheez nai deliver hui mjhe matlab ye product dikhne mein tou sahi hai ur damage nahi hai kahin se laken kia faida isse product ka jisko aap istimaal nahi kar saktay iski blades bohot bakwas hain kuch bhi chop nahi hota bohot force lagani parhtee hai ur adhi chizen tou atak jati hain iss mein jab mein purpose iska pura nahi horaha toh faida kia isi cheez ka
+building,daraz,1378,happy,price:happy works:mixed,3,yehi cheez maine market mein dekhi thi laken jana nahi ho paaya ur ittifaq se mujhe ye daraz pk par nazar agai kaam price mein toh maine mangwa liay hai iss ki blades inhon ne itni sharp nahi banai aksar products mein mujhe kaafi zor lagana parh jata hai ur kuch tu atak jati hain toh phir blade nikal kar inhe nikalna parta hai ur dosra ke barhi sabziyon ke iss ke size ka kaatna parta hai laken ye saari sabziyon ke ek sath ur ek hi shape ur size mein kaat ta hai toh kaafi hadd tak kaam asan hojata hai laken bus blades thori ur tezz honi chahiye thi baki sahi hai
+building,daraz,1379,happy,works:happy quality:happy,5,masha allah yeh bohat hi acha hai aur mein iske kaam aur iske material dono se hi bohat satisfied hon sbzian aur phall kaatne mein ab mjhe koi masla nahi hota aur khudhi apni marzi se apne liye salad b bana leta hon dicing slicing sb iss se asan banadia hai
+building,daraz,1380,unhappy,works:unhappy,3,dikhne mein tou itna acha hai yeh lekin chalatay waqt tou bilkul bhi maza nai aya choti sabziyabn aram se cut hojati hain lekin bari wali bohat mushkiloun se chiop hoti hain kiunkay iske blade bari size ki sabziyon ko support nai karte agar apko thori si bhi lambi sabzi kaatni hou toh apko uske pehlay apni knife se hisson mein karna hoga toh yeh iski blades ke size ka hojayega meine jaisa parha tha waisa experience mujhe nai milla tou mein itna khush nai hon
+building,daraz,1384,happy,works:happy quality:happy,5,zabardast cheez hai yaar sabzi kaatna itna asan nahi tha pehlay jitna ab hogya hai iss se bohat hi behtareen quality k taiz blades hain iske aur plastic ki quality b bohat achi hai usay karne may asan hai aur acha b hai ab sabzi phal kaatna behad asan hai chahey slicing karna ho dicing ya grating saray k blades iske zbrdst hain
+building,daraz,1388,happy,quality:happy price:happy works:happy,4,abhi tak jitna bhi nicer dicer ko istemaal kia hai bara aramday experience raha hai mera na tou mujhe iski quality se koi shikayat hai aur na hi iski price se iss price mein jo cheez milli hai who bohat achi hai aur iss ne mera adhay se zyada kaam hi asan kardia hai sabziya ya phal kaatna bohat asan bangaya hai aur well presented salads banana bhi youtube videos dekh kar seekha hai
+building,daraz,1392,happy,works:happy,5,zindgi asan
+building,daraz,1393,unhappy,works:unhappy,3,dikhne mein tou itna acha hai yeh lekin chalatay waqt tou bilkul bhi maza nai aya choti sabziyabn aram se cut hojati hain lekin bari wali bohat mushkiloun se chiop hoti hain kiunkay iske blade bari size ki sabziyon ko support nai karte meine jaisa parha tha waisa experience mujhe nai milla tou mein itna khush nai hon
+building,daraz,1396,happy,works:happy,4,bawarchikhanay ke kaam ke liay yeh nicer dicer bohat umda hai aur bohat amdad bhi karta hai iusko jab se laya hoon begum ne iska khoob istemaal kia hai kehtee hai ke asan bhi hai aur tez bhi agar who khush hai kaam se tou mein bhi
+building,daraz,1397,happy,works:happy quality:mixed price:happy,5,bohat khoob yeh nicer dicer bohat hi madadgar hai aur chalne mein iss se behtar cutters iss price mein nai milte thora plastic mazbooti ko maar deta hai lekin mei miski cutting se mutmaeen hon saray blades achi quality ke hain aur baasni kaam hojata hai
+building,daraz,1399,mixed,works:happy quality:unhappy,4,nicer dicer bari kamal ki cheez hai chalalne mein tou bohat asan hai lekin iski plastic ki quality se mein itna khush nai hon blades jitne bhi hai cutters choppers graters sab achay hain aur kaam bhi karte hain sahi sae lekin halki quality hai tou bohat ihtehat se kaam karna parhta hai
+building,daraz,1401,happy,works:happy,4,nicer dicer tou jab se aya hai roz hi istemaal mein hota hai aur wife ke baqol aisay aur bhi cutters apko daraz pe rakhnay chayiey kitchen ka kaam pehlay se bohat tez aur khaanay ki serving aur behtar lagti hai
+building,daraz,1408,happy,works:happy,4,nicer dicer mujhe bohata achi lagi hai isko roz istemalk karta hon aur jitne taiz iske blades hain uske hisaab se cutting kaafi achi hai result bhi bohat achja laga saray pieces aik jaisay cut hotay hain
+building,daraz,1409,happy,quality:happy works:happy,4,quality iss nicer dicer ki aa one hai aur isko istemaal karna asanbhee hai aur mazedar bhi mukhtlif blades ko istemaal karke mukhalif tareeqon se salad kaat saktein hain
+building,daraz,1411,unhappy,works:unhappy quality:unhappy,1,mujhe tou iska itna faida nai hua meine socha tha ke shayed kaam mein behtari aur aasani ayegi lekin isne tou kaam kou aur phansaa dia hai quality bari kharab hai istemaal karne ka dil hi nia karta
+building,daraz,1412,happy,works:happy quality:happy,4,nicer dicer se ab kaam pehlay se bhi zyada asan hogaya hai sabziyan you toun kattee hain jaisay makhan ho aur blades ki quality bhi abri zabardast hai ghar mein jo bhi istemaal karta hai matmaeen hain
+building,daraz,1413,mixed,quality:unhappy works:unhappy,3,acha tou hai yeh nicer dicer lekin iss ki quality se mein itni razi nai hon iske blades achay hain lekin sahi chopping nai karte aur kabhi kabar bohat hi zyada muskhil hojati hai usay karne mein iska koi behtar haal hona chyeiy warna iska arm hi toot jayega
+building,daraz,1414,happy,works:happy,5,nicer dicer ne tou kaam ko kuch zyada hi asan bana dia hai ab kitchen ki khwaari ka sahi solution yehi hai ismein mukhtalif cutters aur blades hain jo mukhtalif phal aur sabziyon ko finely dice aur nicely cut karke present karde bohat sharp blades hain jo performance mein bhi aa one aur safai karne mein bhi aa one
+building,daraz,1415,unhappy,works:unhappy,2,kaafi mushkil hai iska istemaal tv mein tou jhat se hojata hai jahan tou aik aaloo sahi se kaatne ka naam nai leraha bar bar darh rehta hai ke abhi yeh tootay ga aur masla hojayega
+building,daraz,1417,unhappy,works:unhappy,2,iss ke blades ghissay hue hain tairi mairi cutting se behtar yehi hai ke wapis chori aur chopping board ka istemaal shuruh hojaye
+building,daraz,1419,unhappy,works:unhappy,2,iss ne tou kaam pehlay se aur zyada mushkil bana dia itna acha ho sakta tha isse agar iske blades ghissay hue nai hotay na tou sahi se chalte hain aur na hi kaattte hain
+building,daraz,1420,happy,works:happy quality:happy,4,iss ne meri bohat amdad ki hai kitchen mein sabziyan kaat kaat ke tang aagaee theem lekin isne bohata cha kaam kardia mere liay blades ki quality se lekar mukhtalif purzon ki mojudgi se bhi daraz pe trust aur barha q
+building,daraz,1421,happy,works:happy,4,nicer dicer acha chal raha hai salad bana ne ke liye tou bara hay mufeed saabit hota hai aur dhoney mein bhi asan hai
+building,daraz,1424,happy,works:happy quality:happy,4,zabardast eay really like it iss se tou ab kaam aur bhi asan aur tez ho chuka hai quality se bhi aur performance se hi satisfied hon mein
+building,daraz,1430,happy,works:happy,4,jaisay reviews mein likha tha waisa hi kaam karti hai tou jo umeedin rekhen theen isse wohi perform karke deraha hai iske dabbay mein mukhtalif pieces hain jo sab apni tashree pe mukammal torhh par utarte hain kaam bhi jaldi karte hain aur result bhi instant dekhatay hain
+building,daraz,1437,unhappy,works:unhappy,1,apki product usay ki hay mein ne laikin woh theek nahi hay jab potato ki chips bananay k liye uski cut karti hain tou blade neechy chali jati hain ur potato cut nahi hota
+building,daraz,1891,happy,quality:happy works:happy,5,daraz pk se maine pehli bar order kia hai yeh ur alhamdulillah bohot acha product hai iski blades bus thori ur sharp honi chahiye thi kyunkay kaafi zor lagana parhta hai sakht sabziyon pe laken ye barhi kaam ki cheez hai agar salad banani hou tou bohot jaldi ban jati hai maine tu iss se ramzan mein fruit chaat tak banai hai plastic ki quality achi hai kyunkay jitna zor iss pe lagaya jata ha halki quality ka plastic toh foran toot hi jata bus iske liye apko barhi sabziyan kaat kar iske size ki karni parhtee hain mein iss product se behad mutmaeen ho
+building,daraz,1892,happy,works:happy quality:happy,4,bohat acha hai yeh nicer dicer aur iss may bohat saray kaam k blades hain jin se chopping slicing even french fries b aram se katleti hon mein bs iske sath manual hona chhaiye tha qk mjhe isse smjhne may thora time laga tha manual hota tw aisa na hota easy hojata aisay samjhna aur istemaal karna wese overall iski quality kaafi durable hai aur blades b sharp hai
+building,daraz,519,happy,quality:happy,5,product mil uski qualit achi thi
+building,daraz,520,happy,quality:happy price:happy,4,yeh jootay ki aik achi jori hai yeh chamray ki terhan nazar aati hai lekin haqeeqat mein aisa nahi hai yeh aik alla miyaar ki rekseen hai jo chamray ki terhan dikhti hai mein jootay ka aik jora haasil karna chahta tha jo qeemat ke mutabiq hai aur yeh har jagah pehna ja sakta hai mein ne un jootay ka hukum diya aur jab mujhe yeh cheezain mil gayeen tu mujh par aetmaad karen ke woh itnay achay thay ke yeh haqeeqat mein mujh par bohat achha lagta hai quality bohat umdah hai aur mein bhi aram se un jootay mein chal sakta hon
+building,daraz,522,happy,quality:happy,4,yeh chamra nahi hai lekin yeh aik alla miyaar ki hai yeh mere peeron par achi lagti hai aur mein iss ke sath aasani se chal sakta hon un jooton mein lambi paidal chalna theek hai aur iss se mere peeron ko takleef nahi pahunchti jootay aram da aur pursukoon hain aur yeh jald se chilkay nahi cheenta yeh aik chamakdar hai sirf aik hi kharabi yeh hai ke woh dobarah aasani se matti pakadati hai basorat deegar majmoi tor par yeh jootay bohat achay hotay hain aur mujhe yeh pasand hai jis terhan se woh iss ki qeemat par ghhor karte nazar atay hain
+building,daraz,523,happy,quality:happy price:happy,4,yeh jootay pahannay mein waqai aram da aur pursukoon hain aur yeh achi terhan se silai aur achi terhan se banaye gaye hain qeemat ke liye yeh uch cas tor par idhar idhar pahannay ke liye un jootay ka intikhab karna aik behtareen intikhab hai
+building,daraz,524,happy,quality:happy delivery:happy,4,quality product hai aur delivery timg b chee hai
+building,daraz,575,unhappy,quality:unhappy,1,kkhuda ka shukar hai ke unhon nai chamray ka lafz hazf kar diya hai mein nai hukum diya ke jab qeemat ho mein nai usay sasta samgha agar yeh chamray mein hai tu pouncha yeh chamra nahi tha mujhe khredar ko nazar andaaz karne se bachney ke l leather chamray ka lafz wahan se hataane ki shikayat hai kharab miyaar
+building,daraz,577,unhappy,quality:unhappy,1,barah karam nihayat hi bohat kharab miyaar ko khareedne ke liye
+building,daraz,579,mixed,quality:happy size:unhappy,4,numeral ka miyaar behtareen hai lekin mein ne size ko order kya lekin mein ne size wusool kya jo nahi hai iss ki bajaye unhon ne delivery sleep par size ka zikar kya
+building,daraz,580,unhappy,size:unhappy quality:unhappy,4,mein un jootay se qadray mayoos tha pehlay mein ne aik size ka order diya tha jo mere liye thora chhota tha kyunkay woh daraz par dastyab nahi they koi bhi jo un jootay ki silai istemaal karne ke aik mahinay ke baad bahar arhha hai jo qadray mayoos kin hai agarchay woh aram se hain
+building,daraz,582,unhappy,quality:unhappy,2,yeh achay lagtay hain lekin un ke baray mein sirf aik hi cheez achi hai un ke baray mein afsoosnaak baat yeh hai ke woh waqai aram se nahi hain jaisa ke aap un ki tawaqqa karen ge woh meri raye mein sirf ostan jootay hain yeh bhi acha nahi tha
+building,daraz,621,unhappy,,3,uthn ach ny h jitna may ny socha tha
+building,daraz,622,happy,quality:happy price:happy,4,mein vaqata this iss numeral ke miyaar se bohat mutmaen tha un ki takmeel aur design bohat acha tha kyunkay aap ko dosray jootay mein iss terhan ki saadgi nahi millti jootay achh and aur qadray aram se thay theek hai un ki qeemat susti thi jo majmoi tor par itminan bakhash safar ka baais banti hai
+building,daraz,624,happy,quality:happy size:happy colour:happy,2,theek hai mein ne haal hi mein un jooton ko apne nafs ke liye order kya tha aur mere liye yeh vaqata aik bohat aaccha tajurbah raha hai jo jootay pohanchaya gaya woh bilkul waisa hi tha jitna ki tafseel mein dekhaya gaya hai mawaad ka miyaar bohat aaccha tha aur jootay waqai thay naram aur aram da aur pursukoon hai aur woh mujhe bilkul foot bhi rakhtay hain lehaza yeh aik bohat aaccha tajurbah tha
+building,daraz,625,unhappy,quality:unhappy colour:unhappy,1,jootay bohat kaam miyaar ke hain aur asal mein tasweer mein nahi dekhaya gaya tha bas usay du baar pehna aur phataa bura tajurbah
+building,daraz,626,unhappy,quality:unhappy colour:unhappy,3,yeh aik jaisay nahi hain jaisa ke un ki tashheer ki jarahi hai mein maadi miyaar ke sath sath un jootay ke design se bhi mutmaen nahi hon halaank sara din pahannay mein tanha hi aram da hai iss ki takmeel ka fuqdaan hai
+building,daraz,627,happy,quality:happy,5,theek hai iss ka miyaar mohazab hai mein ny yeh pehna nahi hai lekin yeh waqai achay lagtay hain un ke baray mein design behtareen cheez hai aap ko yeh makhsoos loufer design nahi milta jo un dinon har aik p_hnta hai lekin aap ko qadray achh better faida milta hai jooton ke miyaar ko mehsoos karne aur thori der ke liye pahannay se achcha lagta hai istehkaam mujhe iss ke baray mein waqai yaqeen nahi hai kyunkay mein ny un ko munasib tareeqay se nahi pehna hai aur nah hi taweel arsay taq balkay aik cheez yaqeen hai ke yeh waqai shlwar kameez ke sath achay lagtay hain
+building,daraz,667,unhappy,quality:unhappy,1,koi chamra nihayat hi naaqis aur kharab miyaar ka mawaad bohat kharab silai
+building,daraz,668,none,,4,mein ne ko size ka order diya hai aur number nahi delivery butt order par adaigi abhi tak nahi ki gayi hai
+building,daraz,669,unhappy,size:unhappy,3,mere tamam jootay size ke hain lehaza mein ne size ka order diya yeh bilkul bhi foot nahi tha bohat chhota tha
+building,daraz,670,happy,size:happy quality:happy,4,yeh jootay bilkul theek hain mujhe waqai khushi hai ke yeh achi terhan se foot hain aur yeh mawaad aik aaccha chamray ka miyaar bhi hai mein inhen aram da aur pursukoon aur bazabta istemaal ke liye istemaal karta hon aur un jootay ko barqarar rakhna bhi bohat asan hai
+building,daraz,671,happy,quality:happy size:happy price:happy,4,yeh waqai aik umdah jori hai aur yeh maghribi kapron mein bohat achi lagti hai yahan taq ke yeh kurta shlwar ke sath bhi aik saaf suthri nazar deta hai dd size itna kaamil tha jaisa ke mujhe iss par shak tha yeh mawaad khalis chamray ki nahi hai lekin yeh qeemat ke mutabiq waqai mein aik achcha mad is hai yeh naram aur aram da aur pursukoon wahid ki wajah se mujhe ziyada se ziyada raahat ki satah muhayya karta hai yeh bohat sajeela lagta hai aur samnay wala design iss jori mein aik kashish jorta hai yeh yakeeni tor par herat angaiz soda tha iss ki qeemat aur miyaar ke liye mein usay baqaidagi se bhi istemaal kar raha hon
+building,daraz,710,happy,quality:happy,4,mein yeh jootay bohat pasand karta hon inhen aisa mehsoos ho sakta hai ke woh baqaida hain lekin woh paidaar bhi hain bazabta aur arram da aur pursukoon nazar atay hain aur mahaaz par umdah silai achh it baat qabil zikar hojati hai mujhe joota chamka dainay wala mila iss ke sath jo ke ostan sa hai mein ne behtar ko dekha hai aur istemaal kya hai lekin iss ki yahi soch hai ke
+building,daraz,712,unhappy,quality:unhappy,1,chamray ke jooton ki iss terhan ki kharab daraja bandi yeh yakeeni tor par kisi zawiye se chamray ke nahi hain jooton ka miyaar vaqata poor kharab hai jaisay aap aik baar pehantay ho aur pheink dete ho mujhe waqai mayoosi hui hai
+building,daraz,714,unhappy,quality:unhappy,3,yeh jootay itnay achay nahi hain mujhe iss se bohat tawaqqa ki gayi thi lekin mein iss se khush nahi hon ke joota kaisay tayyar kya gaya hai samnay walay hissay ka chipkna bohat kharab hai aur chamray ka miyaar bhi aaccha nahi hai
+building,daraz,715,happy,quality:mixed,3,achi lag rahi hai lekin sirf aram da aur pursukoon istemaal ke l
+building,daraz,716,unhappy,quality:unhappy,2,mein jootay ka miyaar pasand nahi karta tha kyun ke woh pehlu se kharab hogaye thay aur maadi nuqsaan iss noiyat ka nahi tha jis ki wajah koryir company kere gi barah karam aap ko bhejnay se pehlay jaanch karne ki darkhwast hai
+building,daraz,717,unhappy,quality:unhappy,3,ab un jooton ka koi bara purastaar nahi hai jab mein ne iss ki khoobi ka tajurbah kya hai aur mad very bhi itna achchca nahi hai aap usay dekh satke hain aur kya mamlaat hain iss ka pata laga saktay hain silai se le kar kisi hadd taq airee aur miyaar chamray bhi ameer nahi hai
+building,daraz,743,unhappy,size:unhappy,1,yeh bilkul achay nahi hain woh waqai mein buri terhan foot baithtay hain aur meri unglio ko pahannay ke baad waqai mein buri terhan se chout lagi hai mein usay aik sitara bhi nahi deta tha
+building,daraz,1063,unhappy,quality:unhappy,1,bilkul bekar shoes send karte hn koi bay na kare mn bhi le kar pashta raha hn
+building,daraz,1066,unhappy,quality:unhappy colour:unhappy,1,bilkul rd class quality hai agar koi b cheez jo dikhao wohi customer ko deni chahiye laikin yahan aisa bilkul b nahi kindly carefully fulfil your commitments
+building,daraz,48,happy,quality:happy works:happy,4,glass muhafiz aur naram case back dono waqai achi terhan se tayyar hain aur jab se mein ne box khoola mein ne jo kuch pohanchaya iss se mutmaen hogaya bilkul tayyar bohat mazboot aur mein usay yakeeni tor par qabil aetmaad kahoon ga kyunkay yeh ab taq kaam kar raha hai aur yahan taq ke sab se ziyada garam dinon mein glass bhi nahi phataa hai
+building,daraz,60,mixed,colour:unhappy,1,thumb grip lya hai achi hai lakin picture may kuch aur chez dekhai hai aur ya orb sy b nai h
+building,daraz,99,happy,works:happy,5,herat angaiz choti choti cheeze zabardast bus aur zabardast awaz shukriya
+building,daraz,105,mixed,works:unhappy,4,phone acha hai lakin infinix ki bttery kaam hai
+building,daraz,181,mixed,quality:happy,5,umdah tamirati miyaar lekin mera mahswara hai ke redmi ke liye jana hai jis mein aik taaqatwar si pi you aur finger print sensor aur aik hi qeemat mein aylominim frame hai
+building,daraz,221,happy,delivery:happy,5,iss phone ke liye bohat ziyada aur good seller communication ka bhi
+building,daraz,285,unhappy,size:unhappy quality:unhappy,2,mein ne barray size ka order diya kameez theek thi aur bilkul foot bithti hai aur dosra rasta bohat tang tha plus cheeze achi nahi hain
+building,daraz,488,none,,1,ya juty rubber sy banny hai
+building,daraz,500,happy,price:happy,5,mujhy psnd hai amazing chez h price b kaam hai
+building,daraz,514,happy,price:happy quality:happy,5,mein ne bohat aram da aur munasib qeemat khareedi aur mil gayi hai daraz ka shukriya
+building,daraz,604,happy,delivery:happy quality:happy,5,waqt par masool sun hwa achay miyaar ka mawaad jo aik khanaay mein pack kya gaya hai
+building,daraz,635,unhappy,delivery:unhappy quality:unhappy,1,aik haftay ke taweel intzaar ke baad ghalat ki farahmi jo kuch mujhe mila iss ka kharab miyaar daraz ko iss mein check aan balance rakhna chahiye
+building,daraz,690,happy,,5,meri zaroriat ke mutabiq aik hi zabardast soda pack sath hi aap ka bohat bohat shukriya kkhuda kere
+building,daraz,760,happy,size:happy quality:happy,5,size bilkul foot baithta hai aur chizen bhi bohat mutasir kin hoti hain waqai garam aur aram da un sab se barh kar
+building,daraz,781,mixed,size:unhappy quality:happy,5,miyaar ki masnoaat sirf masla size ka hukum ghalat tha yeh bohat bara tha
+building,daraz,791,mixed,colour:unhappy quality:happy,3,mein ne socha ke gallery mein dekhaya gaya rang isi terhan ka hoga lekin iss ka rang ziyada gehra hai har terhan ke miyaar ki masnoaat achi lagti hai lekin baichnay walay ko masnoaat ki asal rangat zaroor dikhani chahiye
+building,daraz,814,happy,,5,daraz mein sab se acha soda
+building,daraz,822,happy,quality:happy,4,bus lais sahi nahi magar quality great thanda motai mein bohat acha
+building,daraz,936,unhappy,quality:unhappy colour:unhappy,1,chamra nahi tafseel app par sara sar ghalat hai
+building,daraz,953,mixed,quality:unhappy price:happy,4,quality bhot achi nai lakin keemt k lihaz sy thek h
+building,daraz,989,happy,works:happy,5,audio clear h aur mughy ye bhot pasand h case bhi acha h
+building,daraz,1022,happy,,5,butiful mal hai ye
+building,daraz,1026,happy,price:happy,4,in this price its good recommend tu others
+building,daraz,1096,mixed,colour:unhappy,5,hay tu boht acha bot color kutton ne kiu aurbdia hay
+building,daraz,1111,happy,,5,good hai bht achi jackat hai sar
+building,daraz,1126,mixed,quality:unhappy,5,karahi achi hai lekin kapra kuch acha nahin lawn cotton nahin kuch ur hai jese latha hota hai wesa hai per theek hai
+building,daraz,1161,happy,quality:happy,5,quality bht achi hai product ki
+building,daraz,1165,happy,colour:happy price:happy,5,considering thay price jo details pictures mein dikhaya hai wohi item dia hai trusted seller
+building,daraz,1187,mixed,price:happy,3,scent tou achi hai liken itni koi long lasting nahi hai price ke hisaab se bus okay hai ye perfume
+building,daraz,1235,happy,works:happy,5,result kaafi acha raha
+building,daraz,1278,unhappy,price:unhappy,1,yar discunt ki naam per dhokha hi koi dicunt nen tplink nd market price ruppes hi yahan hzar kh kar disunt di kar duble ki pemint per single di rhi hin daraz pk ka mear kharab ho rha hi iss ka koi haal nkalen
+building,daraz,1281,happy,,5,bht achcha hi labtop hi
+building,daraz,1303,happy,price:happy,5,ye mic best hi un doston k liye jo mobile se video shoot karte ya recrding karte hen youtube k liye kamqeemat men aik acha mic hi
+building,daraz,1311,happy,quality:happy works:happy,4,acha product hai kaafi mjhe iss se koi shikayat nahi quality b munasib hai saray screw drivers bohat kaam atay hain ghar k chotay motay kaam khud karne k liye iski grip b kaafi achi hai aur mein iss product and daraz dono se mutmaeen hon
+building,daraz,1365,happy,,5,boht achi prodect ha great exprince
+building,daraz,1462,happy,,5,awla cheez hai yh tu
+building,daraz,1472,happy,quality:happy price:happy works:happy,4,bhot achi cheez hai yeh iski quality bhot achi thi iski price ke hisaab se mein isse hafton se usay karraha hon ur kaafi hadd tak ye mere chest par asarandaaz hai roz subah minute istimaal karta hon ur pura din active rehta hon iske grip waghera bhi bhot comfortable hain koi takleef nahi hoti
+building,daraz,1507,happy,works:happy quality:mixed,4,taqreeban din mein bar usay karleta hon isse adhay adhay ghantay ke liye ek mahina tou hogaya hai mujhe ur mere body par stretch marks agaye hain jiska matlab yeh hai ke exercise mere oopar bhot achi tarah asar andaaz hain laken ek masla lagta hai mujhe jab isko pura stretch karta hon tou esa lagta hai ke ye kisi bhi waqt toot jayega jiski waja se mein iss par poori jaan nahi lagata baki iske footpads achay hain comfortable ur handle bhi comfortable hai toh mujhe isse usay karne mein koi masla nai hota
+building,daraz,1508,happy,quality:happy works:happy,4,bohat acha hai mein istemaal kar rha hon aur bohat faida horaha hai iss se material acha hai iska spring b acha hai bs pair rkhne k liye jo foot rest haina wo ziada achay nahi halkay material k b hain aur mazboot bhi nahi wese mein iss se phir b mutmaeen hon mjhe pasand aya hai
+building,daraz,1535,unhappy,quality:unhappy size:unhappy,2,yaar tent tou sahi tha magar major maslay hain isme matlab ye khara tou hojata hai aur parachute material tou sahi hai iska magar jo iske andar ki baithnay ki jagah hai who bhi isi material ki bani hui hai tou ye bari ajeeb si baat hai kyunkay who tou thoray istemaal ke baad hay phatne lag gayi hai tou ye recommend karoon ga ke baithnay ki jagah ko improve kare warna koi khaas usay nahi iska aur size bhi kaafi chota hai iska
+building,daraz,1553,happy,,5,ek dum super rice hai
+building,daraz,1623,happy,works:happy,4,itna acha tha worked beautifully
+building,daraz,1625,mixed,size:unhappy colour:unhappy,3,achi h bot jaisy itnay bari size k dikhye h waisy nhi h
+building,daraz,1669,happy,price:happy,5,bohat kamal ofer
+building,daraz,1677,happy,colour:happy,5,mara bohat acha experience hai export leftovers k sathsab se bari baat ye hai k app jo kahtay ho same wohi product provide kerte ho jo k sab sy achi baat hai
+building,daraz,1692,happy,price:happy quality:happy,5,bhot kaam price mai good quality track suit kahin r sy nai mil skta yai bs elo pi hi mili ga keep it elo
+building,daraz,1745,happy,,3,bahuttt hi umda
+building,daraz,1760,unhappy,delivery:unhappy colour:unhappy quality:unhappy,1,sir aap na mera sath cheeting ki ha go sweeter ki maa na aap sa purchase ki thay us ko change kar ka rd class tshirts bagi haan gb k aap na wala tag sweeter ka sale thay show wali pool ur send cheapest again mera order wala color b nahi baga maa aap ka regular coustmor hon
+building,daraz,1776,unhappy,quality:unhappy,1,ye jin logon ny best quality k coment kiy hain ya tu wo in k sath mili hui hain ya phr unhon ny kabi acha stuff dakha ny kuch shrm karein
+building,daraz,1834,mixed,,3,chale gi
+building,daraz,1873,happy,size:mixed,5,bht acha hi r size b large h
+building,daraz,1898,happy,price:happy,5,paison ke hisaab se acha hain aam istemaal ke liye
+building,daraz,1906,happy,works:happy,5,pampers hi sirf ek diaper hai jis mein bacha saari raat aram deh rehta hai
+building,daraz,2009,happy,,5,aisi cheez pehlay kabhi nhi dekhi mere bhanja ko kaafi pasand hai ye
+building,daraz,2038,happy,quality:happy colour:happy price:happy works:happy,4,yeh khilona awla hai aur umeedon per utarta hai thora chalna mein halka hai lekin mayar achi hai peela rang bhi acha hai iska paison ke mutabiq bhi theek hai remote bhi sahi tarah kaam kerta hai
+building,daraz,2084,happy,,5,yeh pehli cheez hai jo ke maine daraz se khareedi hai acha experince rha aur kursi bhi bohat achi hai mere bache ko kaafi pasand hai
+building,daraz,2102,unhappy,quality:unhappy,1,inho ne mujhe takreeban expire cheez bheji bohat buri baat hai
+building,daraz,2118,happy,price:happy delivery:happy,5,munasib qeemat mein bohat achi hai packing bhi achi hai
+building,daraz,2139,happy,quality:happy,4,bohat achi mayar ke hain mein ab iss brand ke hi pyaz khareedon ga
+building,daraz,2191,happy,works:happy,5,masnoaat se mutmaeen hun badboo ko khatam kerta aur meri billi ko behad pasand hai
+building,daraz,2193,mixed,works:mixed,4,yeh litter bohat acha tareeqa se kaam kerta hai lekin iss mein dost ka issue hai jo ke billion mein saans hi bemaari paida ker sakta
+building,daraz,2206,happy,price:happy,5,qeemat dosray ke muqabla mein kaam hai mustaqbil mein aur order karoon ga
+building,daraz,2216,mixed,,3,mango jam bas theek tha nu deli strawberry jam ke lehaz se
+building,daraz,2349,unhappy,delivery:unhappy,1,bluex ki waja se daraz band honay lga kyu ke karachi mein cheeze nhi bheji ja rahi
+building,daraz,2361,happy,quality:happy works:happy,5,kaafi acha aur kaam anay wala hai acha mayar hai
+building,daraz,2398,unhappy,price:unhappy,4,mein yeh black friday sale mein lena chahta tha rs ka lekin jab mein iss ko khareedna ki koshish kerta hon toh rate rs aata hai
+building,daraz,2478,happy,delivery:happy,5,bohat achi cheez hai aur bohat jaldi tarseel hui shukriya daraz
+building,daraz,2509,happy,,5,bohat alla masnoaat h hair loss ke lye shukriya daraz
+building,daraz,2545,happy,delivery:happy quality:happy,5,mujhe yeh cheez mil gayi hai bohat acha se pack thi aur bilkul fresh thi khushbu bhi achi hai mujhe achi lagi hai yeh cheez
+building,daraz,2559,happy,,5,maine isse kaafi dafa istemaal kia hai lekin badqismati se yeh aam dukano se nhi milta khair daraz se yeh aasani se mil jata hai aur yeh bilkul asal hai
+building,daraz,2635,happy,works:happy,5,achi har drive ki speed ke sath
+building,daraz,2643,none,,1,kia yeh nayi hai yeh purani istemaal shuda
+building,daraz,2648,unhappy,delivery:unhappy,2,mein ne games ka order diya unhon ne sirf aik game bheja aur mujhe abhi tak raqam ki wapsi nahi mili in se nahi khareedain aur in par bharosa nah karen
+building,daraz,2684,happy,delivery:happy,5,achi tarseel du din baad mujhe mili aur achi packing
+building,daraz,2685,mixed,delivery:unhappy,5,acha masnoaat lakin tarseel late thi
+building,daraz,2734,happy,,5,controller asali hai aur hai
+building,daraz,2759,unhappy,delivery:unhappy quality:unhappy,1,box bhi nahi hai remote bhi naqli hai aur zara sa istemaal bhi hua hua hai
+building,daraz,2803,happy,delivery:unhappy,5,yeh thora late tarseel hua lakin acha hai
+building,daraz,2805,mixed,works:unhappy,2,aaj mila hhai kaam frequency mein itna acha nahi aur ab pta nahi agay kaisa chalta hai
+building,daraz,2863,happy,price:happy delivery:happy works:happy,5,aik acha camera achi qeemat mein seller ne du din mein bhej dia tha oraur har cheez theek hai
+building,daraz,2945,happy,works:mixed,5,mera aakhri jaiza mein mein ne battery ke masail ke baray mein zikar kya mein bazaar gaya aur battery khareeda jis ne mujhe rupay aur lakri ki sthon ke liye khud drilling sakro ki qeemat di ab roshni bilkul sahih kaam kar rahi hain jahan tak operating ka talluq hai iss ki achi masnoaat mein supplier tajweez karta hon ke battery ke sath aik battery aur munasib sakro bhejen
+building,daraz,3068,happy,quality:happy colour:unhappy,5,mutmaeen hon stuff se lakin rang dosra hai
+building,daraz,3184,happy,price:happy quality:happy delivery:unhappy,5,agarchay mein ny isse kisi aur ke liye order kiya lekin mein ny usay check kya mujhe yeh item waqai aaccha lagta hai jaisa ke mein ny usay achi terhan se jaanch partaal ki koi ghalti nahi thi miyaar khaas tor par iss ki qeemat mein ny bohat sleeping bilts dekha hai lekin yeh sab se behtareen qeemat mein hai aur yeh pahannay ke liye bhi bohat aram da hai ajeeb baat yeh hai ke mein sirf aik hi cheez yeh hai ke iss mein koi box nahi hai ya lock ka aik muqarara size hai hamein usay neechay se phena hoja
+building,daraz,3302,happy,works:happy,5,mujhe khushi hai ke mere paas ye cover hai sach may ye smart cover hai aaccha kaam daraz ur sath hi vendor ka
+building,daraz,3329,happy,price:happy,5,daraz iss se sub se achay rate pe bech rha hai
+building,daraz,3345,happy,,5,ye cheez bohat herankun hai daraz pk zindabad
+building,daraz,3491,happy,colour:happy,5,bilkul waisay hi jaisi tasweer may dikhaii
+building,daraz,3522,happy,,5,behtereen jajti hai mere may kaafi ziada achi features hai isme
+building,daraz,3545,none,,1,chronograph kaam kar rha hai ke nhi plz tell may
+building,daraz,3620,happy,quality:happy,5,achay miyaar tea sharait achi chizin
+building,daraz,3645,none,,3,chaar mask ki peshkash ki jati hai
+building,daraz,3660,happy,colour:happy price:happy,5,un nail polish ke poooray bandal sirf herat angaiz tha kyunkay yeh waqai qeemti kharidari ke tor par rangon ki herat angaiz thi aur neel ki musalsal asan aur hum ahangi ki darkhwast ke sath mutabqat rakhta tha lehaza shikayat karne ke liye kuch bhi nahi
+building,daraz,3703,mixed,,4,sirf nichale hissay yeh hai ke yeh fltrz aur har flutter ke sath aata hai jisay aap ko chawal ko hataane ka aik session faraham karta hai lehaza laazmi tor par session mein aap ko aik naya aala haasil hai ya ziyada flutter khareedain jo duraj par alehda tareeqay se dastyab nahi hain
+building,daraz,3756,happy,quality:happy,4,mein iss se qabal iss ka istemaal karta hon aur isi miyaar ko haasil karta hon jo mein ne istemaal kya hai aur khush tha mujhe iss ki khusbhoo pasand hai iss ki taiz raftaar aur phalon ki bahao ki ka murakkab hai yeh aik din taq rehta hai aur iss ki bottle bohat sajeela lagti hai
+building,daraz,3808,happy,quality:happy,5,iss ki khusbhoo achi hai aur tumhari angoor mein bohat naram hai tail taizi se jazb aur acne ki jald ki jald ke liye ahcha hai
+building,daraz,3823,unhappy,works:unhappy delivery:unhappy,1,du dinon mein thandhi hui thanda lagana gas lake aik masnoaat ya tanseeb ki ghalti hosakti hai ki janib se ko bheja gaya tha mein nai darkhwast ki thi ke mutabadil darz ko tabdeel karne se inkaar kar diya aur mujhe mazeed karwaiyon ke brand se rabita karne ke liye kaha jo ikhlaqi tor par bilkul nahi tha iss se ziyada ke iss makhsoos ac ko ki terhan kaam nahi karta kyunkay yeh degree par par chalta hai mera dosra aik higher amp par shuru hota hai aur minute ke andar andar amp tak jata hai mein waqai mayoos hon
+building,daraz,3849,unhappy,delivery:unhappy,1,ai si ke sath koi remote nahi anay wali pipe yeh darz ki taraf se nikala sab se bara chakkha hai
+building,daraz,3873,mixed,quality:happy size:unhappy,3,achay miyaar ki masnoaat lekin size bohat chhota hai aap ko glass ke ras ke baad gand saaf karna hoga
+building,daraz,3884,mixed,quality:unhappy,4,majmoi tor par masnoaat theek hai lekin philips ke mayarat ko khatam nahi karte
+building,daraz,3900,happy,quality:happy price:happy delivery:happy,5,mujhe haqeeqi pikng aur muft tarseel ke sath haqeeqi aur miyaar ki masnoaat mili sab se ziyada ahem tha iss ki qeemat deegar naqad khorda faroshon ke muqablay mein kaam tha
+building,daraz,18,unhappy,colour:unhappy,1,may ny order kya tha mi a in golden aur unho ny rose gole bejha hai mujhy
+building,daraz,93,mixed,price:happy,3,one plus tea ko budget ke parcham bardaar qaatil ke tor par jana jata hai kya baat hai agar iss ki qeemat itna hi hai jitna aik parcham bardaar qeemat ziyada se ziyada k ke lag bhag honi chahiye
+building,daraz,121,happy,size:happy quality:happy,5,wire ki lengh b thek hai aur quality b achi hai
+building,daraz,172,happy,works:happy,5,aik mahinay se iss phone ka istemaal karte hue kabhi kabhi ta attul ka saamna nahi karna para battery ki zindagi bohat hi umdah hai dekho aur mehsoos karna bohat aaccha hai mujhe lagta hai ke yeh sayarah par apne behtareen phone w r t par har pehlu par hai
+building,daraz,205,none,,5,kya kisi ko ya phone mila h darz sy kyu k ya phely order ki list may show ho rha hai
+building,daraz,227,unhappy,quality:unhappy price:unhappy,1,aik herat angaiz miyaar ki shai paison ka mukammal nuqsaan aur ab koi bhi jawab dainay mein nakam rahay ga website sirf aik koshish karte hue aik sweeter ko thora sa torrun bhi mil gaya
+building,daraz,274,happy,works:happy,1,band ke liye jayen iss mein tamam khususiyaat hain jaisay qadam counter dil ki sharah alarm keel notification aur din ka battery back up aap ko kabhi pachtaawa nahi hoga thnax
+building,daraz,311,happy,quality:happy size:happy,5,wo humy achi quality deth hai aur size b bilkul sai hai
+building,daraz,320,happy,quality:happy size:happy delivery:happy,5,aaj ke din teesri october ko qmizin payen shirts achay miyaar ke hain aur meri tawaqqa taq aur daraz ka shukriya ke iss mein takheer bhi nahi hui aur nah hi mere paas size ka koi masla hai aur nah hi koi maadi masla hai agar mujhe bar waqat itna aaccha mawaad aur tarseel mil jaye tu yaqeenan mazeed order day rahay hon ge
+building,daraz,395,unhappy,size:unhappy,2,acha nai h size inn ka chot h real sy
+building,daraz,408,happy,price:happy,5,iss keemat p ya bhot ach hai
+building,daraz,450,happy,price:happy colour:happy,5,mein neh iss numeral ka order kya numeral same ki terhan hai jaisa ke yeh shabih mein dekhaya ja raha hai rupay ke tehat yeh money ke saudey ke l aa aik achi aur qeemat hai jis ki sifarish ki jati hai
+building,daraz,502,unhappy,quality:unhappy,1,mein ne du set order kiye aur un mein se aik bhi aik haftay mein zindah nahi raha bohat kaam miyaar ka mawaad jo aik du din mein toot jata hai yeh nahi pesey ki kal zaya karna
+building,daraz,543,unhappy,quality:unhappy,1,bhot buri halt may h aur quailty b achi nai hai
+building,daraz,547,mixed,quality:unhappy,3,wahid sakht plastic se bana hai agar yeh wahid rubber se bana hota tu yeh bohat achay jootay hotay
+building,daraz,560,unhappy,colour:unhappy,1,mein ne iss numeral ko kalay rang mein order kya tha lekin mein ne jo numeral haasil kya woh rangeen giray tha
+building,daraz,568,unhappy,delivery:unhappy,1,mein nai isi company ki masnoaat ke l company iss numeral ka order diya tha lekin jab mujhe ghar mein numeral mila tu company ke dono mukhtalif numeral mil gaye
+building,daraz,615,mixed,works:unhappy,3,kya koi mujhe waqt adjust karne ka tareeqa bta sakta hai musalsal ghalat waqt dena
+building,daraz,638,unhappy,quality:unhappy,1,kaam miyaar ka mawaad aur lachak dar kamar baind ke liye kaam se kaam lamhay tak mumkin ho
+building,daraz,685,unhappy,quality:unhappy,1,meri yeh mahswara hai ke mein yeh nah khareedon ke iss ka miyaar bohat kaam hai yahan taq ke inhen achh aa bhi nahi lagaya jata hai
+building,daraz,705,unhappy,colour:unhappy size:unhappy,1,woh safaid ki bajaye peelay rang bhaijtay hain aur size bhi chhootey hotay hain
+building,daraz,713,unhappy,price:unhappy quality:unhappy,1,yeh jootay bilkul bhi nahi hain ke mein ne un se kaisay tawaqqa ki thi qeemat ke lehaz se woh bohat mehngay hain iss miyaar ke muqablay mein jis ka chamra nahi hai mein bohat mayoos hon mujhe bohat si tawaquaat theen jaisa ke mein doosri web siton se bhi cheezon ka order diya hai un ka miyaar vaqata good aaccha raha hai lekin yeh aik qadray nahi
+building,daraz,764,happy,delivery:happy colour:happy quality:happy,5,order ke din ke andar jacket mil gayi bilkul aisa hi lagta hai jaisay tasweeron mein dekhaya gaya hai behtareen miyaar garam naram aram da aur sajeela intehai sifarish ki gayi hai
+building,daraz,872,happy,price:happy,5,aik bohat hi munasib qeemat ke sath aik achi masnoaat
+building,daraz,902,happy,,5,mein ne design mein iss terhan ke miyaar ki thori si tabdeeli ki tawaqqa nahi ki hai lekin har baar daraz masnoaat ne mujhe mutmaen kardiya
+building,daraz,910,mixed,quality:unhappy price:happy,3,miyaar bilkul bhi acha nahi tha taham qeemat ke mutabiq theek hai
+building,daraz,913,unhappy,colour:unhappy quality:unhappy,2,yeh waqai jhaari daar lagta hai iss liye ke rang bohat halka hai aur tane banay ko ghata sun hwa mehsoos hota hai khush nahi
+building,daraz,967,happy,quality:happy,5,case bhot alwa quality ka h aur earphones bhi bhot acha h
+building,daraz,970,happy,works:happy,4,eay ordered one mi mah power bank for mi sister sun enough eay was again aat daraz pk tu order two more thay reason iss that thay power bank iss soo much satisfying mi advertised aa conversion rate of which iss actually correct thay product iss just great with just one flaw which iss its sharp corners thay sharp corners scratched mi new phone
+building,daraz,998,happy,price:happy works:happy,5,best mobile price bhi achi thi camera bhi acha hi front ur back dono mein portrait mood hi lock wise bhi piyara hi sab ko pasand aya
+building,daraz,1030,happy,price:happy,5,overall its awsome price ke hisaab sa achi ha
+building,daraz,1038,happy,,5,kaafi acha sath dia north trip pe inhon ne while trekking upto fairy meadows
+building,daraz,1039,happy,price:happy,5,rates bohot munasib hain aur shirts behtareen
+building,daraz,1046,unhappy,colour:unhappy,1,may ne isi pic ko daikh ker order kia tha daraz walo ne mere se cheating ki ha black ki jaga yellow baijhi ha
+building,daraz,1057,mixed,quality:happy colour:unhappy size:unhappy,2,nu doubt quality bht achi ha magar mene yeh white shirt order ki thi mgr package may baki saray colour same thay bot white ki jagha yellow tha ur blue ka size large tha ehtiyat kia karo daraz management haram k paisay nai hain logon k
+building,daraz,1098,mixed,quality:unhappy,3,kaafi rough si feel hai iski pehnay mein comfortable tou hai liken kapra itna naram nahi hai aur bhari mehsoos hota hai
+building,daraz,1113,happy,colour:happy price:happy,4,jaisa dekha tha waisay bhi deliver kia hai price bhi achi hai aur gift bhi acha khaasa ban sakta hai yeh
+building,daraz,1139,unhappy,delivery:unhappy,1,koe bot mt karna meny order kry then bot us may sy ek khatab nikli hi and return bhi nhi kar rhi ye log price km honi ki waja sy
+building,daraz,1146,happy,price:happy,5,in economical price its very good very fashionable
+building,daraz,1244,unhappy,delivery:unhappy,1,meiny yeh b product order kia yeh nhi aya meri paas kiunor paisay le liye
+building,daraz,1283,happy,,5,jo expect kiya tha us se kahin zeyada acha nikla great experience with daraz keep it up
+building,daraz,1334,happy,quality:happy works:happy,4,nicer dicer kitchen ke kaam ko asan karne ka acha tareeqa nikla blades ki quality bohat achi haii aur tezi mein sara kaam hojata hai ab tou samjhein churri ki zaroorat hi nai parhtee
+building,daraz,1350,happy,works:happy,4,yeh tou bohata san hai istemaal karne mein aur kaam bhi bari tezi mein dekhata hai dikhne mein tou abra simple sa hai lekin kaam ke waqt apna maqsad poor karta hai dd
+building,daraz,1367,happy,price:happy,5,iss price may acha hay
+building,daraz,1390,happy,works:happy quality:happy,5,behtreeen cheez hai yeh nicer dicer jab se mangaya hai ab meri wife rozana salad banati hai qk iss se kaatna bohat hi asan hai aur ziada waqt b nai lagta iss se aur itni perfect sbzian kaat jati hai jese b shape ki chahain plastic b kaafi durable hai aur blades shadeed sharp hain aram se aloo saib sab aik hi jhatkay may kaat jata hai
+building,daraz,1425,happy,quality:happy works:happy,4,mein tou iss se bohat khush hon quality se bhi aur sari cheezoun ki mojudgi pe bhi itna acha kaam karta hai yeh aur iss se mein bohat satisfied hon blades iske sab se best hain
+building,daraz,1482,happy,works:happy quality:happy,4,jab se mein isko ghar pe laya hon meiny isko har din istemaal kia hai aur mein iss ke kaam se boaht khush hon jaga bhi kaam leta hai tabhee kamray mein aik koonay pe rakha hua hai aur jab bhi istemaal karta hon bohat khush mehsoos karta hon kiunkay iski manufacturing achi hai
+building,daraz,1620,happy,,5,product acha hai ur may satisfied hon
+building,daraz,1721,happy,delivery:unhappy,5,sab kuchh baht achha hai perfect jesa socha tha wesa hi very nice bot delivery iss slow
+building,daraz,1724,none,,5,bhai mera order kn deliver krenge aplog
+building,daraz,1761,unhappy,quality:unhappy,1,eay hate export leftover website mujhy landy ka no mall dia din nahi nikali phat bay geya itna halka kapra kya soch kar naam rakha site ka export leftover ki cheez mujhy sy liay lea tumhari website sy aaj k baad koi cheez nahi lun ga no mall sale karte ho tum log ur logon ko pagal banana band karo
+building,daraz,1844,happy,quality:happy,5,thay quality iss good and eay like it and thay material bhi acha h
+building,daraz,1879,happy,price:happy,4,price k hisaab sy thek ha yeh
+building,daraz,1897,happy,quality:happy,5,mujhe in kapron ka mayar aur print pasand aya bohat acha dikhti hain
+building,daraz,1930,happy,works:happy,5,mujhe pampers bohat pasand hai mere teen bache hain ur mein ne teeno ke liye pampers istemaal kia hai ur isne mujhe hamesha museebat se bchaya hai geelay pan ur surkh daano ka bhi koi msla ny hota sab maa baap ke paas hona zaroori hai
+building,daraz,1941,unhappy,size:unhappy,1,tasveer mein naap lekin dabba per hai
+building,daraz,1946,unhappy,quality:unhappy colour:unhappy,1,toota hua thay ur tasveer ke mutabiq toh bilkul bhi ny thay
+building,daraz,2049,unhappy,,1,pant bohat gandi thi na umeed ker dia hai daraz ne
+building,daraz,2072,mixed,colour:unhappy,4,gaindon alehda farokht ki ja rhi hain aur khaimay ke sath nahi jaisa ke tasweer mein dekhaya gaya hai khair kheema theek tha
+building,daraz,2075,unhappy,colour:unhappy quality:unhappy,1,cheez alag rung mein mili aur mayar bhi fazool tha
+building,daraz,2099,happy,size:happy,5,naap chota hai bilkul sahi hai meri billi ke liye
+building,daraz,2117,mixed,quality:unhappy,3,itni safeed aur mayar mein achi nhi hai bas theek hai
+building,daraz,2145,happy,quality:happy,5,bohat zabardat mayar ke basmati chawal hai chawal ki lambai bhi achi hai zaiqa bhi zabardast hai
+building,daraz,2162,happy,,5,bohat achi aur fresh hai shukriya daraz
+building,daraz,2173,happy,price:happy,5,maine bohat se cheezain dekhein hain daraz per lekin yeh sab se behtareen hai patton aur collaron ki qeemat bhi munasib hai shukriya pet store
+building,daraz,2185,happy,,5,se mah ki billion ke liye acha hai
+building,daraz,2235,happy,price:happy,5,shukriya daraz iss qeemat mein yeh behtareen hain
+building,daraz,2236,happy,delivery:happy,4,zaiqadar aur waqt per tarseel hogaya mere jaisa pasmanda ilaqa mein bhi
+building,daraz,2256,happy,,5,taaza aur zaiqa mein acha woh bhi muft packet ke sath
+building,daraz,2269,happy,,5,bohat hi acha snacks hai
+building,daraz,2291,happy,,5,hilal ki sab se achi cheezon mein se yeh ek hai mere bachon ko behad pasand hai
+building,daraz,2300,unhappy,quality:unhappy,1,iss ko mat khareedna yeh garam pani mein bi pighal jata hai
+building,daraz,2302,unhappy,quality:unhappy,1,bhot bekar ha plastic pighlna lagta ha karahai sa pakora nikalta waqat tu latak gaya aik side pa baad mayar
+building,daraz,2313,happy,,5,bohat acha kichen set hai bari dawaton ke liye bohat mufeed hai
+building,daraz,2326,happy,quality:mixed,3,iss ke sido ki salae mein finishing nhi thi iss ko chir ker mayar acha tha aur baithnay mein aram deh hai
+building,daraz,2362,unhappy,quality:unhappy,3,masnoaat ka mayar us tarha nhi tha jis tarha mein ne socha tha
+building,daraz,2467,mixed,quality:unhappy,3,mayar achi nhi hai magar istemaal kia ja sakta hai
+building,daraz,2480,happy,quality:happy,5,iss ki asal honay mein aur mayar mein koi shak nhi hai shukriya daraz
+building,daraz,2498,happy,works:happy,5,acha tajarba aur acha nataij rahay hai
+building,daraz,2502,happy,works:mixed delivery:happy,5,heating thori slow hai lekin jab garam hojata toh sahi kaam kerta hai tarseel bhi jaldi hogayi thi shukriya daraz
+building,daraz,2527,happy,,5,yeh achi cheez hai mein pechle haftay se istemaal ker rha hon aur yeh tasali baksh hai
+building,daraz,2596,happy,works:happy,5,yeh play station plus ke liye theek kaam karta hai code kaam karne ke sath koi museebat nahi thi mein play station store ke zariye tajdeed nahi kar ke kuch paisa bacha aap ko multiplayer online khailnay ke liye play station plus ki zaroorat hai baqi sab acha hai
+building,daraz,2632,happy,,5,mein ne isse apne bachon ke liye khareeda tha herat angaiz aur bohat lutaf andoz game iske bohat acha graphics hai woh iss se mohabbat karte hain mein bohat khush aur mutmaen hon aap ki aik achi khidmat hai
+building,daraz,2642,none,,5,kia yeh online bhi kaam karti hai
+building,daraz,2666,happy,delivery:happy,5,achi haalat ur achi tarseel waqt
+building,daraz,2669,mixed,delivery:unhappy,4,disk nayi ur scratch ke begair thi lakinbox toot hua tha
+building,daraz,2680,happy,works:happy,5,disc sahi kaam kar rahi hai begair kisi isseu ke
+building,daraz,2706,happy,works:happy delivery:unhappy,3,game bilkul sahi kaam kar rahi hai packing thori kharab lag rahi lakin baqi theek hai
+building,daraz,2800,happy,quality:happy,5,ye masnoaat bohat acha hai picture mayar bhi achi hai
+building,daraz,2852,happy,,5,taaqatwar speakers hamaray ghar theatre ke nizaam kisi bhi size ke gharon ke liye mufeed
+building,daraz,2883,happy,price:happy,5,mein ne samsung m soundbar khareeda hai yeh samsung ki nai aur asal masnoaat haimunasib qeemat mein shukria daraz pk
+building,daraz,2918,happy,colour:happy size:happy,5,picture ki tarhan same ur acha king size bedsheet
+building,daraz,2939,unhappy,delivery:unhappy,3,kia mein jaan sakta hon muhe meri device kiun nahi mili
+building,daraz,2984,mixed,,4,light achi hai lkin handle loose hai
+building,daraz,2999,happy,delivery:happy,5,waqt ke andhar mil gyi mein review baad mein likhoon gah
+building,daraz,3072,happy,price:happy,4,acha masnoaat ur achi qeemat ke sath
+building,daraz,3170,unhappy,size:unhappy price:unhappy,1,bohat buri haalat aur size dekhaya gaya hai pack mein nahi hai mutmaen nahi aur ab jis mein sirf paisa zaya karna parta hai mein isse dukaan se khareedna pasand karoon ga akhir iss masnoaat se nuqsaan pouncha mein ne apne tamam paisay ko barbaad kar diya
+building,daraz,3183,happy,quality:happy,4,iss belt ka kapray bohat mohazab hai pehnana asan hai iss ke wazan mein halkay wazan aur maqool hadd tak phelnay wali kapray jo mere aram da aur pursukoon zone mein rakhta hai iss par pahannay mein yeh mere pait mein mamool se ziyada ziyada paseenay bananay ki taraf se apne napasan deedah pait ki charbi ko khatam karne mein madad karta hai
+building,daraz,3211,unhappy,works:unhappy,2,mein mazrat se kehta hon iss belt ne mere matlab ka kaam nahi kiya
+building,daraz,3217,unhappy,colour:unhappy quality:unhappy,1,jab mujhe ye mila mein bohat hairaan hua iss ki mayar ur rang ur company ka naam dekh kar jabkay rang black ana chahiye tha blur ki jagah ur asa brand ke anay chaiye thay kabhi na in rackets ko khareedna
+building,daraz,3231,unhappy,quality:unhappy,1,miyaar bohat bura hai meine in ko wapis karwa ker apne paisay wapis liya hain mein iss bohat disappoint hua hon
+building,daraz,3304,unhappy,,1,mera pehla tajarba ganda tajarba tha ye infinix note ka pouch nhi hai
+building,daraz,3305,unhappy,works:unhappy,1,mene mobile charging wire order ki lekin ye mera phone nhi charge kar pa rha yaha tk ke computer se bhi connect nhi ho rha
+building,daraz,3309,happy,works:happy,5,aaccha phone aaccha camera aaccha battery backup
+building,daraz,3361,happy,works:happy quality:happy price:happy,5,behtereen tab meyari qeemat me acha camera performance display battery backup sub top mark k overall
+building,daraz,3377,happy,,5,aaj mila hai mujhe acha phone global hai room chinese variant ki nhi highly recommended
+building,daraz,3395,happy,works:happy,4,bohat asan hai le kar jana kaafi der se intezar tha amazon tab ka akhir khareed lye sd card slot bohat mufeed hai achi battery life ur sara din chalta hai
+building,daraz,3408,happy,price:happy,5,acha hai istemaal may sath smart tv boxes hai ur acha hai iss qeemat may
+building,daraz,3442,unhappy,colour:unhappy delivery:unhappy,2,alag item hai jo picture may dikahi jo mujge mili ur bohat slow tarseel
+building,daraz,3465,unhappy,quality:unhappy colour:unhappy,3,masnoaat thek thi lekin mayar nhi thek thi ur na hi waisay dikhti jaisi online thi
+building,daraz,3484,happy,size:happy,5,buckle acha hai sath hi leather belt bhi fitting bhi achi hai
+building,daraz,3534,mixed,price:unhappy,3,achi hai lekin qeemat kaam honi chaye thi
+building,daraz,3557,unhappy,size:unhappy quality:unhappy,2,well ye angothi mardo ke lye nhi bani hui ur ye bara issue hai mene subse bara size mangwaya ur bhi sahi nhi behta ye ziada tar auraton ke lye hai meterial waisay nhi jaisay expect kia tha wazan bhi ziada hai ur logo bhi different
+building,daraz,3633,happy,colour:happy,5,iss se mohabbat karo kiun ke rngin khobsorat hain aur kya peshkash hai
+building,daraz,3635,happy,colour:happy,5,rang bohat achay hain aur aik kaamil chhari hai
+building,daraz,3670,unhappy,delivery:unhappy,1,chhari ke baghair masool shuda package mere liye bekar hai jab bhi mein nai un se hukum diya hai tu mujhe bekar chizen millti hain kyunkay woh bilkul wohi hain
+building,daraz,3690,happy,,4,mein nai usay du din pehlay hi haasil kya aaccha aur balon mein aaccha mehsoos hota hai ab taq aaccha lag raha hai nataij ke baarey mein kaam kaam din ke baad bta satke hain
+building,daraz,3699,happy,works:happy,5,iss ki masnoaat waqai kaam karti hai tamam bachon ko iss ke sath mil kar mil gaya
+building,daraz,3713,happy,works:happy,4,mein ne iss ki masnoaat ko kayi baar istemaal kya hai aur mein mutmaen hon iss ka istemaal bohat asan aur asan hai aur se ghantay tak aasani se rehta hai yeh khushk hojati hai aur majmoi tor par mere paas dara ke sath aik aaccha tajurbah hai
+building,daraz,3723,happy,,5,school ki umar ke bachon ke liye yeh bohat aaccha hai
+building,daraz,3746,happy,delivery:happy,5,yeh khushbu bohat naazuk ho rahi hai aur appeal karne wala aik bohat aaccha ehsas deta hai pi pi ki taraf se masnoaat ko feesad haqeeqi tarseel bhi di gayi hai aap ka shukriya daraz pk
+building,daraz,3754,happy,works:happy,5,mere paas iss ki masnoaat hai aur iss ka istemaal asan aur blade ko tabdeel karna asan hai
+building,daraz,3764,happy,quality:happy works:happy,5,mein ne iss masnoaat ko january mein hukum diya yeh taqreeban mah raha hai aur mein iss se bohat mutmaen hon masnoaat ka miyaar aaccha hai aur sab se ahem baat yeh hai ke battery timing behtareen hai terms taiz hain aur majmoi tor par kaam karte hain mein iss ki sifarish karta hon
+building,daraz,3780,happy,price:happy,5,achi qeemat mein bohat achi masnoaat rechargeable batteries ur change bay ho jati hai
+building,daraz,3789,happy,,5,oily skin ke liay bht best hai
+building,daraz,3809,happy,,5,tail bohat ahcha hai aur meri daarhi ko naram karta hai khushbodar thora ziyada spicy hai lekin bura nahi hai mein usay hafta taq istemaal karne ke baad behtar mehsoos karoon ga
+building,daraz,3828,unhappy,colour:unhappy,3,mein nai chand din qabal iss edie ko khareeda dekhaya gaya tasweer mukhtalif cheezon se mukhtalif hai jisay mein nai mousool kya tha ko sahih farokht karne ke kya karna chahiye mein iss ke sath hosla afzai karta hon
+building,daraz,3843,unhappy,quality:unhappy,3,mein nai apne refrigrator ko aik nichale hissay ke sath samnay aur aik dint kharab paint ki janib se haasil kya
+building,daraz,3844,unhappy,quality:unhappy,1,mere paas saal se iss ki masnoaat hai usay khareedne ke baad sirf iss saal pehlay hi toot gaya iss frige ke darwazay nai thora sa jhatka laga diya aur aik chhota sa dhaka nai wast se darwazay par ghaar ki wajah se fakhr se bohat nafrat hai
+building,daraz,3899,happy,,4,teen mood output pani ko tamam ke liye istemaal karne ki ijazat deta hai
+building,english_clothes,52,happy,quality:happy,5,"Cute & comfy top. Love this tunic, it's super comfy & cute. i have in cream and love so much i ordered in mint. looks great with jeans and boots"
+building,english_clothes,172,unhappy,size:unhappy,2,"Very small. Bought a large, could barely pull up over my butt. runs extremely small. it's cute but if your not a stick figure, this is not the suit for you."
+building,english_clothes,448,happy,quality:happy colour:mixed,4,"Pretty. Falls nicely. pretty peachy pink color. darker than pictured. bought sz l, 5'8"" 175lbs, am busty. very nice fabric, prone to wrinkles."
+building,english_clothes,565,unhappy,quality:unhappy,1,"Terrible. I am very disappointed with this order. the shirt looks and feels cheap, is not flattering in any way. i am sending it back right away."
+building,english_clothes,763,unhappy,,1,Lampshade. If you like to wear lampshades this is the shirt for you. beyond unflattering. boxy and seriously looks like lace was stitched to the bottom of a lampshade
+building,english_clothes,778,unhappy,size:unhappy,2,Way too long!. This top was supposed to be 23 1/4 inches long in petite. it's actually 28 1/2 inches long. it's also large in width. hard to believe it's an extra small petite.
+building,english_clothes,795,unhappy,quality:unhappy,2,Poor quality. i expected much more from the material.
+building,english_clothes,806,happy,colour:happy quality:happy size:mixed,5,"I was surprised how great this blouse looks on! the color and texture are awesome.... very well made, but runs a tad small. this will be my new go to when i open my closet!"
+building,english_clothes,1183,unhappy,size:unhappy,2,"Cropped. I would have loved this top if it were the length pictured on the model, but it was a cropped length on me :("
+building,english_clothes,1293,unhappy,size:unhappy,2,"In a word .. clingy ... and not in good way. long so you need it to flow not cling. liked the back, but front was just too clingy. back it goes."
+building,english_clothes,1339,mixed,,1,Print ?. The print doesn't necessarily works for everybody.
+building,english_clothes,1433,unhappy,,1,Wanted to like it. I wanted to like this one.. really but it was just plain sloppy looking. i returned it.
+building,english_clothes,1462,unhappy,size:unhappy,1,The shirt cuts too high up and is very awkward looking on. sent it back. wouldn't buy even on sale.
+building,english_clothes,1500,happy,,4,"Versatile. This shirt is versatile for work and fun. my sister has this shirt and thought it was so cute, i ordered it too."
+building,english_clothes,1502,happy,quality:happy size:mixed,4,Comfortable. Very comfortable. runs a little large. purchased a medium and probably should have gone with a small.
+building,english_clothes,1587,happy,size:happy,4,"Pretty. Nice fitting, pretty and feminine. looks great with skinny jeans/leggings and boots. good in spring, fall and winter!"
+building,english_clothes,1593,unhappy,size:unhappy quality:unhappy,2,Runs large. Runs large and it also had a small hole in the back had to return it.
+building,english_clothes,1602,happy,,4,"Super cute, a little buggier than expected but great for layering after the gym."
+building,english_clothes,1732,unhappy,quality:unhappy,1,Received this product with a gaping hole in it. very disappointed in the quality and the quality control at the warehouse
+building,english_clothes,1776,happy,quality:happy,4,"Gray washed scoop tee. Product was exactly what i wanted. very soft, but very wrinkled upon arrival. will wear it with skinny jeans or even leggings."
+building,english_clothes,1802,happy,,5,Lovely top. What a lovely top! the embroidery makes this simple top very special. it's too light-weight for january but will be a staple of my wardrobe come spring.
+building,english_clothes,1934,mixed,size:unhappy,2,Cute shirt but runs large. This shirt runs very large. i will be returning for a smaller size.
+building,english_clothes,2276,unhappy,size:unhappy quality:unhappy,1,Huge. I was surprised retailer decided to ship this sweater. the sweater looks like it's falling apart and it is huge. i would not recommend this even at a clearance price.
+building,english_clothes,2278,unhappy,quality:unhappy,1,Looked really cute on line. arrived with a large hole in the front! quality and look was very cheap!!! would not recommend this sweater at all. step it up please retailer!
+building,english_clothes,2522,happy,quality:happy size:happy,5,Classy & stylish. This vest is well made and a very flattering cropped silhouette. i typically wear a 0p and ordered an xxs--it fits perfectly. it looks awesome with the shirt pictured underneath.
+building,english_clothes,2524,happy,quality:happy size:mixed,5,Cute sweater!. Purchased this sweater in the blue color which is a gray/blue. it runs large as the xs is still quite roomy on me in the body. although the arms are more snug. great quality.
+building,english_clothes,2544,happy,quality:happy,5,"Dreamy. I can't say enough about this sweater! it light, delicate, soft, vintage chic........i could go on and on! buy it already!!!"
+building,english_clothes,2574,happy,,4,Great for business casual. I love this blazer because it feels like a sweater but has the formal structure of a blazer. great for fall!
+building,english_clothes,2657,happy,,5,Love this jacket!. This is going to be my go to all season. looks great with a sweater dress and boots also looks great with cords!
+building,english_clothes,2723,happy,,5,Beautiful skirt. Loved this skirt. it reminded me of the styles that i saw visiting paris this past summer.
+building,english_clothes,2770,happy,size:mixed,5,"Beautiful!. This skirt is so beautiful!! it's a bit small, but only a tad. i can still wear it, and it encourages me to lose 5lbs haha! i get compliments everywhere i go."
+building,english_clothes,2991,mixed,quality:happy size:unhappy,4,"Nice quality. Nice jeans, but had to return. too tight in hips/thighs and big in waist."
+building,english_clothes,3078,unhappy,size:unhappy,1,Huge!!. These are way oversized! i have several pairs of pilcro jeans and these run way too large. wasted money on shipping. won't do that again:(
+building,english_clothes,3234,unhappy,size:unhappy,2,"Didn't work for me. They look nice on the page, but they didn't work on my body. made me look big and boxy. maybe if you're super-skinny, they'll be fine."
+building,english_clothes,3252,happy,size:happy,5,Love these. Fit great. hang nice. extra loop to hold belt. perfect design.
+building,english_clothes,3329,happy,quality:happy,5,"Love the fabric, so soft and comfortable. it gives a very flattering silhouette. love those pants."
+building,english_clothes,3387,mixed,colour:happy,5,Pretty tunic. This is a pretty tunic but it just didn't look right on me. the colors are nice and you can easily hide body flaws.
+building,english_clothes,3441,unhappy,quality:unhappy size:unhappy colour:unhappy,2,"Scratchy and boxy. For me, this looked better in the picture. i found the actual item more garish in person, and way too scratchy (on the outside) for my liking. hard pass for this petite."
+building,english_clothes,3538,unhappy,size:unhappy colour:unhappy,2,"Cute, but. Wanted to love this dress, bit it wasn't to be. strange fit, and doesn't drape nicely, as in the photo. also, the blue color was much darker in person. wouldn't recommend."
+building,english_clothes,3724,mixed,size:unhappy,2,Does not fit well but is beautiful. This is such a beautiful dress. but have to return for the reasons others have noted. the chest does not fit well.
+building,english_clothes,3799,happy,price:happy,5,"Great dress!. In contrast to the other reviewer, i love this dress. worth the sale price at least."
+building,english_clothes,3896,unhappy,quality:unhappy,2,"Too thin at bottom where lace is. couldn't sit in the dress without worrying i was ""hanging out"""
+building,english_clothes,3901,unhappy,size:unhappy quality:unhappy price:unhappy,2,"Wanted to love it. The dresss is much shorter than described. very see thru, though guess you can tell from picture. expected more for the price."
+building,english_clothes,4130,happy,size:happy,5,Great dress. fits perfectly. will be perfect in the winter and with leggings.
+building,english_clothes,4164,happy,size:happy quality:happy,5,"Love it. Love everything about this dress! it's true to size , flows nicely, great quality. it's just amazing."
+building,english_clothes,4414,unhappy,colour:unhappy,2,"Ugh... no. This dress is great if you're very skinny and have no chest. otherwise, it makes you look dowdy. the colors are also quite washed out and do nothing for my complexion. this one is going back."
+building,english_clothes,4513,unhappy,size:unhappy quality:unhappy,2,Large and boxy. Good reason to read reviews. i concur with others in that it fins large and looks boxy. heavy fabric makes matters worse.
+building,english_clothes,4519,happy,size:happy quality:happy,5,"Soft and easy. Fits well, soft and comfortable"
+building,english_clothes,4547,happy,quality:happy size:happy,5,"Great summer dress. Very comfortable. love the built-in lining. it fits loosely, but i don't like anything binding so it works for me. length is fine, i could easily wear it to work."
+building,english_clothes,4704,unhappy,size:unhappy,1,Beyond boxy. I am not sure who would look good in this dress. it is extremely oversized with tons of fabric that will not flatter anyone!
+last,daraz,59,none,,5,may dekh rha ho k kuch order karo daraz sy
+last,daraz,83,happy,,4,ya acha tajurba hai daraz sy chezy leny ka
+last,daraz,96,happy,quality:happy,5,yeh air phone bohat acha hai aur yeh sanchay bhi bohat achay miyaar ki hai
+last,daraz,119,happy,works:happy,5,ya incha ka hai acha kaam kar rha hai
+last,daraz,165,mixed,price:unhappy,5,acha hai lakin keemat kai ziyda h iss ki
+last,daraz,190,unhappy,price:unhappy,1,keemat bhot ziyda iss ki asal keemat hai
+last,daraz,204,none,,5,mujhy bhot acha lagta ny aur mera phone ab rasty may hai
+last,daraz,291,happy,quality:happy size:happy colour:happy delivery:happy,4,miyaar acha tha sab kuch fitting size aur website par hi design ke ain mutabiq tha baghair kisi takheer ke usay bar waqat pouncha diya gaya mujhe pasand hai ke numeral mere liye bhi munasib hai rang roshan thay aur yeh kisi taaza tukre ki terhan lagta tha
+last,daraz,331,happy,,5,bilkul sai chez hai aur looks b achi h bhot
+last,daraz,344,happy,price:happy quality:happy,4,iss qeemat ke liye yeh smart foot baind hona zurori hai sirf aik hi cheez jo dil ki dharkan monitor nahi hai lekin woh iss se mehngi padtee miyaar vaqata good achh aa hai aur numeral paseenay ka saboot hai taakay mein kaam karte waqt aasani se istemaal karoon
+last,daraz,446,unhappy,works:unhappy,1,mujhe aik naaqis tukda bheja jis ne munasib tareeqay se kaam nah kya ho nah bohat kaam khushi zahir karen aur nah hi daraz se koi order den ge yeh online ka order dena mera pehla tajurbah tha aur yeh acha nahi hai
+last,daraz,610,happy,quality:happy,5,iss ka aram da aur pursukoon nazar aur sardiyoon ki qeemat ke liye behtareen uch quality miyaar hai herat angaiz shukriya daraz
+last,daraz,639,unhappy,quality:unhappy,1,intahi mayoos kin tajurbah hai aur mein kharidari se mutmaen hon kyunkay mein nai socha tha ke yeh mujhe sukoon aur aasani faraham karen ge aur yeh bilkul mayoos kin tha un ke dhaagay thora sa istemaal ke baad samnay ana shuru hue aur yeh bilkul bekar ho gaye aur mil gaye phataa sun hwa aur na qabil bardasht
+last,daraz,726,happy,quality:mixed size:happy price:happy,4,qeemat ke nuqta nazar ke l i mein iss pack ki sifarish karoon ga miyaar hadd tak nahi hai lekin mad soft naram hai aur ittafaq se pehna ja sakta hai mein aksar un mein sota hon aur doston ke sath ghoomta hon silai theek hai aur mozoon hai aur sayzng hai kaamil bhi
+last,daraz,747,unhappy,size:unhappy quality:unhappy,1,size bilkul ghalat hai bohat chhota kharab miyaar hai
+last,daraz,824,mixed,size:unhappy colour:happy,4,online shopping par meri yeh pehli baar hai aur mujhe acha lagta hai ke numeral achi hai aur tasweer ki terhan nazar aa rahi hai sirf halkay size ke maslay par x ail par size chhota hai tamam mutasir kin masnoaat ko behtar banayen
+last,daraz,857,happy,quality:happy,5,umdah aur umdah achay miyaar
+last,daraz,892,happy,price:happy,5,bhot achi hoodie h iss keemat may
+last,daraz,912,happy,quality:mixed,4,zaati tor par mujhe yeh pasand hai yeh itna garam nahi hai aur nah hi yeh sardi ke l hit halka halka hai jacket bhi achi lagti hai jaisay kisi cheez par mein ramp par chalta hon waqai sajeela aur aram da bhi hai
+last,daraz,976,happy,works:happy,5,sahi bas h aur maza ki sound h
+last,daraz,985,happy,works:happy quality:happy,5,mughy tu iss ki audio bhot passad h bas bhi acha h aur case bhi achi quality ka h
+last,daraz,1023,happy,size:happy quality:happy,5,size bhe sahi aya ha inshes chest mangwai thi hay ai ha ur iss ka ilawa stuff bhe acha ha well done daraz
+last,daraz,1024,happy,size:happy,5,mza aa gya bht awla shirts hain size bhi filkul fit
+last,daraz,1070,happy,delivery:happy quality:happy,5,bohat jaldi received howa aur bohat behtar qaulity hai iss keemat mein
+last,daraz,1248,happy,colour:happy quality:happy size:mixed,4,mein tou khush hon apne delivered order se jaisa dekha tha jaisa market mein hota hai waisa hi hai quality se bhi satisfied hon aur iska plus point yeh hai ke yeh thora bara hai tou zyada samaan aajata hai
+last,daraz,1273,mixed,quality:unhappy price:happy,4,its ok bot mujhe jab mila toota hwa tha baki iss price men ye product achi hai
+last,daraz,1404,happy,quality:happy works:happy,4,nicer dicer bohat helpful item hai kitchen mein enter hotay hi isko nikal leti hon aur bohat acha experience derahee hai itnay saaray different cutters hain ke sab ko istemaal nai kiya lekin quality ka andaza hogaya hai ke isko mein aram se chala sakooungi
+last,daraz,1452,happy,quality:happy colour:happy,4,ca sports ke yeh sports shoes daily usay ke liay bohat achay hain maszboot shoe hai aur sole se lekar laces ki quality sab achi hai mein lahamdullillah khush hon ke mera experience daraz pk ke sath acha raha colour boht khobsorat hai
+last,daraz,1532,unhappy,price:unhappy,1,pamper price iss high market m iss ki price kaam hai peahly yahi per thi abh bhara ker kar di gaii hai soo iss ko app sahi karin
+last,daraz,1538,happy,works:happy,4,yeh meine apne abchon ke liay khareeda thaaur bachon ka manpasand khilona ban gaya hai yeh tou kartab bhi dekhata hai kood kay charoun paoun hila ke aur awaz bhi nikalta hai achi baat hai ke yeh battery pe chalta hai
+last,daraz,1560,happy,quality:happy price:happy,5,bohat achi quality hai ur munasib qeemat hai
+last,daraz,1578,mixed,quality:happy price:unhappy,3,quality aashi ha mager price ziyada ha jazaa ka jo iss sy sasta backet ha blue color wala us ka aur iss ki quality same hi ha
+last,daraz,1698,happy,,5,mashaallah bohat acha hoodie ha mera dost bi interested ha
+last,daraz,1735,happy,quality:happy,4,bht alla stuf hai mgr iss ki cufling k bajye style agar kurta sleves hoti tu ziada behtar tha
+last,daraz,1759,unhappy,delivery:unhappy,1,mujhe aap ki service bohat kharab lag rahi hai
+last,daraz,1768,unhappy,delivery:unhappy,1,eay did nut receive those shirts still waiting please
+last,daraz,1850,happy,,5,online shopping ke hisaab se phon bohat acha hai mein ny flash sale se ka liya tha
+last,daraz,1918,mixed,colour:unhappy,5,acha hai lekin uper wala hissa tasveer ke mutabiq ny hai
+last,daraz,2002,mixed,price:unhappy,3,masnoaat acha tha lekin qeemat ke lehaz se mehnga hai
+last,daraz,2005,happy,price:happy,4,mere khayal se itni qeemat mein yeh gari achi hai
+last,daraz,2032,happy,quality:happy,4,bohat umda mayar ka hai mujhe bohat pasand aya hai
+last,daraz,2035,happy,price:happy,5,gariyon ko pasand kerne walay bachon ke liye bohat acha khilona hai qeemat bhi munasib hai
+last,daraz,2042,happy,quality:happy price:happy works:mixed,4,yeh acha khilona hai un tamam khilonon mein se jo daraz se maine khareede hain yeh achi mayar ka bana hua hai agarcha yeh sirf ek remote se chalne wala truck hai lekin iss ka remote taar wala hai khair iss qeemat mein yeh acha khilona hai
+last,daraz,2043,happy,,4,truch bohat umdah hai aur yeh mere beta ke kai khilonon mein se ek hai aur iss ki achi baat yeh hai ke yeh saal ke bachon ke liye bana hai mein mutmaeen hon
+last,daraz,2080,happy,quality:happy colour:happy,4,sleeping bag bohat naram aur araamdeh kapra se bana hua hai bacha aram se iss mein sota hai kapray ki mayar bohat umdah hai aur dhoney ke baad kharab bhi nhi hua iss ka takiya bhi bache ke sar ke liye acha hai iska rung bhi bohat pyara hai
+last,daraz,2086,happy,delivery:happy,5,diapers bohat achay hai bohat jaldi mile hai zayada khareedon ga
+last,daraz,2114,happy,,5,yeh bohat tazah packet hai mirchon ka iss ki bottle bhi achi tarah se band hai
+last,daraz,2115,happy,quality:happy,5,awla mayar aur awla masnoaat mayar barkaraar rakho
+last,daraz,2121,happy,delivery:happy,4,packing bhi bohat awla thi shukriya
+last,daraz,2138,happy,quality:happy,5,mayar ke lehaz se bohat acha hai yeh zaiqa ke lehaz se bhi bohat acha hai aur inki khushbu bhi bohat achi hai ek masla tha ke inki expiry date bohat qareeb hai
+last,daraz,2161,happy,,5,bohat awla chai hai khareedne se pehlay dekh lein ke yeh kaali chai hai sabz nhi
+last,daraz,2168,happy,,5,everyday aur dosray brands se bohat acha hai
+last,daraz,2199,happy,quality:happy price:happy,5,behtareen mayar munasib qeemat mein mujhe pasand aya
+last,daraz,2240,happy,delivery:happy quality:happy,5,behtareen packing aur awla mayar aur tarseel bhi taiz
+last,daraz,2303,happy,quality:happy,4,agar iss ke mayar ko iss ki qeemat ke hisaab se dekha jae tu yeh bura nhi hai
+last,daraz,2310,happy,works:happy,5,mian ne isse abhi tak ek bar istamal kiya hai aur iss ne acha kaam kiya
+last,daraz,2331,none,,5,isko hum ek bundle bana ker bhi rakh saktay hain laptop ki jaga yeh aur bhi cheezon ke liye istemaal hosakti hai
+last,daraz,2343,happy,colour:happy,3,jis taraha ka dikhaya gya tha usi tarha ka masnoaat hai
+last,daraz,2344,happy,price:happy quality:happy colour:happy delivery:happy,5,achi keemat aur mayar us se bi acha masnoaat jis tarha ka dikhaya waisa hi tha aur jaldi mil gya
+last,daraz,2378,happy,quality:happy,4,meri toolkit mein koi masla nhi tha maine iss toolkit ki mayar ko bohat acha paaya aur bohat acha tools hai iss mei
+last,daraz,2428,happy,works:happy,4,mein zaroor yeh kahoon ga ke yeh bohat awla hai na sirf meri daarhi barh rahi hai balkay poori bhi horhi hai jaha nhi aati thi shukirya daraz
+last,daraz,2457,happy,,5,masnoaat sahi thi shukriya daraz
+last,daraz,2476,happy,works:happy,5,maine yeh pechle haftay lia aur mein abhi se fesad nataij haasil ker chuka hon shukriya
+last,daraz,2505,happy,works:happy,4,shukriya daraz yeh double chin khatam kerne ke liye kaafi acha hai
+last,daraz,2531,happy,works:happy,5,iss achi cheez ki achi baat yeh hai ke yeh dafa istemaal kerne ke baad hi natai dekhana lag jati hai mere baal ab kaafi sehat mand hogaye hai
+last,daraz,2562,unhappy,quality:unhappy,2,wabees ki khusboo pehlay bohat achi thi lekin ab itni achi nhi hai mere khyal mein mujhe nakli cheez mili hai
+last,daraz,2589,happy,delivery:happy colour:happy,5,bohat umdah aik din mein mil gya ur waisa hi tha jaisa likha hua tha
+last,daraz,2636,happy,works:happy,5,cheez asal hai ur copy karne ki speed achi hai
+last,daraz,2647,happy,quality:happy,4,cd muhe mil gaye hai ur achi haalat mein hai inshallah jald order karoon gah
+last,daraz,2695,happy,,5,bohat khush hon iss se aur membership bhi mil gyi
+last,daraz,2701,happy,,5,mujhe ye bohat pasand hai
+last,daraz,2728,happy,,5,game bohat umdah aur asali hai
+last,daraz,2813,happy,price:happy,4,yeh achay hain ur achi qeemat mein hai
+last,daraz,2881,happy,works:happy,4,munasib awaz ur munasib amd ke sath
+last,daraz,2900,happy,,5,dawat ke liye acha hai
+last,daraz,2950,unhappy,quality:unhappy size:unhappy,1,asal mein se beqaar ur nakli hai ur size bhi chota hai
+last,daraz,3011,happy,delivery:happy price:happy,3,yeh acha tha tarseel bohat jaldi thi lekin bartan nahi thay jo mein ne tawaqqa ki thi woh kabhi bura nahi thay aur chunkay qeemat kaam thi lehaza mujhe lagta hai ke yeh theek hai
+last,daraz,3019,unhappy,works:unhappy,1,har haalat mein beej bherne ki koshish ki lekin koi cheez kaam na aayi bohat mayoos
+last,daraz,3028,happy,quality:happy price:happy,5,bohat acha miyaar achi qeemat aur mazboot masnoaat
+last,daraz,3031,unhappy,works:unhappy quality:unhappy,1,yeh aakhri baar daraz se khareed raha hai iss pump ne bhi baki masnoaat ki tarhan kaam nahi kya hai aur iss ke nozzle toot gaye hain
+last,daraz,3063,happy,delivery:happy,5,mujhe ye du din mein kila gya ur mein khus honn ke se acha hai
+last,daraz,3134,happy,quality:happy,5,meine daraz se yeh khareedne ke liye bohat khush hon kyunkay yeh meri kamar ke sath bohat aram da hai iss terhan ki behtareen masnoaat ke liye aap ka shukriya
+last,daraz,3167,happy,delivery:happy,4,mein ne isse kisi aur ke liye order diya tha aur mujhe bohat khushi hui ke yeh iss mein koi shikayat nahi ki gayi kyunkay iss ki haalat ke baad sab se ahem cheez iss ki tarseel thi aur yeh yakeeni tor par zaroori maqsad faraham karne mein muaser hai
+last,daraz,3226,happy,quality:happy delivery:happy,4,miyaar bohat acha tha aur tarseel ka waqt bhi bohat kaam tha
+last,daraz,3265,unhappy,colour:unhappy,1,mein ne iss patlon ko order diya lekin unhon ne mujh se mukhtalif patlon bheja jo tasweer mein in ki terhan nazar nahi aati unhon ne mujhe safaid aur aik aur siyah mein bheja hai
+last,daraz,3269,unhappy,delivery:unhappy quality:mixed,2,tooti hui haalat mein masool hui toota hua tukda bhi gayab tha iss ka matlab ke tootay hue haalat mein post kya gaya tha taham miyaar ke mutabiq normal tha chaar sheeshay ke sheeshay thay
+last,daraz,3300,unhappy,works:unhappy,1,mb ki raam may kuch nhi chalta may kaam memory khenchnay walo apps bhi arti hai kaafi soo may isse bilkul recommend nhi karta
+last,daraz,3324,happy,works:happy quality:happy delivery:happy,5,pasand ai iski awaz abh tk achi mayar and shukirya wakt se puhanche pe
+last,daraz,3348,happy,,5,mila jaisay socha tha
+last,daraz,3489,happy,colour:happy quality:happy,5,bilkul same jaisi picture may dikhai stuff ka miyar umda
+last,daraz,3499,none,,4,may isse khareedna chahti ho chotay size may please koi madad kare
+last,daraz,3561,happy,,5,office ke istemaal ke lye khareeda kaafi achi lagti hai dress pant ke sath
+last,daraz,3632,happy,quality:happy colour:happy price:happy,4,qeemat par ghhor yeh miyaar mein herat angaiz hai yeh theek hai aur rang bhi bohat achay hain
+last,daraz,3653,mixed,,4,aaccha lekin tape ka istemaal aaccha nahi hai
+last,daraz,3696,none,,5,mein apne balon ko rozana rozana khonay ko dekhnay ke liye baad qismati se istemaal karta hon mein ne asal mein shumaar kya hai ab mein apne suron mein rozana here nuqsaan ko rozana daikhta hon aur bache ke baal ka boojh daikhta hon mein ne kabhi aisa nahi kya ke yeh mujh se hota hai bohat khush
+last,daraz,3747,happy,,5,yeh bohat khushbu khushbu hai jab tum usay laago nahi karte ho tu yeh aaccha nahi hai lekin thori der baad yeh behtar hota hai aur darkhwast ke adhay ghanta ke baad herat angaiz bosa lagta hai mujhe umeed hai ke yeh ehsas ho ga
+last,daraz,3866,happy,delivery:happy,5,achi terhan pack mehfooz tareeqay se pouncha roza shipping masnoaat ki wazahat ke tor par gas kaat mein shaamil nahi
+last,daraz,3882,happy,size:happy works:happy,4,yeh aik kamrah ke liye bohat ziyada sifarish kardah masnoaat hai size bohat kaamil hai aur theek kaam karta hai yeh kaafi wasee hai aur mein iss mein naram pine ke can aur pani ki botelain rakhta hon aur yeh bhi jald hi thanda hota hai aur shore bhi bohat kaam hai yeh pareshan nahi hota
+last,daraz,3887,happy,works:happy delivery:unhappy,5,zabardast dc inverter aur shandaar thanda karne wali intahi daryaft ke sath har ke tajarbay ka hawala dete hue tarseel mein bohat der ho chuki hai lekin mein nay naye warranty card ke sath taaza tareen namona haasil kya
+last,daraz,3916,unhappy,colour:unhappy,4,auto safai aur shamsi mutabqat ke af aal mojood nahi hotay jab ishtihar mein un kamon ka zikar kya gaya tha yeh kya hai
+last,english_clothes,47,happy,quality:happy colour:happy size:mixed,4,Chirpy sleepy. These are darling. love flannel and pattern which is very upbeat. wish they were a little more pegged/slim/tapered at the bottoms.
+last,english_clothes,85,happy,quality:happy,5,"Love these leggings!!! soft, cozy and yummy feeling! can't wait for the weather to get cooler! these fleece-lined leggings will be a new staple this winter!!!"
+last,english_clothes,86,unhappy,colour:unhappy,1,Not as listed. Does not say ribbed. did not want ribbed. would not have bought ribbed
+last,english_clothes,151,unhappy,quality:unhappy price:unhappy,2,I'm very disappointed in the quality. it seems more like a pajama than a tunic. definitely not worth 100.00 dollars. i plan to return it.
+last,english_clothes,198,happy,,5,Great wide leg sweatpants!. Retailerpologists has always carried the best sweatpants. i wish they sold these in more colors. very flattering!
+last,english_clothes,304,unhappy,,2,"Mine came smelling like gasoline. not sure why, but i would have kept it otherwise. it's a smell that will be really hard to get out. looks like the picture."
+last,english_clothes,388,happy,quality:happy colour:unhappy,4,Good purchase. These leggings are very comfortable and cute. only reason they are not 5 stars is because the pattern is not quite as vibrant as i was expecting.
+last,english_clothes,604,happy,size:happy,5,Besutiful. Love this top!!!! it is just gorgeous and fits great!
+last,english_clothes,664,unhappy,size:unhappy,2,"Fits weird. I wanted to love this as i love holding horses but it fits weird, slender in arms but baggy in the torso. i will be returning"
+last,english_clothes,711,unhappy,size:unhappy colour:unhappy,2,"Not great. The shape is awkward, too loose, not flattering. my body just disappears under all the fabric and the bird print wasn't as cute as online. returning this one."
+last,english_clothes,923,happy,quality:happy,5,Soft and beautiful. No only is this a beautiful update to a basic white top it is incredibly soft. i couldn't pass it up and wish it came in more colors!
+last,english_clothes,1017,happy,,5,Beautiful top! had trouble with the buttons but i just slipped it over my head to avoid trying to get the buttons loose. it will look great with dark jeans and mules!
+last,english_clothes,1213,unhappy,size:unhappy quality:happy,2,Poor fit. The shirt is very soft but it felt very large and unflattering. the back felt bulky and looked awkward. definitely returning.
+last,english_clothes,1333,unhappy,quality:unhappy size:unhappy,1,Poor quality. The material is thin and of poor quality. it snagged the first time i wore it. the arm holes are very low as other reviewers stated.
+last,english_clothes,1419,unhappy,colour:unhappy,4,Not in love with the color. Ordered this online and thought it was more of a red than the true orange that it is
+last,english_clothes,1480,happy,colour:happy quality:happy,5,Keeper!. Love the muted orange color and the design. it's lightweight and will be perfect for fall days!
+last,english_clothes,1486,unhappy,,1,Nice to look at. Top opens in the middle right in front. should have some sort of closure inside to prevent this top from flying open will return
+last,english_clothes,1889,happy,,5,"Cute blouse. I really like this shirt, and have gotten plenty of compliments the first time i've worn it."
+last,english_clothes,1905,unhappy,quality:unhappy,1,"Scratchy. Love the design of the fabric. i actually bought these in both colors. i gave only 1 star due stitching on the fabric, it's very scratchy."
+last,english_clothes,2106,happy,quality:happy size:mixed,4,Soft. This is a nice sweater. runs a little larger than size.
+last,english_clothes,2117,happy,size:happy quality:happy colour:happy,5,Vintage picnic style for the win. As-advertised crop sweater is a great length. design is an iron-on velvet texture rather than intarsia. weight of sweater is great for transitional weather.
+last,english_clothes,2121,unhappy,size:unhappy colour:unhappy,2,"Where are the sleeves?. I was very disappointed when it arrived and had elbow length sleeves. from the photo, it looked like full length sleeves. it went back."
+last,english_clothes,2148,unhappy,size:unhappy colour:happy,2,"Arms too long and waist too short. Loved the color and the deshn. but when i put on, did not look right. waist was too short and the arms were long."
+last,english_clothes,2160,unhappy,size:unhappy,1,Very strange fit. I'm returning this cardigan. it doesn't fit me at all. it's shapeless and loose.
+last,english_clothes,2608,unhappy,quality:unhappy,2,"Arrived damaged. The button fell off when i took it out of the bag, and i noticed that all of the thread had unraveled. will be returning :-("
+last,english_clothes,2734,happy,,5,Very cute!. This skirt is so cute. the fix print is really nice. it's a great piece to add to the fall wardrobe.
+last,english_clothes,2841,unhappy,quality:unhappy colour:unhappy,1,"Disappointment. The material is horrible, it's heavy and cheap. the skirt does not ""flow"" as it appears in the photo. instead the bottom part of the skirt just stands out like ruffles. am returning."
+last,english_clothes,2897,happy,quality:happy price:happy size:happy,5,"Super comfortable and look great!. I love these jeans! well worth the price. waist hits just right. the stretch is great. i can wear them with riding boots, booties, and flats. i love them!"
+last,english_clothes,3262,unhappy,size:unhappy,4,"Really cut pants. With the pleats, probably need to tuck in shirt. these were too big for me, so need to return."
+last,english_clothes,3346,unhappy,size:unhappy,1,Size up. I bought an xl and they looked like they would have been a small. can't review anything else because i couldn't even get them on.... ridiculous
