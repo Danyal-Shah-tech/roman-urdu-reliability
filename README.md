@@ -1,56 +1,89 @@
-# Roman Urdu reliability
+# Teesra
 
-**Status: research in progress.** This repository holds the starter code for my proposed master's research. No results are reported yet.
+**Paste a product's reviews in Roman Urdu or English. Teesra reads every one and tells you what buyers complain about.**
 
-## The question
+![Teesra: five cricket stumps painted Quality, Price, Size, Colour and Delivery, with Size knocked out](web/app/opengraph-image.png)
 
-Most Pakistanis write online in **Roman Urdu** (Urdu in Latin letters) and often mix it with English in the same sentence. There is no standard spelling: *bohat*, *bohot* and *bht* all mean "very".
+Star ratings hide things. In a real pack of five t-shirts with 173 reviews and 3.8 stars, one buyer gave 4 stars and wrote *"may ny xil mangwaya tha aur mujhy l mila hai"* (I ordered XL and got L). Teesra finds what each review says about size, quality, colour, price, delivery and performance, counts it up, and makes a call like a cricket umpire:
 
-I want to measure two things:
+| Call | What it means |
+|---|---|
+| **Out** | More than 1 in 4 buyers with a clear view complain. |
+| **Umpire's call** | The reviews can't settle it. It shows them, and you decide. |
+| **Not out** | Buyers who mention it are happy. |
 
-1. **Prediction stability:** does a model's prediction stay the same when only the spelling or language mix changes and the meaning doesn't?
-2. **Explanation stability:** when the prediction holds, do word-level explanations (LIME) still point at equivalent words?
+*Teesra* (تیسرا) is Urdu for "the third", as in the third umpire.
 
-This grew out of earlier research assistance on LLM-based spam classification, where paraphrasing a message often kept the label but changed the words LIME highlighted. My related [Greeklish vs English classifier](https://github.com/Danyal-Shah-tech/greeklish-english-classifier) works on the same kind of romanised text.
+## What it can do
+
+- **Paste from Daraz.** Its stars are small drawings in the page, but they survive a copy, so Teesra reads them. Buyers' names and shop replies are dropped in the browser.
+- **Read screenshots.** Daraz doesn't let you copy on a phone. Teesra reads the screenshots on the phone itself and never uploads them.
+- **Show its reasons.** Every reading has the buyer's own words, with the ones that decided it underlined. If a reading is wrong, change it and the call follows.
+- **Find good stars with bad news:** 4 and 5 star reviews that still describe a problem.
+- **Save and compare** products with an optional account, and share a decision with a link you can switch off.
+
+## How it works
+
+The engine in [`engine/`](engine) is written from scratch in Python with NumPy. There is no pretrained model and no AI service.
+
+1. **Spelling.** *bohat, bohot, boht, bht* are one word. Spellings are grouped by how they sound and by the words people use around them.
+2. **Reading.** A logistic regression over letters and words, trained with its own L-BFGS. It learned from buyers' stars, not from the labels that came with the data.
+3. **"Nahi".** *masla nahi hai* is praise, *acha nahi hai* isn't, and *na lena* is a warning. Each is handled.
+4. **Topics.** A review is cut where the subject changes, and each part is judged for what it is about.
+5. **The call.** Wilson's range says how far off the share of complaints could be. If the line is inside that range, it's the umpire's call.
+
+The model is a sum of word weights, so the underlined words are exactly the ones that decided the answer.
+
+## How often it's right
+
+130 reviews were judged one by one, then given to an engine that had never seen a review of those products. This was its first try:
+
+| | Right | When it gave an answer | It wasn't sure, or missed it |
+|---|---|---|---|
+| Whole review, happy or unhappy | 112 | of 113 | 5 more |
+| One topic in a review | 121 | of 128 | 23 more |
+
+I fixed mistakes it made there, so today's scores on those reviews are no longer a fair test. `python -m train.score` prints them. The judged reviews are in [`engine/train/judged.csv`](engine/train/judged.csv); if you think one is wrong, please open an issue.
+
+Two more things came out of the work:
+
+- **Stars are better teachers than labels.** On the clear reviews judged here, stars agreed 98% of the time. The sentiment labels published with the Daraz data agreed 82%.
+- **Spelling changes the answer 1.9% of the time** when words are grouped, and 2.8% when they aren't. More in [`research/`](research).
+
+It can't spot fake reviews, sarcasm fools it, and it doesn't read Urdu script yet.
+
+## Run it
+
+You need Python 3.13 and Node 24. Postgres is optional and only used for accounts.
+
+```sh
+cd engine
+pip install -r requirements-dev.txt
+uvicorn main:app --port 8000
+```
+
+```sh
+cd web
+npm install
+cp .env.example .env.local   # optional, for accounts
+npm run dev                  # http://localhost:3000
+```
+
+| To | Run |
+|---|---|
+| Test the engine | `pytest` in `engine/` |
+| Teach it again | `python -m train.build`, then `python -m train.examples` |
+| Score it | `python -m train.score` |
+| Test the site | `npm test` and `npm run e2e` in `web/` |
+| Draw the stumps again | `npm run art` in `web/` |
 
 ## What's here
 
-| Folder | Purpose | State |
-|---|---|---|
-| `benchmark/` | `train.py` trains a character n-gram TF-IDF + logistic regression sentiment baseline on the UCI Roman Urdu Data Set and saves `baseline.joblib` and `metrics.json`. `pairs.csv` will hold matched spelling and code-mixing variants. | Code ready; pairs are 2 draft examples awaiting bilingual review |
-| `explanations/` | `explain.py` compares LIME explanations for one text across random seeds (method noise) and against a spelling variant. | Code ready |
-| `demo/` | `app.py` is a Gradio app showing class probabilities for a sentence and its spelling-normalised version. | Prototype |
-| `reporting/` | `report.py` reads a recorded metric and asks a local LLM (Ollama) to explain it, keeping the recorded value and the generated text visibly separate. | Prototype |
+| Folder | What it is |
+|---|---|
+| [`engine/`](engine) | Reads reviews. FastAPI service, training and scoring |
+| [`web/`](web) | The site. Next.js, React, Better Auth, Postgres |
+| [`reviews/`](reviews) | The data it learned from, with sources and licences |
+| [`research/`](research) | The research question behind it, and first results |
 
-## Run
-
-```sh
-python -m pip install -r requirements.txt
-
-# 1. Train the baseline (download and unzip the UCI dataset first)
-cd benchmark && python train.py path/to/Roman-Urdu-Dataset.csv && cd ..
-
-# 2. Compare explanations for a sentence and a spelling variant
-python explanations/explain.py benchmark/baseline.joblib "Delivery bohat achi thi" "Delivery bohot achi thi"
-
-# 3. Try the demo
-MODEL_PATH=benchmark/baseline.joblib python demo/app.py
-```
-
-## Roadmap
-
-- [ ] Train the baseline and record a held-out macro F1 with the split and seed
-- [ ] Write a pair-annotation guide; collect matched English / Roman Urdu / code-mixed pairs, each checked by two bilingual reviewers
-- [ ] Measure prediction flip rates across matched pairs, with all variants of a sentence kept in the same data split
-- [ ] Estimate LIME's own seed-to-seed variation before comparing explanations across variants
-- [ ] Align equivalent phrases by hand, so spelling changes aren't mistaken for explanation changes
-- [ ] Test one fix (spelling normalisation) and report where it helps and where it hurts
-- [ ] Compare against a multilingual transformer
-
-## Data
-
-[UCI Roman Urdu Data Set (dataset 458)](https://archive.ics.uci.edu/dataset/458/roman+urdu+data+set) by Danish Zafar, CC BY 4.0. Cite the dataset and preserve attribution when sharing derived samples.
-
-## Contact
-
-Danyal Shah · [Portfolio](https://danyal-shah-tech.github.io/) · danialshah989@gmail.com
+Made by [Danyal Shah](https://danyal-shah.vercel.app). MIT licence for the code. The reviews keep their own licences.

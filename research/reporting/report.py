@@ -5,7 +5,8 @@ from urllib.request import Request, urlopen
 
 if __name__ == "__main__":
     path, key = sys.argv[1:3]
-    records = json.load(open(path, encoding="utf-8"))
+    with open(path, encoding="utf-8") as file:
+        records = json.load(file)
     if key not in records:
         print("No supporting run record for this metric.")
         sys.exit(0)

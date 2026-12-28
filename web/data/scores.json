@@ -1,0 +1,120 @@
+{
+ "firstLook": {
+  "reviews": 130,
+  "whole": {
+   "right": 112,
+   "answered": 113,
+   "clear": 118
+  },
+  "topics": {
+   "right": 121,
+   "answered": 128,
+   "clear": 151
+  }
+ },
+ "building": {
+  "whole": {
+   "clear": 431,
+   "answered": 403,
+   "right": 386
+  },
+  "topics": {
+   "clear": 648,
+   "answered": 562,
+   "right": 531
+  }
+ },
+ "last": {
+  "whole": {
+   "clear": 118,
+   "answered": 115,
+   "right": 114
+  },
+  "topics": {
+   "clear": 151,
+   "answered": 137,
+   "right": 133
+  }
+ },
+ "respelled": {
+  "reviews": 474,
+  "rounds": 5,
+  "grouped": 0.0189873417721519,
+  "asWritten": 0.027848101265822784,
+  "sameWordsGrouped": 0.9339622641509434,
+  "sameWordsAsWritten": 0.9163268388460958
+ },
+ "agree": {
+  "stars": 0.9844961240310077,
+  "starsOf": 516,
+  "labels": 0.822429906542056,
+  "labelsOf": 428
+ },
+ "learnedFrom": {
+  "daraz": 3511,
+  "comments": 11017,
+  "english": 4740
+ },
+ "spellings": {
+  "words": 3030,
+  "examples": {
+   "bohat": [
+    "bohat",
+    "bht",
+    "bhot",
+    "boht",
+    "bohot",
+    "bahut",
+    "buhat",
+    "buht",
+    "bhut",
+    "bohut",
+    "bhoot",
+    "bahat"
+   ],
+   "nahi": [
+    "nahi",
+    "nai",
+    "nhi",
+    "nae",
+    "nahe",
+    "nahin",
+    "nhe",
+    "naheen",
+    "nahen",
+    "nahee",
+    "nahii",
+    "nehi"
+   ],
+   "istemaal": [
+    "istemaal",
+    "istemal",
+    "istamal",
+    "istimaal",
+    "istmaal",
+    "estemal",
+    "istmal",
+    "istemail",
+    "istemalk"
+   ],
+   "behtareen": [
+    "behtareen",
+    "behtereen",
+    "behtreen",
+    "bhetreen",
+    "behtrin",
+    "bhetareen",
+    "behtren",
+    "behtreeen"
+   ],
+   "kharab": [
+    "kharab",
+    "khrab",
+    "khrb",
+    "kharaab",
+    "kharb",
+    "khraab"
+   ]
+  }
+ }
+}

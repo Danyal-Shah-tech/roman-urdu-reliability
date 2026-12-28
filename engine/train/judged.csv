@@ -1,0 +1,631 @@
+part,file,row,whole,topics
+building,daraz,223,unhappy,quality:mixed size:unhappy
+building,daraz,224,mixed,quality:mixed size:unhappy price:happy
+building,daraz,225,mixed,price:happy quality:mixed
+building,daraz,230,unhappy,size:unhappy
+building,daraz,231,happy,quality:happy size:happy colour:happy price:happy
+building,daraz,262,happy,size:unhappy colour:happy quality:happy
+building,daraz,263,happy,price:happy colour:happy size:happy quality:happy
+building,daraz,264,unhappy,quality:unhappy size:unhappy price:happy colour:happy
+building,daraz,265,happy,size:unhappy quality:happy colour:happy
+building,daraz,302,happy,quality:happy size:mixed
+building,daraz,303,happy,colour:happy quality:happy price:happy size:unhappy
+building,daraz,304,happy,quality:happy size:happy
+building,daraz,306,happy,price:happy
+building,daraz,336,unhappy,quality:unhappy
+building,daraz,338,happy,colour:happy size:happy quality:happy price:happy
+building,daraz,342,mixed,quality:mixed colour:unhappy size:happy
+building,daraz,364,happy,quality:happy colour:happy
+building,daraz,368,mixed,size:unhappy
+building,daraz,386,none,
+building,daraz,388,happy,price:happy quality:happy colour:happy
+building,daraz,389,happy,quality:happy
+building,daraz,391,happy,price:happy quality:happy colour:happy
+building,daraz,432,happy,quality:happy colour:happy size:happy
+building,daraz,433,happy,size:unhappy price:happy quality:happy
+building,daraz,435,happy,quality:mixed size:happy
+building,daraz,443,happy,quality:happy price:happy
+building,daraz,471,unhappy,colour:unhappy
+building,daraz,474,happy,quality:happy size:happy colour:happy
+building,daraz,475,happy,quality:happy colour:happy size:happy
+building,daraz,526,happy,price:happy quality:happy colour:happy
+building,daraz,528,happy,price:happy quality:happy colour:happy
+building,daraz,534,happy,price:happy quality:happy size:happy colour:happy
+building,daraz,590,unhappy,quality:unhappy colour:unhappy
+building,daraz,593,happy,quality:happy colour:happy size:happy price:happy
+building,daraz,652,unhappy,size:unhappy
+building,daraz,653,unhappy,colour:unhappy quality:unhappy price:unhappy
+building,daraz,655,mixed,size:unhappy
+building,daraz,656,happy,quality:happy
+building,daraz,657,happy,price:happy colour:unhappy delivery:happy
+building,daraz,698,happy,quality:happy colour:happy
+building,daraz,700,happy,quality:happy colour:happy size:happy price:happy
+building,daraz,701,happy,quality:happy colour:happy price:happy
+building,daraz,702,happy,quality:happy colour:happy size:happy
+building,daraz,729,unhappy,colour:unhappy
+building,daraz,730,happy,price:happy quality:happy size:happy colour:happy
+building,daraz,731,happy,quality:happy colour:happy size:happy
+building,daraz,732,happy,quality:happy size:happy
+building,daraz,733,unhappy,size:unhappy
+building,daraz,740,happy,price:happy quality:happy size:happy colour:happy
+building,daraz,775,happy,quality:happy size:happy colour:happy
+building,daraz,777,happy,size:happy quality:happy
+building,daraz,809,happy,quality:mixed size:happy
+building,daraz,813,happy,quality:happy size:happy colour:happy
+building,daraz,839,happy,
+building,daraz,840,mixed,quality:unhappy size:happy
+building,daraz,842,mixed,quality:happy colour:happy delivery:unhappy size:unhappy
+building,daraz,844,mixed,colour:unhappy
+building,daraz,845,unhappy,quality:happy size:unhappy
+building,daraz,876,happy,quality:happy colour:happy
+building,daraz,878,happy,
+building,daraz,879,happy,quality:happy colour:happy
+building,daraz,880,unhappy,quality:unhappy colour:happy
+building,daraz,881,happy,quality:happy colour:mixed size:mixed
+building,daraz,882,happy,size:happy quality:happy
+building,daraz,883,happy,quality:happy size:happy
+building,daraz,884,happy,quality:happy size:happy
+building,daraz,885,happy,price:happy quality:happy colour:happy
+building,daraz,919,happy,colour:happy quality:happy size:happy delivery:happy price:happy
+building,daraz,923,unhappy,quality:unhappy
+building,daraz,924,unhappy,quality:unhappy
+building,daraz,1035,unhappy,quality:unhappy size:unhappy
+building,daraz,1036,happy,quality:happy
+building,daraz,1040,happy,price:happy size:unhappy quality:happy
+building,daraz,1055,happy,price:happy quality:happy colour:happy size:happy
+building,daraz,1058,happy,quality:happy size:mixed
+building,daraz,1065,happy,price:happy quality:happy size:mixed
+building,daraz,1095,happy,quality:happy
+building,daraz,3589,unhappy,colour:unhappy quality:unhappy
+building,daraz,3609,happy,quality:happy size:mixed
+building,daraz,3610,happy,
+building,daraz,242,unhappy,works:unhappy
+building,daraz,243,mixed,works:unhappy
+building,daraz,247,happy,
+building,daraz,294,happy,
+building,daraz,300,happy,price:happy
+building,daraz,324,unhappy,works:unhappy
+building,daraz,329,unhappy,works:unhappy
+building,daraz,359,happy,price:happy
+building,daraz,360,happy,delivery:happy quality:happy
+building,daraz,362,happy,delivery:happy works:happy price:happy
+building,daraz,384,unhappy,works:unhappy
+building,daraz,415,happy,
+building,daraz,418,unhappy,
+building,daraz,421,mixed,works:unhappy
+building,daraz,447,happy,colour:happy works:happy
+building,daraz,557,happy,price:happy
+building,daraz,561,mixed,quality:unhappy price:happy
+building,daraz,562,mixed,delivery:unhappy
+building,daraz,614,none,
+building,daraz,658,happy,delivery:unhappy
+building,daraz,659,happy,price:happy
+building,daraz,660,unhappy,works:unhappy
+building,daraz,661,happy,works:happy size:happy quality:happy
+building,daraz,662,happy,price:happy
+building,daraz,697,happy,quality:happy
+building,daraz,704,unhappy,size:unhappy
+building,daraz,736,happy,quality:happy works:happy price:happy
+building,daraz,741,unhappy,quality:unhappy works:unhappy size:unhappy
+building,daraz,742,happy,price:happy works:happy
+building,daraz,766,unhappy,delivery:unhappy
+building,daraz,769,happy,price:happy works:happy
+building,daraz,770,happy,price:happy quality:happy
+building,daraz,771,none,
+building,daraz,794,happy,price:happy colour:happy works:happy
+building,daraz,796,happy,price:happy
+building,daraz,798,none,
+building,daraz,800,happy,price:happy
+building,daraz,835,happy,
+building,daraz,838,happy,quality:happy
+building,daraz,871,unhappy,delivery:unhappy
+building,daraz,874,happy,price:happy
+building,daraz,914,happy,price:happy works:happy
+building,daraz,915,happy,price:happy
+building,daraz,1851,unhappy,size:unhappy
+building,daraz,1854,happy,price:happy
+building,daraz,271,unhappy,works:unhappy
+building,daraz,272,happy,price:happy
+building,daraz,273,unhappy,works:unhappy price:unhappy
+building,daraz,276,happy,price:happy works:happy quality:happy
+building,daraz,278,mixed,works:mixed
+building,daraz,280,mixed,price:unhappy
+building,daraz,309,happy,works:happy
+building,daraz,347,happy,works:mixed quality:happy
+building,daraz,348,unhappy,works:unhappy quality:unhappy
+building,daraz,350,mixed,works:mixed
+building,daraz,351,happy,quality:happy works:happy
+building,daraz,371,none,
+building,daraz,375,happy,works:happy
+building,daraz,403,happy,works:happy
+building,daraz,405,none,
+building,daraz,410,happy,works:happy quality:happy
+building,daraz,411,happy,
+building,daraz,425,happy,
+building,daraz,426,happy,works:happy
+building,daraz,428,happy,works:happy
+building,daraz,453,happy,works:happy
+building,daraz,454,unhappy,works:unhappy
+building,daraz,455,unhappy,delivery:happy works:unhappy
+building,daraz,459,happy,works:mixed
+building,daraz,505,happy,price:unhappy
+building,daraz,507,happy,works:happy
+building,daraz,512,happy,works:happy
+building,daraz,550,happy,works:happy
+building,daraz,551,happy,works:happy
+building,daraz,1041,none,
+building,daraz,1043,unhappy,works:unhappy
+building,daraz,1048,happy,works:happy
+building,daraz,1051,happy,works:happy
+building,daraz,1052,happy,works:happy
+building,daraz,1600,unhappy,works:unhappy
+building,daraz,1370,mixed,
+building,daraz,1373,happy,quality:happy works:happy
+building,daraz,1374,unhappy,works:unhappy
+building,daraz,1378,happy,price:happy works:mixed
+building,daraz,1379,happy,works:happy quality:happy
+building,daraz,1380,unhappy,works:unhappy
+building,daraz,1384,happy,works:happy quality:happy
+building,daraz,1388,happy,quality:happy price:happy works:happy
+building,daraz,1392,happy,works:happy
+building,daraz,1393,unhappy,works:unhappy
+building,daraz,1396,happy,works:happy
+building,daraz,1397,happy,works:happy quality:mixed price:happy
+building,daraz,1399,mixed,works:happy quality:unhappy
+building,daraz,1401,happy,works:happy
+building,daraz,1408,happy,works:happy
+building,daraz,1409,happy,quality:happy works:happy
+building,daraz,1411,unhappy,works:unhappy quality:unhappy
+building,daraz,1412,happy,works:happy quality:happy
+building,daraz,1413,mixed,quality:unhappy works:unhappy
+building,daraz,1414,happy,works:happy
+building,daraz,1415,unhappy,works:unhappy
+building,daraz,1417,unhappy,works:unhappy
+building,daraz,1419,unhappy,works:unhappy
+building,daraz,1420,happy,works:happy quality:happy
+building,daraz,1421,happy,works:happy
+building,daraz,1424,happy,works:happy quality:happy
+building,daraz,1430,happy,works:happy
+building,daraz,1437,unhappy,works:unhappy
+building,daraz,1891,happy,quality:happy works:happy
+building,daraz,1892,happy,works:happy quality:happy
+building,daraz,519,happy,quality:happy
+building,daraz,520,happy,quality:happy price:happy
+building,daraz,522,happy,quality:happy
+building,daraz,523,happy,quality:happy price:happy
+building,daraz,524,happy,quality:happy delivery:happy
+building,daraz,575,unhappy,quality:unhappy
+building,daraz,577,unhappy,quality:unhappy
+building,daraz,579,mixed,quality:happy size:unhappy
+building,daraz,580,unhappy,size:unhappy quality:unhappy
+building,daraz,582,unhappy,quality:unhappy
+building,daraz,621,unhappy,
+building,daraz,622,happy,quality:happy price:happy
+building,daraz,624,happy,quality:happy size:happy colour:happy
+building,daraz,625,unhappy,quality:unhappy colour:unhappy
+building,daraz,626,unhappy,quality:unhappy colour:unhappy
+building,daraz,627,happy,quality:happy
+building,daraz,667,unhappy,quality:unhappy
+building,daraz,668,none,
+building,daraz,669,unhappy,size:unhappy
+building,daraz,670,happy,size:happy quality:happy
+building,daraz,671,happy,quality:happy size:happy price:happy
+building,daraz,710,happy,quality:happy
+building,daraz,712,unhappy,quality:unhappy
+building,daraz,714,unhappy,quality:unhappy
+building,daraz,715,happy,quality:mixed
+building,daraz,716,unhappy,quality:unhappy
+building,daraz,717,unhappy,quality:unhappy
+building,daraz,743,unhappy,size:unhappy
+building,daraz,1063,unhappy,quality:unhappy
+building,daraz,1066,unhappy,quality:unhappy colour:unhappy
+building,daraz,48,happy,quality:happy works:happy
+building,daraz,60,mixed,colour:unhappy
+building,daraz,99,happy,works:happy
+building,daraz,105,mixed,works:unhappy
+building,daraz,181,mixed,quality:happy
+building,daraz,221,happy,delivery:happy
+building,daraz,285,unhappy,size:unhappy quality:unhappy
+building,daraz,488,none,
+building,daraz,500,happy,price:happy
+building,daraz,514,happy,price:happy quality:happy
+building,daraz,604,happy,delivery:happy quality:happy
+building,daraz,635,unhappy,delivery:unhappy quality:unhappy
+building,daraz,690,happy,
+building,daraz,760,happy,size:happy quality:happy
+building,daraz,781,mixed,size:unhappy quality:happy
+building,daraz,791,mixed,colour:unhappy quality:happy
+building,daraz,814,happy,
+building,daraz,822,happy,quality:happy
+building,daraz,936,unhappy,quality:unhappy colour:unhappy
+building,daraz,953,mixed,quality:unhappy price:happy
+building,daraz,989,happy,works:happy
+building,daraz,1022,happy,
+building,daraz,1026,happy,price:happy
+building,daraz,1096,mixed,colour:unhappy
+building,daraz,1111,happy,
+building,daraz,1126,mixed,quality:unhappy
+building,daraz,1161,happy,quality:happy
+building,daraz,1165,happy,colour:happy price:happy
+building,daraz,1187,mixed,price:happy
+building,daraz,1235,happy,works:happy
+building,daraz,1278,unhappy,price:unhappy
+building,daraz,1281,happy,
+building,daraz,1303,happy,price:happy
+building,daraz,1311,happy,quality:happy works:happy
+building,daraz,1365,happy,
+building,daraz,1462,happy,
+building,daraz,1472,happy,quality:happy price:happy works:happy
+building,daraz,1507,happy,works:happy quality:mixed
+building,daraz,1508,happy,quality:happy works:happy
+building,daraz,1535,unhappy,quality:unhappy size:unhappy
+building,daraz,1553,happy,
+building,daraz,1623,happy,works:happy
+building,daraz,1625,mixed,size:unhappy colour:unhappy
+building,daraz,1669,happy,price:happy
+building,daraz,1677,happy,colour:happy
+building,daraz,1692,happy,price:happy quality:happy
+building,daraz,1745,happy,
+building,daraz,1760,unhappy,delivery:unhappy colour:unhappy quality:unhappy
+building,daraz,1776,unhappy,quality:unhappy
+building,daraz,1834,mixed,
+building,daraz,1873,happy,size:mixed
+building,daraz,1898,happy,price:happy
+building,daraz,1906,happy,works:happy
+building,daraz,2009,happy,
+building,daraz,2038,happy,quality:happy colour:happy price:happy works:happy
+building,daraz,2084,happy,
+building,daraz,2102,unhappy,quality:unhappy
+building,daraz,2118,happy,price:happy delivery:happy
+building,daraz,2139,happy,quality:happy
+building,daraz,2191,happy,works:happy
+building,daraz,2193,mixed,works:mixed
+building,daraz,2206,happy,price:happy
+building,daraz,2216,mixed,
+building,daraz,2349,unhappy,delivery:unhappy
+building,daraz,2361,happy,quality:happy works:happy
+building,daraz,2398,unhappy,price:unhappy
+building,daraz,2478,happy,delivery:happy
+building,daraz,2509,happy,
+building,daraz,2545,happy,delivery:happy quality:happy
+building,daraz,2559,happy,
+building,daraz,2635,happy,works:happy
+building,daraz,2643,none,
+building,daraz,2648,unhappy,delivery:unhappy
+building,daraz,2684,happy,delivery:happy
+building,daraz,2685,mixed,delivery:unhappy
+building,daraz,2734,happy,
+building,daraz,2759,unhappy,delivery:unhappy quality:unhappy
+building,daraz,2803,happy,delivery:unhappy
+building,daraz,2805,mixed,works:unhappy
+building,daraz,2863,happy,price:happy delivery:happy works:happy
+building,daraz,2945,happy,works:mixed
+building,daraz,3068,happy,quality:happy colour:unhappy
+building,daraz,3184,happy,price:happy quality:happy delivery:unhappy
+building,daraz,3302,happy,works:happy
+building,daraz,3329,happy,price:happy
+building,daraz,3345,happy,
+building,daraz,3491,happy,colour:happy
+building,daraz,3522,happy,
+building,daraz,3545,none,
+building,daraz,3620,happy,quality:happy
+building,daraz,3645,none,
+building,daraz,3660,happy,colour:happy price:happy
+building,daraz,3703,mixed,
+building,daraz,3756,happy,quality:happy
+building,daraz,3808,happy,quality:happy
+building,daraz,3823,unhappy,works:unhappy delivery:unhappy
+building,daraz,3849,unhappy,delivery:unhappy
+building,daraz,3873,mixed,quality:happy size:unhappy
+building,daraz,3884,mixed,quality:unhappy
+building,daraz,3900,happy,quality:happy price:happy delivery:happy
+building,daraz,18,unhappy,colour:unhappy
+building,daraz,93,mixed,price:happy
+building,daraz,121,happy,size:happy quality:happy
+building,daraz,172,happy,works:happy
+building,daraz,205,none,
+building,daraz,227,unhappy,quality:unhappy price:unhappy
+building,daraz,274,happy,works:happy
+building,daraz,311,happy,quality:happy size:happy
+building,daraz,320,happy,quality:happy size:happy delivery:happy
+building,daraz,395,unhappy,size:unhappy
+building,daraz,408,happy,price:happy
+building,daraz,450,happy,price:happy colour:happy
+building,daraz,502,unhappy,quality:unhappy
+building,daraz,543,unhappy,quality:unhappy
+building,daraz,547,mixed,quality:unhappy
+building,daraz,560,unhappy,colour:unhappy
+building,daraz,568,unhappy,delivery:unhappy
+building,daraz,615,mixed,works:unhappy
+building,daraz,638,unhappy,quality:unhappy
+building,daraz,685,unhappy,quality:unhappy
+building,daraz,705,unhappy,colour:unhappy size:unhappy
+building,daraz,713,unhappy,price:unhappy quality:unhappy
+building,daraz,764,happy,delivery:happy colour:happy quality:happy
+building,daraz,872,happy,price:happy
+building,daraz,902,happy,
+building,daraz,910,mixed,quality:unhappy price:happy
+building,daraz,913,unhappy,colour:unhappy quality:unhappy
+building,daraz,967,happy,quality:happy
+building,daraz,970,happy,works:happy
+building,daraz,998,happy,price:happy works:happy
+building,daraz,1030,happy,price:happy
+building,daraz,1038,happy,
+building,daraz,1039,happy,price:happy
+building,daraz,1046,unhappy,colour:unhappy
+building,daraz,1057,mixed,quality:happy colour:unhappy size:unhappy
+building,daraz,1098,mixed,quality:unhappy
+building,daraz,1113,happy,colour:happy price:happy
+building,daraz,1139,unhappy,delivery:unhappy
+building,daraz,1146,happy,price:happy
+building,daraz,1244,unhappy,delivery:unhappy
+building,daraz,1283,happy,
+building,daraz,1334,happy,quality:happy works:happy
+building,daraz,1350,happy,works:happy
+building,daraz,1367,happy,price:happy
+building,daraz,1390,happy,works:happy quality:happy
+building,daraz,1425,happy,quality:happy works:happy
+building,daraz,1482,happy,works:happy quality:happy
+building,daraz,1620,happy,
+building,daraz,1721,happy,delivery:unhappy
+building,daraz,1724,none,
+building,daraz,1761,unhappy,quality:unhappy
+building,daraz,1844,happy,quality:happy
+building,daraz,1879,happy,price:happy
+building,daraz,1897,happy,quality:happy
+building,daraz,1930,happy,works:happy
+building,daraz,1941,unhappy,size:unhappy
+building,daraz,1946,unhappy,quality:unhappy colour:unhappy
+building,daraz,2049,unhappy,
+building,daraz,2072,mixed,colour:unhappy
+building,daraz,2075,unhappy,colour:unhappy quality:unhappy
+building,daraz,2099,happy,size:happy
+building,daraz,2117,mixed,quality:unhappy
+building,daraz,2145,happy,quality:happy
+building,daraz,2162,happy,
+building,daraz,2173,happy,price:happy
+building,daraz,2185,happy,
+building,daraz,2235,happy,price:happy
+building,daraz,2236,happy,delivery:happy
+building,daraz,2256,happy,
+building,daraz,2269,happy,
+building,daraz,2291,happy,
+building,daraz,2300,unhappy,quality:unhappy
+building,daraz,2302,unhappy,quality:unhappy
+building,daraz,2313,happy,
+building,daraz,2326,happy,quality:mixed
+building,daraz,2362,unhappy,quality:unhappy
+building,daraz,2467,mixed,quality:unhappy
+building,daraz,2480,happy,quality:happy
+building,daraz,2498,happy,works:happy
+building,daraz,2502,happy,works:mixed delivery:happy
+building,daraz,2527,happy,
+building,daraz,2596,happy,works:happy
+building,daraz,2632,happy,
+building,daraz,2642,none,
+building,daraz,2666,happy,delivery:happy
+building,daraz,2669,mixed,delivery:unhappy
+building,daraz,2680,happy,works:happy
+building,daraz,2706,happy,works:happy delivery:unhappy
+building,daraz,2800,happy,quality:happy
+building,daraz,2852,happy,
+building,daraz,2883,happy,price:happy
+building,daraz,2918,happy,colour:happy size:happy
+building,daraz,2939,unhappy,delivery:unhappy
+building,daraz,2984,mixed,
+building,daraz,2999,happy,delivery:happy
+building,daraz,3072,happy,price:happy
+building,daraz,3170,unhappy,size:unhappy price:unhappy
+building,daraz,3183,happy,quality:happy
+building,daraz,3211,unhappy,works:unhappy
+building,daraz,3217,unhappy,colour:unhappy quality:unhappy
+building,daraz,3231,unhappy,quality:unhappy
+building,daraz,3304,unhappy,
+building,daraz,3305,unhappy,works:unhappy
+building,daraz,3309,happy,works:happy
+building,daraz,3361,happy,works:happy quality:happy price:happy
+building,daraz,3377,happy,
+building,daraz,3395,happy,works:happy
+building,daraz,3408,happy,price:happy
+building,daraz,3442,unhappy,colour:unhappy delivery:unhappy
+building,daraz,3465,unhappy,quality:unhappy colour:unhappy
+building,daraz,3484,happy,size:happy
+building,daraz,3534,mixed,price:unhappy
+building,daraz,3557,unhappy,size:unhappy quality:unhappy
+building,daraz,3633,happy,colour:happy
+building,daraz,3635,happy,colour:happy
+building,daraz,3670,unhappy,delivery:unhappy
+building,daraz,3690,happy,
+building,daraz,3699,happy,works:happy
+building,daraz,3713,happy,works:happy
+building,daraz,3723,happy,
+building,daraz,3746,happy,delivery:happy
+building,daraz,3754,happy,works:happy
+building,daraz,3764,happy,quality:happy works:happy
+building,daraz,3780,happy,price:happy
+building,daraz,3789,happy,
+building,daraz,3809,happy,
+building,daraz,3828,unhappy,colour:unhappy
+building,daraz,3843,unhappy,quality:unhappy
+building,daraz,3844,unhappy,quality:unhappy
+building,daraz,3899,happy,
+building,english_clothes,52,happy,quality:happy
+building,english_clothes,172,unhappy,size:unhappy
+building,english_clothes,448,happy,quality:happy colour:mixed
+building,english_clothes,565,unhappy,quality:unhappy
+building,english_clothes,763,unhappy,
+building,english_clothes,778,unhappy,size:unhappy
+building,english_clothes,795,unhappy,quality:unhappy
+building,english_clothes,806,happy,colour:happy quality:happy size:mixed
+building,english_clothes,1183,unhappy,size:unhappy
+building,english_clothes,1293,unhappy,size:unhappy
+building,english_clothes,1339,mixed,
+building,english_clothes,1433,unhappy,
+building,english_clothes,1462,unhappy,size:unhappy
+building,english_clothes,1500,happy,
+building,english_clothes,1502,happy,quality:happy size:mixed
+building,english_clothes,1587,happy,size:happy
+building,english_clothes,1593,unhappy,size:unhappy quality:unhappy
+building,english_clothes,1602,happy,
+building,english_clothes,1732,unhappy,quality:unhappy
+building,english_clothes,1776,happy,quality:happy
+building,english_clothes,1802,happy,
+building,english_clothes,1934,mixed,size:unhappy
+building,english_clothes,2276,unhappy,size:unhappy quality:unhappy
+building,english_clothes,2278,unhappy,quality:unhappy
+building,english_clothes,2522,happy,quality:happy size:happy
+building,english_clothes,2524,happy,quality:happy size:mixed
+building,english_clothes,2544,happy,quality:happy
+building,english_clothes,2574,happy,
+building,english_clothes,2657,happy,
+building,english_clothes,2723,happy,
+building,english_clothes,2770,happy,size:mixed
+building,english_clothes,2991,mixed,quality:happy size:unhappy
+building,english_clothes,3078,unhappy,size:unhappy
+building,english_clothes,3234,unhappy,size:unhappy
+building,english_clothes,3252,happy,size:happy
+building,english_clothes,3329,happy,quality:happy
+building,english_clothes,3387,mixed,colour:happy
+building,english_clothes,3441,unhappy,quality:unhappy size:unhappy colour:unhappy
+building,english_clothes,3538,unhappy,size:unhappy colour:unhappy
+building,english_clothes,3724,mixed,size:unhappy
+building,english_clothes,3799,happy,price:happy
+building,english_clothes,3896,unhappy,quality:unhappy
+building,english_clothes,3901,unhappy,size:unhappy quality:unhappy price:unhappy
+building,english_clothes,4130,happy,size:happy
+building,english_clothes,4164,happy,size:happy quality:happy
+building,english_clothes,4414,unhappy,colour:unhappy
+building,english_clothes,4513,unhappy,size:unhappy quality:unhappy
+building,english_clothes,4519,happy,size:happy quality:happy
+building,english_clothes,4547,happy,quality:happy size:happy
+building,english_clothes,4704,unhappy,size:unhappy
+last,daraz,59,none,
+last,daraz,83,happy,
+last,daraz,96,happy,quality:happy
+last,daraz,119,happy,works:happy
+last,daraz,165,mixed,price:unhappy
+last,daraz,190,unhappy,price:unhappy
+last,daraz,204,none,
+last,daraz,291,happy,quality:happy size:happy colour:happy delivery:happy
+last,daraz,331,happy,
+last,daraz,344,happy,price:happy quality:happy
+last,daraz,446,unhappy,works:unhappy
+last,daraz,610,happy,quality:happy
+last,daraz,639,unhappy,quality:unhappy
+last,daraz,726,happy,quality:mixed size:happy price:happy
+last,daraz,747,unhappy,size:unhappy quality:unhappy
+last,daraz,824,mixed,size:unhappy colour:happy
+last,daraz,857,happy,quality:happy
+last,daraz,892,happy,price:happy
+last,daraz,912,happy,quality:mixed
+last,daraz,976,happy,works:happy
+last,daraz,985,happy,works:happy quality:happy
+last,daraz,1023,happy,size:happy quality:happy
+last,daraz,1024,happy,size:happy
+last,daraz,1070,happy,delivery:happy quality:happy
+last,daraz,1248,happy,colour:happy quality:happy size:mixed
+last,daraz,1273,mixed,quality:unhappy price:happy
+last,daraz,1404,happy,quality:happy works:happy
+last,daraz,1452,happy,quality:happy colour:happy
+last,daraz,1532,unhappy,price:unhappy
+last,daraz,1538,happy,works:happy
+last,daraz,1560,happy,quality:happy price:happy
+last,daraz,1578,mixed,quality:happy price:unhappy
+last,daraz,1698,happy,
+last,daraz,1735,happy,quality:happy
+last,daraz,1759,unhappy,delivery:unhappy
+last,daraz,1768,unhappy,delivery:unhappy
+last,daraz,1850,happy,
+last,daraz,1918,mixed,colour:unhappy
+last,daraz,2002,mixed,price:unhappy
+last,daraz,2005,happy,price:happy
+last,daraz,2032,happy,quality:happy
+last,daraz,2035,happy,price:happy
+last,daraz,2042,happy,quality:happy price:happy works:mixed
+last,daraz,2043,happy,
+last,daraz,2080,happy,quality:happy colour:happy
+last,daraz,2086,happy,delivery:happy
+last,daraz,2114,happy,
+last,daraz,2115,happy,quality:happy
+last,daraz,2121,happy,delivery:happy
+last,daraz,2138,happy,quality:happy
+last,daraz,2161,happy,
+last,daraz,2168,happy,
+last,daraz,2199,happy,quality:happy price:happy
+last,daraz,2240,happy,delivery:happy quality:happy
+last,daraz,2303,happy,quality:happy
+last,daraz,2310,happy,works:happy
+last,daraz,2331,none,
+last,daraz,2343,happy,colour:happy
+last,daraz,2344,happy,price:happy quality:happy colour:happy delivery:happy
+last,daraz,2378,happy,quality:happy
+last,daraz,2428,happy,works:happy
+last,daraz,2457,happy,
+last,daraz,2476,happy,works:happy
+last,daraz,2505,happy,works:happy
+last,daraz,2531,happy,works:happy
+last,daraz,2562,unhappy,quality:unhappy
+last,daraz,2589,happy,delivery:happy colour:happy
+last,daraz,2636,happy,works:happy
+last,daraz,2647,happy,quality:happy
+last,daraz,2695,happy,
+last,daraz,2701,happy,
+last,daraz,2728,happy,
+last,daraz,2813,happy,price:happy
+last,daraz,2881,happy,works:happy
+last,daraz,2900,happy,
+last,daraz,2950,unhappy,quality:unhappy size:unhappy
+last,daraz,3011,happy,delivery:happy price:happy
+last,daraz,3019,unhappy,works:unhappy
+last,daraz,3028,happy,quality:happy price:happy
+last,daraz,3031,unhappy,works:unhappy quality:unhappy
+last,daraz,3063,happy,delivery:happy
+last,daraz,3134,happy,quality:happy
+last,daraz,3167,happy,delivery:happy
+last,daraz,3226,happy,quality:happy delivery:happy
+last,daraz,3265,unhappy,colour:unhappy
+last,daraz,3269,unhappy,delivery:unhappy quality:mixed
+last,daraz,3300,unhappy,works:unhappy
+last,daraz,3324,happy,works:happy quality:happy delivery:happy
+last,daraz,3348,happy,
+last,daraz,3489,happy,colour:happy quality:happy
+last,daraz,3499,none,
+last,daraz,3561,happy,
+last,daraz,3632,happy,quality:happy colour:happy price:happy
+last,daraz,3653,mixed,
+last,daraz,3696,none,
+last,daraz,3747,happy,
+last,daraz,3866,happy,delivery:happy
+last,daraz,3882,happy,size:happy works:happy
+last,daraz,3887,happy,works:happy delivery:unhappy
+last,daraz,3916,unhappy,colour:unhappy
+last,english_clothes,47,happy,quality:happy colour:happy size:mixed
+last,english_clothes,85,happy,quality:happy
+last,english_clothes,86,unhappy,colour:unhappy
+last,english_clothes,151,unhappy,quality:unhappy price:unhappy
+last,english_clothes,198,happy,
+last,english_clothes,304,unhappy,
+last,english_clothes,388,happy,quality:happy colour:unhappy
+last,english_clothes,604,happy,size:happy
+last,english_clothes,664,unhappy,size:unhappy
+last,english_clothes,711,unhappy,size:unhappy colour:unhappy
+last,english_clothes,923,happy,quality:happy
+last,english_clothes,1017,happy,
+last,english_clothes,1213,unhappy,size:unhappy quality:happy
+last,english_clothes,1333,unhappy,quality:unhappy size:unhappy
+last,english_clothes,1419,unhappy,colour:unhappy
+last,english_clothes,1480,happy,colour:happy quality:happy
+last,english_clothes,1486,unhappy,
+last,english_clothes,1889,happy,
+last,english_clothes,1905,unhappy,quality:unhappy
+last,english_clothes,2106,happy,quality:happy size:mixed
+last,english_clothes,2117,happy,size:happy quality:happy colour:happy
+last,english_clothes,2121,unhappy,size:unhappy colour:unhappy
+last,english_clothes,2148,unhappy,size:unhappy colour:happy
+last,english_clothes,2160,unhappy,size:unhappy
+last,english_clothes,2608,unhappy,quality:unhappy
+last,english_clothes,2734,happy,
+last,english_clothes,2841,unhappy,quality:unhappy colour:unhappy
+last,english_clothes,2897,happy,quality:happy price:happy size:happy
+last,english_clothes,3262,unhappy,size:unhappy
+last,english_clothes,3346,unhappy,size:unhappy

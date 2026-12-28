@@ -1,0 +1,12 @@
+line-length = 160
+target-version = "py313"
+
+[lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = [
+    "E501",   # the formatter wraps code; the long lines left are sentences and tables
+    "SIM905", # "a b c".split() reads better than a wall of quotes
+    "RUF001", # apostrophes and emoji are typed the way buyers type them
+    "RUF002",
+    "RUF003",
+]

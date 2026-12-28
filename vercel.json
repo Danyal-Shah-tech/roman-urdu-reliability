@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "web": { "root": "web/", "framework": "nextjs" },
+    "engine": {
+      "root": "engine/",
+      "entrypoint": "main:app",
+      "functions": { "**/*.py": { "maxDuration": 30, "excludeFiles": "{tests/**,train/**,requirements-dev.txt,*.toml,*.ini}" } }
+    }
+  },
+  "rewrites": [
+    { "source": "/api/decide", "destination": { "service": "engine" } },
+    { "source": "/(.*)", "destination": { "service": "web" } }
+  ]
+}
